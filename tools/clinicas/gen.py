@@ -2,18 +2,18 @@
 """Genera las landings de clínicas de cookarobot.com a partir de una sola plantilla.
 
   base.html  la landing dental tal cual se importó del artboard, con el token {SLUG}
-             en ids, enlaces y script. Es LA fuente: lo que se cambie aquí sale en las cuatro.
+             en ids, enlaces y script. Es LA fuente: lo que se cambie aquí sale en todas.
   card.html  la tarjeta de sector (home y /sectores), con los textos de la dental.
   gen.py     una especificación por especialidad (textos, iconos, widget propio) y la capa
              de microinteracciones compartida. Escribe en ../../index.html entre marcadores:
 
-    <!-- clinicas:start --> … <!-- clinicas:end -->               las 4 landings + el hub /clinicas
-    <!-- clinicas-cards:start --> … <!-- clinicas-cards:end -->   las 4 tarjetas (home y /sectores)
+    <!-- clinicas:start --> … <!-- clinicas:end -->               las landings + el hub /clinicas
+    <!-- clinicas-cards:start --> … <!-- clinicas-cards:end -->   las tarjetas (home y /sectores)
 
 Uso:  python tools/clinicas/gen.py          (desde la raíz del repo o desde cualquier sitio)
 
 Rutas resultantes: /clinicas (hub), /clinicas/dental, /clinicas/dermatologia,
-/clinicas/estetica, /clinicas/oftalmologia. El router de index.html resuelve
+/clinicas/estetica, /clinicas/oftalmologia, /clinicas/general. El router de index.html resuelve
 /clinicas/x → id="l-clinicas-x"; build.py genera clinicas/x.html al publicar.
 """
 import io
@@ -25,7 +25,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(HERE, "..", "..", "index.html")
-ORDER = ["dental", "dermatologia", "estetica", "oftalmologia"]
+ORDER = ["dental", "dermatologia", "estetica", "oftalmologia", "general"]
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -116,6 +116,34 @@ def eye_svg(kind):
 # ----------------------------------------------------------------------------- widgets propios
 # Sustituyen al periodontograma: la tarjeta grande de «Portal de la clínica» y la diapositiva 2 del hero.
 
+def general_svg(kind):
+    """ECG, analítica, radiografía de tórax, espirometría y tensión (medicina general)."""
+    grid = '<rect width="100" height="100" fill="#FDECEC"/>' + "".join(f'<path d="M{i*10} 0v100M0 {i*10}h100" stroke="#F3B9B9" stroke-width=".6"/>' for i in range(1, 10))
+    beat = "M0 62h8l3-6 3 6h6l3-22 4 40 4-26 3 8h8"
+    ecg = grid + f'<path d="{beat}" fill="none" stroke="#1E1E2E" stroke-width="1.6" stroke-linejoin="round"/><path d="{beat.replace("M0", "M42")}" fill="none" stroke="#1E1E2E" stroke-width="1.6" stroke-linejoin="round"/><path d="M84 62h16" fill="none" stroke="#1E1E2E" stroke-width="1.6"/>'
+    if kind in ("Frontal", "Foto frontal del caso", "Foto frontal"):
+        return ecg + ('<rect x="40" y="30" width="30" height="48" rx="4" fill="none" stroke="#7B5CF0" stroke-width="1.4" stroke-dasharray="4 3"/>' if kind != "Frontal" else "")
+    if kind in ("Oclusal", "Oclusal superior", "Oclusal inferior"):
+        rows = [("Glucosa", 46, "#3F5BF0"), ("Colesterol", 70, "#3F5BF0"), ("LDL", 86, "#E5484D"), ("HDL", 40, "#3F5BF0"), ("Creatinina", 52, "#3F5BF0")]
+        bars = "".join(f'<rect x="8" y="{20+i*15}" width="84" height="9" rx="2" fill="#EEF0FA"/><rect x="8" y="{20+i*15}" width="{w*.84:.0f}" height="9" rx="2" fill="{c}"/>' for i, (_, w, c) in enumerate(rows))
+        return '<rect width="100" height="100" fill="#FFFFFF"/><rect x="8" y="8" width="40" height="5" rx="1.5" fill="#C9D2FF"/>' + bars + '<path d="M70 8v88" stroke="#C9D2FF" stroke-width=".8" stroke-dasharray="2 2"/>'
+    if kind in ("Lateral", "Lateral derecha", "Lateral izquierda"):
+        lat = kind == "Lateral izquierda"
+        ribs = "".join(f'<path d="M50 {24+i*9}q-26 2-34 12M50 {24+i*9}q26 2 34 12" stroke="#D5DCEF" stroke-width="1.4" fill="none" opacity=".8"/>' for i in range(6))
+        if lat:
+            return '<rect width="100" height="100" fill="#0B0F1E"/><ellipse cx="50" cy="56" rx="26" ry="36" fill="#A9B4D6" opacity=".35"/><path d="M50 14v84" stroke="#D5DCEF" stroke-width="3" opacity=".9"/>'
+        return '<rect width="100" height="100" fill="#0B0F1E"/><ellipse cx="33" cy="56" rx="17" ry="30" fill="#A9B4D6" opacity=".45"/><ellipse cx="67" cy="56" rx="17" ry="30" fill="#A9B4D6" opacity=".45"/><path d="M50 14v84" stroke="#D5DCEF" stroke-width="3" opacity=".9"/>' + ribs + '<path d="M36 62c8 10 20 10 24 2" fill="#A9B4D6" opacity=".35"/>'
+    if kind == "Radiografía":  # espirometría: curva flujo-volumen
+        return '<rect width="100" height="100" fill="#FFFFFF"/><path d="M12 84h78M12 84V14" stroke="#C9D2FF" stroke-width="1.2"/><path d="M12 84c6-50 14-62 22-62 10 0 18 30 56 62" fill="none" stroke="#3F5BF0" stroke-width="2.2" stroke-linecap="round"/><path d="M12 84c6-44 12-54 20-54 8 0 16 24 50 54" fill="none" stroke="#C9D2FF" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="34" cy="22" r="3" fill="#E5484D"/>'
+    # tensión: junio alta (rojo) / hoy en rango (verde)
+    hoy = kind in ("Después", "Después del tratamiento")
+    ys = [48, 52, 50, 54, 58, 62, 66] if hoy else [30, 26, 32, 28, 34, 30, 28]
+    col = "#2E8B57" if hoy else "#E5484D"
+    pts = " ".join(f"{14+i*12},{y}" for i, y in enumerate(ys))
+    dots = "".join(f'<circle cx="{14+i*12}" cy="{y}" r="2.6" fill="{col}"/>' for i, y in enumerate(ys))
+    return f'<rect width="100" height="100" fill="#FFFFFF"/><rect x="8" y="56" width="84" height="22" rx="3" fill="#2E8B57" opacity=".1"/><path d="M8 56h84M8 78h84" stroke="#2E8B57" stroke-width=".8" stroke-dasharray="2 2" opacity=".6"/><polyline points="{pts}" fill="none" stroke="{col}" stroke-width="2"/>{dots}'
+
+
 def tile(bg, icon, label, value, delta=""):
     d = f' <span style="font-size: 11px; font-weight: 600; color: #6FD39C">{delta}</span>' if delta else ' <span style="font-size: 11px; font-weight: 600; color: #6FD39C"></span>'
     return f'<div style="flex: 1; min-width: 0; background: #141A33; border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: center"><div style="width: 34px; height: 34px; flex: none; border-radius: 10px; background: {bg}; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg></div><div style="min-width: 0"><p style="margin: 0; font-size: 11px; color: #C3C7DA">{label}</p><p style="margin: 0; font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.1">{value}{d}</p></div></div>'
@@ -187,17 +215,40 @@ def refraction(dark):
             + f'<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {fill}; border: 1px solid {line}; color: {ink}">PIO 14 / 15 mmHg</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {fill}; border: 1px solid {line}; color: {ink}">OCT mácula · normal</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: #E5484D; color: #FFFFFF">OD −0,50 D desde junio</span></div>')
 
 
+def vitals(dark):
+    ink = "#FFFFFF" if dark else "#121833"
+    sub = "#C3C7DA" if dark else "#545B78"
+    fill = "#232B52" if dark else "#FFFFFF"
+    line = "#3A4685" if dark else "#C9D2FF"
+    head = "".join(f'<p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1px; color: {sub}; text-align: center">{h}</p>' for h in ["", "HOY", "JUNIO", "Δ"])
+    def row(label, hoy, junio, delta, hot=False):
+        c = "#E5484D" if hot else ink
+        cells = f'<p style="margin: 0; font-size: 12px; font-weight: 800; color: {ink}">{label}</p>'
+        cells += f'<p style="margin: 0; font-size: 13px; font-weight: 700; color: {c}; text-align: center; font-variant-numeric: tabular-nums">{hoy}</p>'
+        cells += f'<p style="margin: 0; font-size: 13px; font-weight: 600; color: {sub}; text-align: center; font-variant-numeric: tabular-nums">{junio}</p>'
+        cells += f'<p style="margin: 0; font-size: 12px; font-weight: 700; color: {"#E5484D" if hot else "#2E8B57"}; text-align: center">{delta}</p>'
+        return f'<div style="display: grid; grid-template-columns: 64px repeat(3, 1fr); align-items: center; gap: 6px; padding: 8px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}">{cells}</div>'
+    def chip(t, hot=False):
+        return f'<span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {"#E5484D" if hot else fill}; border: 1px solid {"#E5484D" if hot else line}; color: {"#FFFFFF" if hot else ink}">{t}</span>'
+    return (f'<div style="display: grid; grid-template-columns: 64px repeat(3, 1fr); gap: 6px; padding: 0 10px">{head}</div>'
+            + row("TA", "128/82", "142/90", "↓14") + row("FC", "72", "78", "↓6") + row("Glucosa", "98", "104", "↓6") + row("LDL", "138", "141", "↓3", hot=True)
+            + f'<div style="display: flex; gap: 8px; flex-wrap: wrap">{chip("ECG · ritmo sinusal")}{chip("Analítica · 1 fuera de rango")}{chip("LDL 138 mg/dl", True)}</div>')
+
+
 # ----------------------------------------------------------------------------- especificaciones
+ICON_PULSE = '<path d="M3 12h4l2-5 3 10 2-7 1.5 2H21"/>'
 ICON_BODY = '<path d="M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 8h6l2 1 1 6h-2l-1-4v10h-2v-6h-2v6H9V11l-1 4H6l1-6z"/>'
 ICON_SPARK = '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z M5 17l.8 2 2 .8-2 .8L5 22.5l-.8-1.9-2-.8 2-.8z M19 15l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>'
 ICON_EYE = '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
 BADGE = {  # 120×120, misma paleta que los de la dental
     "clinic": {
+        "general": '<path d="M38 14v34a22 22 0 0 0 44 0V14" fill="none" stroke="#C9D2FF" stroke-width="10" stroke-linecap="round"/><path d="M60 70v14a16 16 0 0 0 32 0V72" fill="none" stroke="#7D91FF" stroke-width="9" stroke-linecap="round"/><circle cx="92" cy="60" r="13" fill="#FFFFFF" stroke="#3F5BF0" stroke-width="7"/><path d="M30 14h16M74 14h16" stroke="#C9D2FF" stroke-width="10" stroke-linecap="round"/>',
         "dermatologia": '<circle cx="52" cy="52" r="34" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="12"/><path d="M78 78l26 26" stroke="#7D91FF" stroke-width="14" stroke-linecap="round"/><path d="M40 48c6-10 24-9 26 3 1 11-12 18-22 11-6-4-7-10-4-14z" fill="#3F5BF0"/><circle cx="66" cy="36" r="4" fill="#7D91FF"/>',
         "estetica": '<ellipse cx="60" cy="64" rx="30" ry="36" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M47 60h3M70 60h3" stroke="#3F5BF0" stroke-width="6" stroke-linecap="round"/><path d="M50 78q10 8 20 0" stroke="#3F5BF0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M96 14l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7D91FF"/><path d="M18 90l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#7D91FF"/>',
         "oftalmologia": '<path d="M12 60C28 32 92 32 108 60 92 88 28 88 12 60z" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10" stroke-linejoin="round"/><circle cx="60" cy="60" r="17" fill="#3F5BF0"/><circle cx="60" cy="60" r="7" fill="#121833"/><circle cx="54" cy="53" r="4" fill="#FFFFFF"/>',
     },
     "patient": {
+        "general": '<rect x="34" y="10" width="52" height="100" rx="12" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="8"/><path d="M42 60h8l4-10 6 22 5-16 3 4h10" fill="none" stroke="#3F5BF0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 86h24" stroke="#7D91FF" stroke-width="6" stroke-linecap="round"/>',
         "dermatologia": '<rect x="34" y="10" width="52" height="100" rx="12" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="8"/><rect x="42" y="26" width="36" height="36" rx="8" fill="#E9EDFE"/><path d="M52 44c3-5 12-4 12 2 0 5-6 8-10 5-3-2-3-5-2-7z" fill="#3F5BF0"/><path d="M48 80l8 8 16-16" stroke="#7D91FF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
         "estetica": '<ellipse cx="60" cy="50" rx="30" ry="36" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M60 86v20M44 108h32" stroke="#7D91FF" stroke-width="8" stroke-linecap="round"/><path d="M46 34q-8 12-2 26" stroke="#C9D2FF" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M92 12l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#7D91FF"/>',
         "oftalmologia": '<circle cx="36" cy="64" r="20" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><circle cx="84" cy="64" r="20" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M56 62q4-6 8 0" stroke="#7D91FF" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M16 56l-8-14M104 56l8-14" stroke="#7D91FF" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="64" r="7" fill="#3F5BF0"/><circle cx="84" cy="64" r="7" fill="#3F5BF0"/>',
@@ -310,6 +361,45 @@ SPECS = {
             ("Prepara borradores. La decisión y la firma son del dentista.", "Prepara borradores. La decisión y la firma son del médico."),
         ],
     ),
+    "general": dict(
+        name="Clínica de medicina general", short="Medicina general", adj="general", acc="#16A34A", soft="#DCFCE7",
+        kicker="COOK A ROBOT PARA CLÍNICAS DE MEDICINA GENERAL",
+        card_p="Constantes y analíticas en la ficha, casos clínicos por voz, pruebas unidas al caso y un portal para cada paciente, conectados por agentes de IA.",
+        card_metrics=[("4", "constantes comparadas con la visita anterior"), ("32 s", "caso clínico dictado por voz"), ("7", "agentes de IA adicionales")],
+        ws=("Policlínica Arce", "1 sede · 7 consultas · agentes activos"),
+        hub_p="Constantes dictadas en la consulta, ECG y analíticas unidas al caso y el seguimiento de la tensión explicado en el portal del paciente.",
+        doc="la doctora", widget="Constantes", tab="Constantes", icon=ICON_PULSE,
+        feature=("Constantes y pruebas", "TA, FC, glucosa y analítica, comparadas con la visita anterior."),
+        kpi=("Tensión arterial", "128/82", "↓14"),
+        stats=[("TA", "128/82"), ("LDL", "138"), ("Glucosa", "98")],
+        legend=("Constante fuera de rango", "↓ 14 mmHg menos que en junio"),
+        dict=("Dictado constante a constante:", "«Tensión ciento veintiocho ochenta y dos, frecuencia setenta y dos»"),
+        widget_light=vitals(False), widget_dark=vitals(True), photo=general_svg,
+        labels={"Frontal": "ECG", "Oclusal": "Analítica", "Lateral": "Rx tórax", "Foto frontal del caso": "ECG 12 derivaciones", "Oclusal superior": "Analítica completa", "Lateral derecha": "Rx tórax PA", "Foto frontal": "ECG", "Oclusal inferior": "Analítica · lípidos", "Lateral izquierda": "Rx tórax lateral", "Radiografía": "Espirometría", "Antes del tratamiento": "Tensión en junio", "Después del tratamiento": "Tensión hoy", "Antes": "Tensión en junio", "Después": "Tensión hoy"},
+        portrait="adult", cobrado="19.640 €",
+        T=[
+            ("Ortodoncia infantil", "Control de hipertensión"), ("Brackets · revisión 6", "Chequeo anual"), ("Sellados", "Vacunación"),
+            ("Apiñamiento anterior", "Hipertensión de reciente diagnóstico"), ("Brackets 18 meses", "Analítica + ECG + control a 3 meses"), ("Presupuesto 3.200 €", "Presupuesto 210 €"),
+            ("Cuota ortodoncia · datáfono", "Chequeo anual · datáfono"), ("150 €", "95 €", 2), ("Limpieza · link de pago", "Analítica · link de pago"), ("60 €", "45 €", 2),
+            ("Cuota ortodoncia", "Chequeo anual"), ("Limpieza", "Analítica"), ("Fase 2 · ortodoncia", "Fase 2 · seguimiento"),
+            ("Lo que firma el dentista en la clínica llega solo al portal del paciente. Sin volver a teclear nada.", "Lo que firma la doctora en la clínica llega solo al portal del paciente. Sin volver a teclear nada."),
+            ("El dentista habla y hace fotos. La IA prepara el informe y el presupuesto.", "La doctora habla y adjunta las pruebas. La IA prepara el informe y el plan."),
+            ("Ficha, alertas médicas, fotos y radiografías en una sola vista.", "Ficha, alertas, constantes y analíticas en una sola vista."),
+            ("Martina R. · 9 años", "Martina R. · 62 años"), ("Ortodoncia infantil · revisión 6 de 18", "Hipertensión · control 3 de 4"), ("Brackets", "HTA"),
+            ("Cambio de arco. Encía algo inflamada en el 4.2.", "TA 128/82. Buen control con la nueva pauta."), ("Fotos", "Pruebas"), ("6 fotos intraorales, clasificadas por zona.", "ECG y analítica completa. LDL algo alto."),
+            ("Colocación", "Primera visita"), ("Brackets superiores e inferiores.", "Diagnóstico de hipertensión. Pauta y plan de seguimiento."),
+            ("El dentista habla y hace fotos durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.", "La doctora habla y adjunta las pruebas durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma."),
+            ("Hoy · Gabinete 1", "Hoy · Consulta 1"), ("09:30 · Ortodoncia infantil", "09:30 · Control de hipertensión"), ("10:15 · Brackets", "10:15 · Chequeo anual"), ("12:00 · Sellados", "12:00 · Vacunación"),
+            ("Pablo S. · Brackets", "Pablo S. · Chequeo anual", 2),
+            ("«…cambio de arco, ", "«…tensión ciento veintiocho ochenta y dos, "), ("encía inflamada en el 4.2", "auscultación limpia, glucosa noventa y ocho"), (", reforzar higiene…»", ", control en tres meses…»"),
+            ("6 fotos · 1 dictado", "4 pruebas · 1 dictado"), ("Fotos clasificadas por zona", "Pruebas unidas al caso"), ("3 · Fotos", "3 · Pruebas"),
+            ("CASO CLÍNICO · FOTOS", "CASO CLÍNICO · PRUEBAS"), (" Clasificadas por zona y unidas al caso", " Clasificadas por tipo y unidas al caso"),
+            ("Encía inflamada en el 4.2", "TA 128/82 · FC 72"), ("→ Periodontograma", "→ Constantes"), ("Cambio de arco 0.016 NiTi", "Analítica completa + ECG"), ("Reforzar higiene en casa", "Caminar 30 minutos al día"), ("Próxima revisión en 6 semanas", "Próxima revisión en 3 meses"),
+            ("Revisión 6 de 18", "Control 3 de 4"),
+            ("De fotos, radiografías y dictado salen el informe, el plan y el presupuesto.", "De constantes, pruebas y dictado salen el informe, el plan y el presupuesto."),
+            ("Prepara borradores. La decisión y la firma son del dentista.", "Prepara borradores. La decisión y la firma son de la doctora."),
+        ],
+    ),
     "oftalmologia": dict(
         name="Clínica oftalmológica", short="Oftalmología", adj="oftalmológica", acc="#2563EB", soft="#DBEAFE",
         kicker="COOK A ROBOT PARA CLÍNICAS OFTALMOLÓGICAS",
@@ -361,7 +451,7 @@ def build(slug, base):
         h = raw(h, '<h1 style="margin: 0 0 24px; font-size: clamp(46px, 6.2vw, 88px); line-height: 1; letter-spacing: -2.5px; color: #FFFFFF">', '<h1 style="margin: 0 0 24px; font-size: clamp(40px, 4.7vw, 66px); line-height: 1.02; letter-spacing: -2px; color: #FFFFFF">')
     h = rep(h, "COOK A ROBOT PARA CLÍNICAS DENTALES", sp["kicker"])
     h = raw(h, '<a class="back" href="/#casos">← Volver a Cook a Robot</a>', '<a class="back" href="/clinicas">← Todas las clínicas</a>')
-    # microinteracciones: marcas en la plantilla (valen para las cuatro)
+    # microinteracciones: marcas en la plantilla (valen para todas)
     h = raw(h, ">Grabando<", '><i class="rec"></i>Grabando<')
     h = raw(h, ">03:42<", '><span class="tick">03:42</span><')
     h = raw(h, ">86 % <", '><span class="cnt">86</span> % <')
@@ -439,7 +529,7 @@ def hub(tpl):
     cards = "\n".join(card(s, tpl) for s in ORDER)
     return ('<div class="landing" id="l-clinicas" hidden>\n  <div class="wrap">\n    <a class="back" href="/#casos">← Volver</a>\n    <header class="ahero">\n      <div class="kicker"><i></i>Clínicas</div>\n      <h1>Tu clínica, con agentes de IA.</h1>\n'
             '      <p class="lead">Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Cada especialidad tiene su landing con las pantallas de esa consulta: entra en la tuya.</p>\n'
-            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n  </div>\n</div>\n")
+            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b><b>Medicina general</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n  </div>\n</div>\n")
 
 
 # ----------------------------------------------------------------------------- microinteracciones (una vez)

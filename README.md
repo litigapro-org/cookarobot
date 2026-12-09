@@ -13,17 +13,17 @@ Cada push a `main` lanza el workflow `.github/workflows/pages.yml`, que ejecuta 
 
 ### Rutas
 
-Las landings viven en rutas limpias: `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
+Las landings viven en rutas limpias: `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/clinicas/general`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
 
 El router de `index.html` lee `location.pathname`: `/clinicas/dental` enseña el bloque `id="l-clinicas-dental"`. Los enlaces antiguos con almohadilla (`#hospitales`) se redirigen a la ruta limpia. Para añadir una landing nueva basta con un `<div class="landing" id="l-<ruta>">`, su clave en la lista `L` del router y una tarjeta; `build.py` la recoge sola.
 
 ## Landings de clínicas (generadas)
 
-Las cuatro landings de clínica (dental, dermatología, medicina estética y oftalmología) y el hub `/clinicas` **no se editan en `index.html`**: salen de `tools/clinicas/`.
+Las cinco landings de clínica (dental, dermatología, medicina estética, oftalmología y medicina general) y el hub `/clinicas` **no se editan en `index.html`**: salen de `tools/clinicas/`.
 
 - `tools/clinicas/base.html` — la landing dental importada del artboard de Claude Design, con el token `{SLUG}`. Es la fuente: lo que se cambie aquí sale en las cuatro.
 - `tools/clinicas/card.html` — la tarjeta de sector (home y `/sectores`).
-- `tools/clinicas/gen.py` — una especificación por especialidad (textos, fotos simuladas, iconos y el widget propio: periodontograma, mapa corporal, plan facial, refracción) y la capa de microinteracciones compartida (revelado al hacer scroll, contadores, dictado que se escribe solo, hover en tarjetas y botones). Escribe en `index.html` entre `<!-- clinicas:start -->` y `<!-- clinicas:end -->` y entre `<!-- clinicas-cards:start -->` y `<!-- clinicas-cards:end -->`.
+- `tools/clinicas/gen.py` — una especificación por especialidad (textos, fotos simuladas, iconos y el widget propio: periodontograma, mapa corporal, plan facial, refracción, constantes) y la capa de microinteracciones compartida (revelado al hacer scroll, contadores, dictado que se escribe solo, hover en tarjetas y botones). Escribe en `index.html` entre `<!-- clinicas:start -->` y `<!-- clinicas:end -->` y entre `<!-- clinicas-cards:start -->` y `<!-- clinicas-cards:end -->`.
 
 ```powershell
 python tools/clinicas/gen.py
