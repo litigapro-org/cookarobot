@@ -112,8 +112,7 @@ def main():
             return switch_links(page, es_path)
 
         home = page_for("/", home_title, home_desc)
-        home = home.replace("</head>", json_ld(SITE, lang, "/", home_desc) + "
-</head>", 1)
+        home = home.replace("</head>", json_ld(SITE, lang, "/", home_desc) + "\n</head>", 1)
         write(path_for(lang, "/").lstrip("/") + "index.html", home)
         if lang == "es":
             write("404.html", home)
