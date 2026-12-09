@@ -1,0 +1,91 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-27T13:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "poppins": {
+      "family": "Poppins",
+      "href": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "equipo",
+    "situacion-problema",
+    "propuesta",
+    "c-intro",
+    "portal-lorien",
+    "c-historial",
+    "c-perio",
+    "c-cobros-datos",
+    "c-agenda",
+    "ingesta",
+    "i-app",
+    "i-aprende",
+    "p-intro",
+    "paciente",
+    "p-escritorio",
+    "datos",
+    "agentes-intro",
+    "clinica",
+    "i-dictado",
+    "i-informe",
+    "i-captura",
+    "a-seguimiento",
+    "a-presupuestos",
+    "a-llamadas",
+    "a-cobros",
+    "tecnico",
+    "fases-orden",
+    "precio-detalle",
+    "precio-mes",
+    "precio-condiciones",
+    "extras-ia",
+    "extras-paciente",
+    "servicios",
+    "necesitamos",
+    "pasos",
+    "cierre",
+    "fx-calendario",
+    "fx-f0",
+    "fx-f1",
+    "fx-f2",
+    "fx-f3",
+    "fx-f4",
+    "fx-f5",
+    "fx-f6"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Dónde está hoy la clínica y qué proponemos.",
+      "start": "cover"
+    },
+    "s2": {
+      "before": null,
+      "description": "Las tres piezas: portal de la clínica, ingesta documental y portal del paciente.",
+      "start": "c-historial"
+    },
+    "s3": {
+      "description": "Datos, fases de entrega y precios.",
+      "start": "datos"
+    },
+    "s4": {
+      "before": null,
+      "description": "Ejemplo para Lorien Clínicas y cierre.",
+      "start": "necesitamos"
+    }
+  },
+  "title": "Lorien Clínicas · Propuesta de plataforma con IA"
+}

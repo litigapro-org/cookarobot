@@ -13,6 +13,8 @@ landing. Este script los genera al publicar (no se versionan):
   _site/404.html                  cualquier otra ruta (/hospitales/, /clinicas/dental…):
                                   es la home entera y su router enseña la landing que toque
   _site/sitemap.xml, robots.txt, CNAME, .nojekyll
+  _site/clinicalorien/           copia tal cual de clinicalorien/ (la presentación para Lorien,
+                                  generada por tools/clinicalorien/make.py; no entra en el sitemap)
 
 Cada copia lleva su <title>, <meta name="description">, canonical y Open Graph,
 sacados del h1 y el párrafo de apoyo de la propia landing.
@@ -26,6 +28,7 @@ import shutil
 import sys
 
 SITE = "https://cookarobot.com"
+STATIC = ["clinicalorien"]  # /clinicalorien: la propuesta para Lorien, generada por tools/clinicalorien/make.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -107,6 +110,8 @@ def main():
     for f in ("CNAME", ".nojekyll"):
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy(os.path.join(HERE, f), out)
+    for d in STATIC:  # carpetas que se sirven tal cual (ya generadas, fuera del router)
+        shutil.copytree(os.path.join(HERE, d), os.path.join(out, d))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

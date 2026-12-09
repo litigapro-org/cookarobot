@@ -1,0 +1,41 @@
+<section id="tecnico" data-transition="fade">
+<p class="eyebrow">DETALLE TÉCNICO</p>
+<h2 class="head" style="margin-bottom:24px">Qué hay que construir</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:24px">
+<div class="rise" style="--i:0; display:flex; flex-direction:column; gap:14px; padding:30px 36px; border-radius:24px; background:#121833; color:#F2F3F9">
+<p class="tag" style="color:#7D91FF">CLÍNICA E INGESTA</p>
+<ul class="pl" style="color:#C3C7DA; gap:8px">
+<li>Sustituir Gesden: migrar todos sus datos y apagarlo</li>
+<li>Modelo de datos: pacientes, citas, expedientes, documentos y facturas</li>
+<li>Ingesta: audio a texto y extracción de datos con IA al expediente</li>
+<li>Informe, plan y presupuesto desde plantillas, con firma del dentista</li>
+<li>Agenda con huecos, lista de espera y recordatorios por email y WhatsApp</li>
+<li>Cobros con Stripe (tarjeta, enlace y SEPA) y facturas VeriFactu</li>
+<li>Roles, permisos por fila y registro de accesos y acciones</li>
+</ul>
+</div>
+<div class="rise" style="--i:1; display:flex; flex-direction:column; gap:14px; padding:30px 36px; border-radius:24px; background:#FFFFFF; border:2px solid #E6E7EE">
+<p class="tag">PORTAL DEL PACIENTE</p>
+<ul class="pl" style="gap:8px">
+<li>Web app adaptada a móvil y escritorio</li>
+<li>Acceso con código por SMS, sin contraseñas</li>
+<li>Citas sobre los huecos reales: pedir, mover y cancelar</li>
+<li>Visor del estudio: fotos antes y después, vídeo y fases</li>
+<li>Aceptación y firma electrónica de presupuestos y consentimientos</li>
+<li>Pagos con Stripe (único, por fases o domiciliado) y facturas</li>
+<li>Cuestionario de salud, subida de documentos y mensajes</li>
+</ul>
+</div>
+</div>
+<div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-top:18px">
+<p class="small" style="font-weight:700; margin-right:8px">Stack</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">Supabase: Postgres, Auth, Storage</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">Vertex AI</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">Stripe</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">WhatsApp Business</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">VeriFactu</p>
+<p class="small" style="padding:6px 16px; border-radius:999px; background:#EEF0FA">Región UE</p>
+</div>
+<div class="foot"><p class="foot-t">Cook a Robot · Propuesta para Lorien Clínicas · Confidencial</p><p class="foot-t pg"></p></div>
+<aside>Para el equipo de desarrollo. Infraestructura en cuentas a nombre de la clínica (Supabase y Google Cloud, región UE), con Row Level Security en todas las tablas de pacientes. La IA documenta y redacta borradores; lo clínico sale siempre con la firma del profesional. El asistente del paciente no da consejo clínico. Pendiente de confirmar en el diagnóstico: versión de Gesden (escritorio con SQL Server o en la nube) y cómo se actualiza su base de datos. Migración en dos pasos: mientras se construye, se sincroniza desde Gesden para que la clínica siga trabajando; al final, migración completa (fichas, historiales, citas, facturas, fotos de pCloud y radiografías) y se apaga Gesden.</aside>
+</section>
