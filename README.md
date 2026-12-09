@@ -18,7 +18,7 @@ Cada push a `main` publica automáticamente. No hay build: lo que hay en el repo
 
 ## Puesta en marcha (una sola vez)
 
-1. **Crear el repositorio** en la organización `cookarobot` de GitHub (público; GitHub Pages con dominio propio en repo privado requiere plan de pago) y subir este contenido (desde GitHub Desktop: *Add local repository* → *Publish repository*).
+1. **Hacer público el repo** `litigapro-org/cookarobot` (Settings → General → Danger Zone → *Change visibility*). GitHub Pages en un repo privado exige plan de pago; la página ya es pública en la web, así que no expone nada nuevo.
 2. **Activar Pages**: Settings → Pages → *Build and deployment* → Source: *Deploy from a branch* → Branch `main`, carpeta `/ (root)` → Save.
 3. **Dominio**: en esa misma pantalla, *Custom domain* = `cookarobot.com` → Save. Cuando el DNS resuelva, marcar *Enforce HTTPS*.
 4. **DNS en Hostinger** (panel del dominio → DNS / Name servers → registros):
@@ -28,7 +28,7 @@ Cada push a `main` publica automáticamente. No hay build: lo que hay en el repo
      - `185.199.109.153`
      - `185.199.110.153`
      - `185.199.111.153`
-   - Añadir un `CNAME` para `www` → `<organización>.github.io` (por ejemplo `cookarobot.github.io`).
+   - Añadir un `CNAME` para `www` → `litigapro-org.github.io`.
    - Propaga en minutos, hasta unas horas como mucho.
 5. Comprobar: `https://cookarobot.com` debe servir la página con candado.
 
