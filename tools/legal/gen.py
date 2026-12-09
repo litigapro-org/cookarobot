@@ -22,9 +22,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 TITULAR = dict(
     nombre="Cook a Robot",
-    razon_social=None,  # p. ej. "Cook a Robot, S.L."
+    razon_social="Santana Digital, S.L.",
     nif=None,
-    domicilio=None,
+    domicilio="Calle del Calvario, 13, 28012 Madrid (España)",
     registro=None,  # p. ej. "Registro Mercantil de Madrid, tomo …, folio …, hoja …"
     email="team@cookarobot.com",
     web="https://cookarobot.com",
@@ -90,7 +90,7 @@ def page(slug, kicker, title, body):
 
 def titular_box():
     T = TITULAR
-    rows = [("Titular", T["razon_social"] or T["nombre"])]
+    rows = [("Titular", (T["razon_social"] + f" (titular de la marca {T['nombre']})") if T["razon_social"] else T["nombre"])]
     if T["nif"]:
         rows.append(("NIF", T["nif"]))
     if T["domicilio"]:
