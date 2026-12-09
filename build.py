@@ -30,7 +30,7 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "i18n"))
-from web_i18n import LANGS, alternates, faltan, load, localize, path_for, switch_links  # noqa: E402
+from web_i18n import LANGS, alternates, faltan, json_ld, load, localize, path_for, switch_links  # noqa: E402
 
 SITE = "https://cookarobot.com"
 STATIC = ["clinicalorien", "fonts"]  # /clinicalorien: la propuesta para Lorien (tools/clinicalorien/make.py); /fonts: Poppins local (tools/fonts.py)
@@ -112,6 +112,8 @@ def main():
             return switch_links(page, es_path)
 
         home = page_for("/", home_title, home_desc)
+        home = home.replace("</head>", json_ld(SITE, lang, "/", home_desc) + "
+</head>", 1)
         write(path_for(lang, "/").lstrip("/") + "index.html", home)
         if lang == "es":
             write("404.html", home)

@@ -125,3 +125,17 @@ def faltan(lang, strings_json=os.path.join(HERE, "strings.json")):
     """Frases de strings.json sin traducción en <lang>."""
     dic = load(lang)
     return [r["t"] for r in json.load(io.open(strings_json, encoding="utf-8")) if r["t"] not in dic]
+
+
+def json_ld(site, lang, es_path, name_desc):
+    """Datos estructurados (schema.org) de la home: Organization + WebSite, para la ficha de marca en Google."""
+    org = {
+        "@type": "Organization", "@id": site + "/#org", "name": "Cook a Robot", "legalName": "Santana Digital, S.L.",
+        "url": site + "/", "email": "team@cookarobot.com", "description": name_desc,
+        "address": {"@type": "PostalAddress", "streetAddress": "Calle del Calvario, 13", "postalCode": "28012", "addressLocality": "Madrid", "addressCountry": "ES"},
+        "brand": [{"@type": "Brand", "name": n} for n in ("Cook a Robot", "LitigaPro Agents", "DocPro Agents", "AnalystPro Agents")],
+    }
+    web = {"@type": "WebSite", "url": site + path_for(lang, "/"), "name": "Cook a Robot", "inLanguage": lang, "publisher": {"@id": site + "/#org"}}
+    data = {"@context": "https://schema.org", "@graph": [org, web]}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
