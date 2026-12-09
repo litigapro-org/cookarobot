@@ -92,8 +92,8 @@ def main():
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         '<meta name="robots" content="noindex, nofollow">\n'
         f'<meta name="description" content="{title}. Presentación de Cook a Robot.">\n'
-        '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-        f"{fonts}\n<style>{BASE_CSS}</style>\n<style>\n{css}\n</style>\n</head>\n<body>\n"
+        '<link rel="stylesheet" href="/fonts/poppins.css">'  # Poppins local (tools/fonts.py): sin llamadas a Google
+        f"\n<style>{BASE_CSS}</style>\n<style>\n{css}\n</style>\n</head>\n<body>\n"
         '<div id="stage">\n' + "\n".join(sections) + "\n</div>\n"
         '<div id="bar"></div>\n'
         '<div id="hint">← → para pasar · F pantalla completa</div>\n'

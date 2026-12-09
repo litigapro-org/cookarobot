@@ -15,6 +15,8 @@ landing. Este script los genera al publicar (no se versionan):
   _site/sitemap.xml, robots.txt, CNAME, .nojekyll
   _site/clinicalorien/           copia tal cual de clinicalorien/ (la presentación para Lorien,
                                   generada por tools/clinicalorien/make.py; no entra en el sitemap)
+  _site/fonts/                    Poppins servida desde el propio dominio (tools/fonts.py)
+  _site/privacidad.html…          las páginas legales de pages/ (tools/legal/gen.py), en el sitemap
 
 Cada copia lleva su <title>, <meta name="description">, canonical y Open Graph,
 sacados del h1 y el párrafo de apoyo de la propia landing.
@@ -28,7 +30,8 @@ import shutil
 import sys
 
 SITE = "https://cookarobot.com"
-STATIC = ["clinicalorien"]  # /clinicalorien: la propuesta para Lorien, generada por tools/clinicalorien/make.py
+STATIC = ["clinicalorien", "fonts"]  # /clinicalorien: la propuesta para Lorien (tools/clinicalorien/make.py); /fonts: Poppins local (tools/fonts.py)
+PAGES = "pages"  # páginas sueltas fuera del router (aviso legal, privacidad, cookies), generadas por tools/legal/gen.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -111,7 +114,11 @@ def main():
         if os.path.exists(os.path.join(HERE, f)):
             shutil.copy(os.path.join(HERE, f), out)
     for d in STATIC:  # carpetas que se sirven tal cual (ya generadas, fuera del router)
-        shutil.copytree(os.path.join(HERE, d), os.path.join(out, d))
+        shutil.copytree(os.path.join(HERE, d), os.path.join(out, d), ignore=shutil.ignore_patterns("google.css"))
+    for f in sorted(os.listdir(os.path.join(HERE, PAGES))):  # /privacidad ← privacidad.html
+        if f.endswith(".html"):
+            shutil.copy(os.path.join(HERE, PAGES, f), out)
+            urls.append(SITE + "/" + f[:-5])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
