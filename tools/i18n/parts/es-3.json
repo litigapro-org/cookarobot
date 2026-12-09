@@ -1,0 +1,2806 @@
+[
+{
+"t": "Impacto cuantificado en el resultado",
+"k": "text"
+},
+{
+"t": "Pregunta a tu cartera como a un analista",
+"k": "text"
+},
+{
+"t": "\"¿Qué participadas llevan dos cierres por debajo de EBITDA presupuestado?\" Responde con cifras, gráficos y contexto sobre tus datos reales.",
+"k": "text"
+},
+{
+"t": "Comparativas entre compañías y periodos",
+"k": "text"
+},
+{
+"t": "Disponible desde cualquier pantalla",
+"k": "text"
+},
+{
+"t": "Reporting a tres niveles",
+"k": "text"
+},
+{
+"t": "Participadas, inversores y comité, cada uno con su informe",
+"k": "text"
+},
+{
+"t": "El mismo análisis genera el feedback a cada participada, el reporting a inversores y LPs y el pack del comité. Tú revisas y envías.",
+"k": "text"
+},
+{
+"t": "Feedback de resultados por participada",
+"k": "text"
+},
+{
+"t": "Reporting a inversores y LPs con tu plantilla",
+"k": "text"
+},
+{
+"t": "Pack de comité con desviaciones y decisiones",
+"k": "text"
+},
+{
+"t": "De los P&L al comité: lectura → análisis → desviaciones → reporting",
+"k": "text"
+},
+{
+"t": "P&L de participadas",
+"k": "text"
+},
+{
+"t": "Cada sociedad reporta en su formato; el analista lo recoge y lo normaliza.",
+"k": "text"
+},
+{
+"t": "Lee cada línea del P&L y la cuadra con presupuesto y forecast.",
+"k": "text"
+},
+{
+"t": "NOI",
+"k": "text"
+},
+{
+"t": "Causa, impacto y acción propuesta para cada desviación.",
+"k": "text"
+},
+{
+"t": "Genera feedback a participadas, reporting a inversores y pack de comité.",
+"k": "text"
+},
+{
+"t": "Inversor",
+"k": "text"
+},
+{
+"t": "El equipo revisa, envía y decide con la información antes del comité.",
+"k": "text"
+},
+{
+"t": "Análisis de P&L y preguntas en lenguaje natural",
+"k": "text"
+},
+{
+"t": "Causa, impacto y acción por participada",
+"k": "text"
+},
+{
+"t": "Participadas, inversores y LPs, comité",
+"k": "text"
+},
+{
+"t": "Consolidación y modelo financiero por compañía",
+"k": "text"
+},
+{
+"t": "Excel, ERP, PMS, data rooms y herramientas de gestión de activos",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de fondos de inversión, real estate y vcs corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "¿Cómo de preciso es el análisis?",
+"k": "text"
+},
+{
+"t": "Línea a línea y con trazabilidad: cada cifra enlaza con su origen en el P&L de la participada. Lo que no cuadra se marca, nunca se rellena.",
+"k": "text"
+},
+{
+"t": "¿Podemos definir nuestros propios umbrales?",
+"k": "text"
+},
+{
+"t": "Sí. Qué se considera desviación, por KPI, participada o periodo, lo defines tú. El analista aplica tus reglas y explica cada alerta.",
+"k": "text"
+},
+{
+"t": "No. Les quita consolidar y maquetar informes y les deja decidir. El comité recibe la información antes y con la causa explicada.",
+"k": "text"
+},
+{
+"t": "Elegimos el cierre mensual de un grupo de participadas y medimos días de cierre, desviaciones detectadas y horas de preparación de informes durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos el análisis de P&L y el reporting de participadas y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "El centro y el paciente en el mismo sistema, mantenido por agentes.",
+"k": "text"
+},
+{
+"t": "Citas, recordatorios, caso clínico, presupuestos y seguimiento del tratamiento. Los agentes mantienen al día las dos caras del mismo dato: lo que ve el equipo de la clínica y lo que ve el paciente en su portal.",
+"k": "text"
+},
+{
+"t": "Pide una demo para tu centro",
+"k": "text"
+},
+{
+"t": "agenda atendida",
+"k": "text"
+},
+{
+"t": "Citas que dependen de llamar",
+"k": "text"
+},
+{
+"t": "Confirmaciones y recordatorios hechos a mano, uno a uno.",
+"k": "text"
+},
+{
+"t": "Presupuestos perdidos",
+"k": "text"
+},
+{
+"t": "Entre papel, WhatsApp y el software de gestión.",
+"k": "text"
+},
+{
+"t": "Paciente a ciegas",
+"k": "text"
+},
+{
+"t": "No sabe en qué punto está su tratamiento hasta que pregunta.",
+"k": "text"
+},
+{
+"t": "Citas confirmadas sin que nadie llame",
+"k": "text"
+},
+{
+"t": "El agente confirma, recuerda y recoloca huecos por WhatsApp, SMS o email. La agenda se mantiene llena sola.",
+"k": "text"
+},
+{
+"t": "Confirmación y recordatorio automáticos",
+"k": "text"
+},
+{
+"t": "Lista de espera y huecos cubiertos",
+"k": "text"
+},
+{
+"t": "Sin llamadas manuales",
+"k": "text"
+},
+{
+"t": "Agenda · hoy",
+"k": "text"
+},
+{
+"t": "Citas confirmadas, recordadas y recolocadas por el agente. Nadie llama.",
+"k": "text"
+},
+{
+"t": "Lista de espera",
+"k": "text"
+},
+{
+"t": "Confirmar 4",
+"k": "text"
+},
+{
+"t": "citas",
+"k": "text"
+},
+{
+"t": "confirmadas",
+"k": "text"
+},
+{
+"t": "en lista de espera",
+"k": "text"
+},
+{
+"t": "Hora",
+"k": "text"
+},
+{
+"t": "Tratamiento",
+"k": "text"
+},
+{
+"t": "Box",
+"k": "text"
+},
+{
+"t": "García, M.",
+"k": "text"
+},
+{
+"t": "Revisión + limpieza",
+"k": "text"
+},
+{
+"t": "Box 2",
+"k": "text"
+},
+{
+"t": "confirmada",
+"k": "text"
+},
+{
+"t": "Ortega, L.",
+"k": "text"
+},
+{
+"t": "Endodoncia",
+"k": "text"
+},
+{
+"t": "Box 4",
+"k": "text"
+},
+{
+"t": "Vidal, A.",
+"k": "text"
+},
+{
+"t": "Implante · fase 2",
+"k": "text"
+},
+{
+"t": "Box 1",
+"k": "text"
+},
+{
+"t": "Pons, C.",
+"k": "text"
+},
+{
+"t": "Ortodoncia · control",
+"k": "text"
+},
+{
+"t": "Box 3",
+"k": "text"
+},
+{
+"t": "reprogramada",
+"k": "text"
+},
+{
+"t": "Rius, M.",
+"k": "text"
+},
+{
+"t": "Carillas · presupuesto",
+"k": "text"
+},
+{
+"t": "— hueco cubierto",
+"k": "text"
+},
+{
+"t": "Lista de espera · S. Mora",
+"k": "text"
+},
+{
+"t": "Caso clínico",
+"k": "text"
+},
+{
+"t": "Historia, diagnóstico e imágenes en un solo sitio",
+"k": "text"
+},
+{
+"t": "Cada visita actualiza el caso clínico. El presupuesto y el plan de tratamiento se generan desde ahí.",
+"k": "text"
+},
+{
+"t": "Plan de tratamiento desde el caso",
+"k": "text"
+},
+{
+"t": "Presupuesto generado y enviado",
+"k": "text"
+},
+{
+"t": "Imágenes y notas en su sitio",
+"k": "text"
+},
+{
+"t": "Historia clínica · García, M.",
+"k": "text"
+},
+{
+"t": "Cada visita actualiza el caso. El presupuesto y el plan de tratamiento salen de aquí.",
+"k": "text"
+},
+{
+"t": "Imágenes",
+"k": "text"
+},
+{
+"t": "Enviar presupuesto",
+"k": "text"
+},
+{
+"t": "visitas",
+"k": "text"
+},
+{
+"t": "tratamientos activos",
+"k": "text"
+},
+{
+"t": "presupuestos aceptados",
+"k": "text"
+},
+{
+"t": "alergia",
+"k": "text"
+},
+{
+"t": "Fecha",
+"k": "text"
+},
+{
+"t": "Visita",
+"k": "text"
+},
+{
+"t": "Doctor",
+"k": "text"
+},
+{
+"t": "06 nov",
+"k": "text"
+},
+{
+"t": "Revisión · caries 36",
+"k": "text"
+},
+{
+"t": "Dra. Vera",
+"k": "text"
+},
+{
+"t": "12 oct",
+"k": "text"
+},
+{
+"t": "Limpieza",
+"k": "text"
+},
+{
+"t": "Hig. Marta",
+"k": "text"
+},
+{
+"t": "03 sep",
+"k": "text"
+},
+{
+"t": "Endodoncia 46 · fase 2",
+"k": "text"
+},
+{
+"t": "Dr. Soler",
+"k": "text"
+},
+{
+"t": "20 jul",
+"k": "text"
+},
+{
+"t": "Endodoncia 46 · fase 1",
+"k": "text"
+},
+{
+"t": "Plan de tratamiento · generado",
+"k": "text"
+},
+{
+"t": "Pieza",
+"k": "text"
+},
+{
+"t": "Obturación",
+"k": "text"
+},
+{
+"t": "propuesto",
+"k": "text"
+},
+{
+"t": "Corona",
+"k": "text"
+},
+{
+"t": "aceptado",
+"k": "text"
+},
+{
+"t": "Férula nocturna",
+"k": "text"
+},
+{
+"t": "Alergia",
+"k": "text"
+},
+{
+"t": "Penicilina · detectada por el agente en la historia",
+"k": "text"
+},
+{
+"t": "Portal del paciente",
+"k": "text"
+},
+{
+"t": "El paciente ve lo mismo que la clínica, en su idioma",
+"k": "text"
+},
+{
+"t": "Próxima cita, tratamiento en curso, presupuesto aceptado, pagos. Todo actualizado por los mismos agentes.",
+"k": "text"
+},
+{
+"t": "Estado del tratamiento en tiempo real",
+"k": "text"
+},
+{
+"t": "Presupuestos para aceptar en un clic",
+"k": "text"
+},
+{
+"t": "Comunicación en el canal que prefiera",
+"k": "text"
+},
+{
+"t": "Portal del paciente · García, M.",
+"k": "text"
+},
+{
+"t": "Lo que ve el paciente: lo mismo que la clínica, actualizado por los mismos agentes.",
+"k": "text"
+},
+{
+"t": "Cambiar cita",
+"k": "text"
+},
+{
+"t": "Aceptar presupuesto",
+"k": "text"
+},
+{
+"t": "Jue 12",
+"k": "text"
+},
+{
+"t": "próxima cita · 09:00",
+"k": "text"
+},
+{
+"t": "tratamientos en curso",
+"k": "text"
+},
+{
+"t": "presupuesto aceptado",
+"k": "text"
+},
+{
+"t": "pendiente de pago",
+"k": "text"
+},
+{
+"t": "Tu tratamiento",
+"k": "text"
+},
+{
+"t": "Endodoncia 46",
+"k": "text"
+},
+{
+"t": "hecho",
+"k": "text"
+},
+{
+"t": "Corona 46",
+"k": "text"
+},
+{
+"t": "Obturación 36",
+"k": "text"
+},
+{
+"t": "Mensajes",
+"k": "text"
+},
+{
+"t": "Cuándo",
+"k": "text"
+},
+{
+"t": "Mensaje",
+"k": "text"
+},
+{
+"t": "hoy 08:10",
+"k": "text"
+},
+{
+"t": "Recordatorio: jueves 12 a las 09:00 · Box 2",
+"k": "text"
+},
+{
+"t": "05 nov",
+"k": "text"
+},
+{
+"t": "Tu presupuesto (corona 46) está listo para aceptar",
+"k": "text"
+},
+{
+"t": "03 nov",
+"k": "text"
+},
+{
+"t": "Cita reprogramada: lunes 3 → jueves 12",
+"k": "text"
+},
+{
+"t": "20 oct",
+"k": "text"
+},
+{
+"t": "Instrucciones tras la endodoncia",
+"k": "text"
+},
+{
+"t": "Del primer contacto al tratamiento: clínica y paciente en el mismo flujo",
+"k": "text"
+},
+{
+"t": "Llama, escribe o reserva por el canal que prefiera.",
+"k": "text"
+},
+{
+"t": "Teléfono",
+"k": "text"
+},
+{
+"t": "Web",
+"k": "text"
+},
+{
+"t": "Confirma, recuerda y recoloca huecos sin que nadie llame.",
+"k": "text"
+},
+{
+"t": "Cita",
+"k": "text"
+},
+{
+"t": "Recordatorio",
+"k": "text"
+},
+{
+"t": "Huecos",
+"k": "text"
+},
+{
+"t": "Agente + clínica",
+"k": "text"
+},
+{
+"t": "Historia, diagnóstico e imágenes actualizados en cada visita.",
+"k": "text"
+},
+{
+"t": "Historia",
+"k": "text"
+},
+{
+"t": "Diagnóstico",
+"k": "text"
+},
+{
+"t": "Plan y presupuesto generados desde el caso; seguimiento automático.",
+"k": "text"
+},
+{
+"t": "Plan",
+"k": "text"
+},
+{
+"t": "Seguimiento",
+"k": "text"
+},
+{
+"t": "Comunicación",
+"k": "text"
+},
+{
+"t": "Cada cambio llega al paciente por su canal.",
+"k": "text"
+},
+{
+"t": "Paciente al día",
+"k": "text"
+},
+{
+"t": "Su portal muestra lo mismo que ve la clínica, siempre actualizado.",
+"k": "text"
+},
+{
+"t": "Pagos",
+"k": "text"
+},
+{
+"t": "Citas",
+"k": "text"
+},
+{
+"t": "Agenda inteligente",
+"k": "text"
+},
+{
+"t": "Confirmaciones, recordatorios y huecos",
+"k": "text"
+},
+{
+"t": "Historia, diagnóstico, imágenes y plan",
+"k": "text"
+},
+{
+"t": "Generados y aceptados online",
+"k": "text"
+},
+{
+"t": "Su tratamiento, siempre al día",
+"k": "text"
+},
+{
+"t": "Tu software de gestión actual",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de hospitales y clínicas corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "No. Los agentes se conectan a él y mantienen al día las dos vistas: clínica y paciente.",
+"k": "text"
+},
+{
+"t": "¿Por qué canal habla el agente con el paciente?",
+"k": "text"
+},
+{
+"t": "Por el que el paciente prefiera: WhatsApp, SMS o email. Siempre identificado como asistente de la clínica.",
+"k": "text"
+},
+{
+"t": "¿Qué pasa con los datos clínicos?",
+"k": "text"
+},
+{
+"t": "Se quedan en tu sistema. Los agentes leen y escriben con los permisos que defines y todo queda registrado.",
+"k": "text"
+},
+{
+"t": "Empezamos por la agenda: medimos citas confirmadas, huecos cubiertos y horas de teléfono durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos la agenda y el seguimiento de pacientes y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Tu clínica, con agentes de IA.",
+"k": "text"
+},
+{
+"t": "Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Cada especialidad tiene su landing con las pantallas de esa consulta: entra en la tuya.",
+"k": "text"
+},
+{
+"t": "Dental",
+"k": "text"
+},
+{
+"t": "Dermatología",
+"k": "text"
+},
+{
+"t": "Medicina estética",
+"k": "text"
+},
+{
+"t": "Oftalmología",
+"k": "text"
+},
+{
+"t": "Medicina general",
+"k": "text"
+},
+{
+"t": "← Todas las clínicas",
+"k": "text"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS DENTALES",
+"k": "text"
+},
+{
+"t": "Tu clínica",
+"k": "text"
+},
+{
+"t": "dental,",
+"k": "text"
+},
+{
+"t": "con agentes de IA",
+"k": "text"
+},
+{
+"t": "Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Conectados y trabajando con agentes de IA.",
+"k": "text"
+},
+{
+"t": "Pide una demo",
+"k": "text"
+},
+{
+"t": "Ver el producto",
+"k": "text"
+},
+{
+"t": "Consulta en directo",
+"k": "text"
+},
+{
+"t": "Grabando",
+"k": "text"
+},
+{
+"t": "PS",
+"k": "text"
+},
+{
+"t": "Pablo S.",
+"k": "text"
+},
+{
+"t": "Brackets · revisión 6",
+"k": "text"
+},
+{
+"t": "Alergia: látex",
+"k": "text"
+},
+{
+"t": "Ortodoncia",
+"k": "text"
+},
+{
+"t": "DICTADO POR VOZ",
+"k": "text"
+},
+{
+"t": "«16 vestibular, cuatro milímetros, sangra. Encía inflamada en el 4.2. Cambio de arco…»",
+"k": "text"
+},
+{
+"t": "LA IA ENTIENDE",
+"k": "text"
+},
+{
+"t": "· bolsa 4 mm, sangra",
+"k": "text"
+},
+{
+"t": "· encía inflamada",
+"k": "text"
+},
+{
+"t": "· arco 0.016 NiTi",
+"k": "text"
+},
+{
+"t": "3 FOTOS · POR ZONA",
+"k": "text"
+},
+{
+"t": "INFORME · BORRADOR IA",
+"k": "text"
+},
+{
+"t": "Bolsa de 4 mm en 16 V con sangrado al sondaje.",
+"k": "text"
+},
+{
+"t": "Gingivitis localizada en 4.2; refuerzo de higiene.",
+"k": "text"
+},
+{
+"t": "Cambio de arco 0.016 NiTi. Revisión en 6 semanas.",
+"k": "text"
+},
+{
+"t": "Enviar al portal",
+"k": "text"
+},
+{
+"t": "Enviado · lo ha visto",
+"k": "text"
+},
+{
+"t": "activos",
+"k": "text"
+},
+{
+"t": "LLAMADAS",
+"k": "text"
+},
+{
+"t": "Llamando a Hugo M.…",
+"k": "text"
+},
+{
+"t": "Cita de mañana confirmada",
+"k": "text"
+},
+{
+"t": "CASO CLÍNICO",
+"k": "text"
+},
+{
+"t": "Redactando el informe…",
+"k": "text"
+},
+{
+"t": "Informe listo para firmar",
+"k": "text"
+},
+{
+"t": "COBROS",
+"k": "text"
+},
+{
+"t": "Cobrando 150 €…",
+"k": "text"
+},
+{
+"t": "150 € cobrados · VeriFactu",
+"k": "text"
+},
+{
+"t": "LA PLATAFORMA",
+"k": "text"
+},
+{
+"t": "Tres piezas que trabajan juntas",
+"k": "text"
+},
+{
+"t": "Lo que firma el dentista en la clínica llega solo al portal del paciente. Sin volver a teclear nada.",
+"k": "text"
+},
+{
+"t": "01 · CLÍNICA",
+"k": "text"
+},
+{
+"t": "Portal de la clínica",
+"k": "text"
+},
+{
+"t": "Agenda, pacientes, cobros y un copiloto al que se le habla.",
+"k": "text"
+},
+{
+"t": "02 · CASOS CLÍNICOS",
+"k": "text"
+},
+{
+"t": "Casos clínicos con IA",
+"k": "text"
+},
+{
+"t": "El dentista habla y hace fotos. La IA prepara el informe y el presupuesto.",
+"k": "text"
+},
+{
+"t": "03 · PACIENTE",
+"k": "text"
+},
+{
+"t": "Citas, su estudio, presupuesto, pagos y mensajes, desde el móvil.",
+"k": "text"
+},
+{
+"t": "Todo lo que hoy hacéis en el software de gestión, en una herramienta vuestra y con IA.",
+"k": "text"
+},
+{
+"t": "Pacientes e historial",
+"k": "text"
+},
+{
+"t": "Ficha, alertas médicas, fotos y radiografías en una sola vista.",
+"k": "text"
+},
+{
+"t": "Semana de un vistazo, lista de espera y recordatorios por WhatsApp.",
+"k": "text"
+},
+{
+"t": "Periodontograma",
+"k": "text"
+},
+{
+"t": "Las dos arcadas, comparadas con la revisión anterior.",
+"k": "text"
+},
+{
+"t": "Datáfono, link de pago y domiciliación, con VeriFactu.",
+"k": "text"
+},
+{
+"t": "HISTORIAL",
+"k": "text"
+},
+{
+"t": "Martina R. · 9 años",
+"k": "text"
+},
+{
+"t": "Ortodoncia infantil · revisión 6 de 18",
+"k": "text"
+},
+{
+"t": "Brackets",
+"k": "text"
+},
+{
+"t": "Cambio de arco. Encía algo inflamada en el 4.2.",
+"k": "text"
+},
+{
+"t": "3 oct",
+"k": "text"
+},
+{
+"t": "Fotos",
+"k": "text"
+},
+{
+"t": "6 fotos intraorales, clasificadas por zona.",
+"k": "text"
+},
+{
+"t": "1 sep",
+"k": "text"
+},
+{
+"t": "Colocación",
+"k": "text"
+},
+{
+"t": "Brackets superiores e inferiores.",
+"k": "text"
+},
+{
+"t": "PERIODONTOGRAMA · PABLO S.",
+"k": "text"
+},
+{
+"t": "Bolsa &gt; 4 mm y sangrado",
+"k": "text"
+},
+{
+"t": "↓ 3 bolsas menos que en junio",
+"k": "text"
+},
+{
+"t": "Sangrado",
+"k": "text"
+},
+{
+"t": "Bolsas &gt; 4 mm",
+"k": "text"
+},
+{
+"t": "Movilidad",
+"k": "text"
+},
+{
+"t": "Dictado diente a diente:",
+"k": "text"
+},
+{
+"t": "«16 vestibular, 4 milímetros, sangra»",
+"k": "text"
+},
+{
+"t": "COBROS Y FACTURAS",
+"k": "text"
+},
+{
+"t": "Cobrado en diciembre",
+"k": "text"
+},
+{
+"t": "↑ 12 % frente a noviembre",
+"k": "text"
+},
+{
+"t": "Cuota ortodoncia",
+"k": "text"
+},
+{
+"t": "Datáfono · F-2026-0412",
+"k": "text"
+},
+{
+"t": "Link de pago · F-2026-0413",
+"k": "text"
+},
+{
+"t": "Fase 2 · ortodoncia",
+"k": "text"
+},
+{
+"t": "Domiciliación SEPA",
+"k": "text"
+},
+{
+"t": "Pendiente",
+"k": "text"
+},
+{
+"t": "VeriFactu ✓",
+"k": "text"
+},
+{
+"t": "Cada factura, registrada y con su QR",
+"k": "text"
+},
+{
+"t": "Al día",
+"k": "text"
+},
+{
+"t": "CASO CLÍNICO · FOTOS",
+"k": "text"
+},
+{
+"t": "Clasificadas por zona y unidas al caso",
+"k": "text"
+},
+{
+"t": "El dentista habla y hace fotos durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text"
+},
+{
+"t": "Hoy · Gabinete 1",
+"k": "text"
+},
+{
+"t": "Elige paciente",
+"k": "text"
+},
+{
+"t": "Martina R.",
+"k": "text"
+},
+{
+"t": "09:30 · Ortodoncia infantil",
+"k": "text"
+},
+{
+"t": "10:15 · Brackets",
+"k": "text"
+},
+{
+"t": "Elena G.",
+"k": "text"
+},
+{
+"t": "11:00 · Primera visita",
+"k": "text"
+},
+{
+"t": "Hugo M.",
+"k": "text"
+},
+{
+"t": "12:00 · Sellados",
+"k": "text"
+},
+{
+"t": "1 · Paciente",
+"k": "text"
+},
+{
+"t": "Pablo S. · Brackets",
+"k": "text"
+},
+{
+"t": "«…cambio de arco,",
+"k": "text"
+},
+{
+"t": "encía inflamada en el 4.2",
+"k": "text"
+},
+{
+"t": ", reforzar higiene…»",
+"k": "text"
+},
+{
+"t": "Sigue grabando con la pantalla bloqueada",
+"k": "text"
+},
+{
+"t": "2 · Dictado",
+"k": "text"
+},
+{
+"t": "Revisar y enviar",
+"k": "text"
+},
+{
+"t": "6 fotos · 1 dictado",
+"k": "text"
+},
+{
+"t": "Fotos clasificadas por zona",
+"k": "text"
+},
+{
+"t": "Dictado transcrito",
+"k": "text"
+},
+{
+"t": "Cambios para la ficha",
+"k": "text"
+},
+{
+"t": "Enviar al expediente",
+"k": "text"
+},
+{
+"t": "3 · Fotos",
+"k": "text"
+},
+{
+"t": "LO QUE HA ENTENDIDO LA IA",
+"k": "text"
+},
+{
+"t": "Encía inflamada en el 4.2",
+"k": "text"
+},
+{
+"t": "→ Periodontograma",
+"k": "text"
+},
+{
+"t": "Cambio de arco 0.016 NiTi",
+"k": "text"
+},
+{
+"t": "→ Plan",
+"k": "text"
+},
+{
+"t": "Reforzar higiene en casa",
+"k": "text"
+},
+{
+"t": "→ Recomendaciones",
+"k": "text"
+},
+{
+"t": "Próxima revisión en 6 semanas",
+"k": "text"
+},
+{
+"t": "→ Agenda",
+"k": "text"
+},
+{
+"t": "Confirmar todo",
+"k": "text"
+},
+{
+"t": "Corregir",
+"k": "text"
+},
+{
+"t": "CASO LISTO PARA FIRMAR",
+"k": "text"
+},
+{
+"t": "Informe, plan, presupuesto y consentimiento, con vuestras plantillas.",
+"k": "text"
+},
+{
+"t": "La clínica en su bolsillo. Un paciente que entiende su tratamiento lo acepta antes y vuelve.",
+"k": "text"
+},
+{
+"t": "Entra con un código",
+"k": "text"
+},
+{
+"t": "Sin contraseñas. Rellena su cuestionario antes de venir.",
+"k": "text"
+},
+{
+"t": "Pide y mueve citas",
+"k": "text"
+},
+{
+"t": "Ve los huecos libres reales y recibe recordatorios.",
+"k": "text"
+},
+{
+"t": "Entiende su caso",
+"k": "text"
+},
+{
+"t": "Su estudio con fotos, un vídeo de la doctora y las fases.",
+"k": "text"
+},
+{
+"t": "Acepta y paga",
+"k": "text"
+},
+{
+"t": "En una vez, por fases o domiciliado. Facturas siempre a mano.",
+"k": "text"
+},
+{
+"t": "Hola, Pablo",
+"k": "text"
+},
+{
+"t": "Objetivo",
+"k": "text"
+},
+{
+"t": "Revisión 6 de 18",
+"k": "text"
+},
+{
+"t": "PRÓXIMA CITA",
+"k": "text"
+},
+{
+"t": "Martes 16 · 10:30",
+"k": "text"
+},
+{
+"t": "Aceptar y pagar",
+"k": "text"
+},
+{
+"t": "04 · AGENTES",
+"k": "text"
+},
+{
+"t": "Agentes adicionales de IA",
+"k": "text"
+},
+{
+"t": "Se añaden cuando queráis: cada agente se implanta una vez, adaptado a vuestro flujo de trabajo, y se paga solo por lo que trabaja.",
+"k": "text"
+},
+{
+"t": "Extra",
+"k": "text"
+},
+{
+"t": "Agente de estudio clínico",
+"k": "text"
+},
+{
+"t": "De fotos, radiografías y dictado salen el informe, el plan y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Agente de seguimiento",
+"k": "text"
+},
+{
+"t": "Documenta cada revisión del tratamiento hasta el alta.",
+"k": "text"
+},
+{
+"t": "Agente de ingesta",
+"k": "text"
+},
+{
+"t": "Pasa el dictado y las fotos de la visita al expediente.",
+"k": "text"
+},
+{
+"t": "Agente de presupuestos",
+"k": "text"
+},
+{
+"t": "Lo que se ve en una revisión se convierte en presupuesto, con vuestras tarifas.",
+"k": "text"
+},
+{
+"t": "Agente de llamadas",
+"k": "text"
+},
+{
+"t": "Llama para confirmar citas, recordar revisiones y llenar los huecos con la lista de espera.",
+"k": "text"
+},
+{
+"t": "Agente de cobros",
+"k": "text"
+},
+{
+"t": "Datáfono, link de pago y domiciliación, con VeriFactu y Holded.",
+"k": "text"
+},
+{
+"t": "Extra · Nuevo",
+"k": "text"
+},
+{
+"t": "Agente de voz para citas médicas",
+"k": "text"
+},
+{
+"t": "Atiende al paciente por voz, por teléfono o desde la app: entiende lo que necesita, mira la agenda real y le da, mueve o cancela la cita. Las dudas clínicas pasan siempre al equipo.",
+"k": "text"
+},
+{
+"t": "LLAMADA ENTRANTE · 21:14",
+"k": "text"
+},
+{
+"t": "Cita creada",
+"k": "text"
+},
+{
+"t": "«Quería mover la revisión de mi hija al jueves por la tarde.» →",
+"k": "text"
+},
+{
+"t": "Jueves 18 · 17:30",
+"k": "text"
+},
+{
+"t": "DATOS Y SEGURIDAD",
+"k": "text"
+},
+{
+"t": "El dato es de la clínica",
+"k": "text"
+},
+{
+"t": "Infraestructura en cuentas de la clínica, cifrada y en Europa. Vosotros decidís quién entra y qué ve.",
+"k": "text"
+},
+{
+"t": "RGPD · UE",
+"k": "text"
+},
+{
+"t": "DATOS DE SALUD",
+"k": "text"
+},
+{
+"t": "En vuestra cuenta, en la UE",
+"k": "text"
+},
+{
+"t": "Base de datos e IA a nombre de la clínica, en servidores europeos.",
+"k": "text"
+},
+{
+"t": "Pensado para datos de salud",
+"k": "text"
+},
+{
+"t": "RGPD, accesos por persona y registro de quién ve y hace qué.",
+"k": "text"
+},
+{
+"t": "La IA no diagnostica",
+"k": "text"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son del dentista.",
+"k": "text"
+},
+{
+"t": "Sin ataduras",
+"k": "text"
+},
+{
+"t": "El código y los datos son vuestros. Os lo lleváis cuando queráis.",
+"k": "text"
+},
+{
+"t": "CÓMO TRABAJAMOS",
+"k": "text"
+},
+{
+"t": "En marcha desde el primer mes",
+"k": "text"
+},
+{
+"t": "Dos meses en total. Primero la clínica, que ya usáis en el mes 1; después los casos clínicos con IA y el portal del paciente.",
+"k": "text"
+},
+{
+"t": "Diagnóstico · 1 semana",
+"k": "text"
+},
+{
+"t": "En uso en el mes 1",
+"k": "text"
+},
+{
+"t": "3 sem.",
+"k": "text"
+},
+{
+"t": "Lanzamiento",
+"k": "text"
+},
+{
+"t": "Mes 1",
+"k": "text"
+},
+{
+"t": "Mes 2",
+"k": "text"
+},
+{
+"t": "CÓMO LO HACEMOS",
+"k": "text"
+},
+{
+"t": "De vuestra operativa a una clínica con agentes",
+"k": "text"
+},
+{
+"t": "Un mismo equipo de principio a fin: estudia, construye, implanta y mantiene.",
+"k": "text"
+},
+{
+"t": "Estudiamos tu operativa",
+"k": "text"
+},
+{
+"t": "Nos sentamos con vuestro equipo, vemos cómo trabajáis hoy y recogemos vuestras plantillas, tarifas y procesos.",
+"k": "text"
+},
+{
+"t": "Desarrollamos",
+"k": "text"
+},
+{
+"t": "Construimos vuestra plataforma por fases: primero la clínica, después los casos clínicos y el portal del paciente.",
+"k": "text"
+},
+{
+"t": "Agentizamos tu clínica",
+"k": "text"
+},
+{
+"t": "Implantamos los agentes de IA que necesitéis, ajustados a vuestro flujo y afinados con vuestros dictados reales.",
+"k": "text"
+},
+{
+"t": "Mantenemos",
+"k": "text"
+},
+{
+"t": "Soporte, mejoras, copias de seguridad y todo al día con la normativa. Seguimos a vuestro lado.",
+"k": "text"
+},
+{
+"t": "¿Vemos cómo encajaría en",
+"k": "text"
+},
+{
+"t": "vuestra clínica?",
+"k": "text"
+},
+{
+"t": "Una demo de 30 minutos con vuestro caso.",
+"k": "text"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS DERMATOLÓGICAS",
+"k": "text"
+},
+{
+"t": "dermatológica,",
+"k": "text"
+},
+{
+"t": "Nevus atípico · espalda alta",
+"k": "text"
+},
+{
+"t": "Alergia: níquel",
+"k": "text"
+},
+{
+"t": "Fototipo II",
+"k": "text"
+},
+{
+"t": "«Espalda alta, seis milímetros, bordes irregulares. Dermatoscopia con retículo atípico. Biopsia…»",
+"k": "text"
+},
+{
+"t": "Nevus",
+"k": "text"
+},
+{
+"t": "· 6 mm, bordes irregulares",
+"k": "text"
+},
+{
+"t": "Dermatoscopia",
+"k": "text"
+},
+{
+"t": "· retículo atípico",
+"k": "text"
+},
+{
+"t": "· biopsia por punch",
+"k": "text"
+},
+{
+"t": "Nevus de 6 mm en espalda alta, asimétrico.",
+"k": "text"
+},
+{
+"t": "Dermatoscopia: retículo pigmentado atípico.",
+"k": "text"
+},
+{
+"t": "Biopsia por punch. Control en 3 meses.",
+"k": "text"
+},
+{
+"t": "Cobrando 180 €…",
+"k": "text"
+},
+{
+"t": "180 € cobrados · VeriFactu",
+"k": "text"
+},
+{
+"t": "Lo que firma la dermatóloga en la clínica llega solo al portal del paciente. Sin volver a teclear nada.",
+"k": "text"
+},
+{
+"t": "La dermatóloga habla y hace fotos. La IA prepara el informe y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Ficha, alertas, fotos y dermatoscopias en una sola vista.",
+"k": "text"
+},
+{
+"t": "Mapa corporal",
+"k": "text"
+},
+{
+"t": "Cada lesión en su sitio, comparada con la revisión anterior.",
+"k": "text"
+},
+{
+"t": "Dermatitis atópica · control 2 de 4",
+"k": "text"
+},
+{
+"t": "Atópica",
+"k": "text"
+},
+{
+"t": "Brote en flexuras. Corticoide tópico 5 días y emoliente.",
+"k": "text"
+},
+{
+"t": "6 fotos clínicas, clasificadas por zona del cuerpo.",
+"k": "text"
+},
+{
+"t": "Primera visita",
+"k": "text"
+},
+{
+"t": "Diagnóstico y plan de cuidados de la piel.",
+"k": "text"
+},
+{
+"t": "MAPA CORPORAL · PABLO S.",
+"k": "text"
+},
+{
+"t": "Lesión en seguimiento",
+"k": "text"
+},
+{
+"t": "↓ 1 lesión menos que en junio",
+"k": "text"
+},
+{
+"t": "Lesiones mapeadas",
+"k": "text"
+},
+{
+"t": "En seguimiento",
+"k": "text"
+},
+{
+"t": "Nuevas",
+"k": "text"
+},
+{
+"t": "Dictado lesión a lesión:",
+"k": "text"
+},
+{
+"t": "«Espalda alta, 6 milímetros, bordes irregulares»",
+"k": "text"
+},
+{
+"t": "Sesión láser",
+"k": "text"
+},
+{
+"t": "Revisión lunares",
+"k": "text"
+},
+{
+"t": "Fase 2 · láser",
+"k": "text"
+},
+{
+"t": "La dermatóloga habla y hace fotos durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text"
+},
+{
+"t": "Hoy · Consulta 1",
+"k": "text"
+},
+{
+"t": "09:30 · Revisión de lunares",
+"k": "text"
+},
+{
+"t": "10:15 · Acné · sesión 3",
+"k": "text"
+},
+{
+"t": "12:00 · Láser vascular",
+"k": "text"
+},
+{
+"t": "Pablo S. · Acné",
+"k": "text"
+},
+{
+"t": "«…nevus en espalda alta,",
+"k": "text"
+},
+{
+"t": "bordes irregulares, seis milímetros",
+"k": "text"
+},
+{
+"t": ", dermatoscopia y control…»",
+"k": "text"
+},
+{
+"t": "Bordes irregulares, 6 mm",
+"k": "text"
+},
+{
+"t": "→ Mapa corporal",
+"k": "text"
+},
+{
+"t": "Dermatoscopia + biopsia por punch",
+"k": "text"
+},
+{
+"t": "Fotoprotección diaria SPF 50",
+"k": "text"
+},
+{
+"t": "Próxima revisión en 3 meses",
+"k": "text"
+},
+{
+"t": "Revisión 2 de 4",
+"k": "text"
+},
+{
+"t": "De fotos, dermatoscopias y dictado salen el informe, el plan y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son de la dermatóloga.",
+"k": "text"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS DE MEDICINA ESTÉTICA",
+"k": "text"
+},
+{
+"t": "estética,",
+"k": "text"
+},
+{
+"t": "Toxina · sesión 2 de 3",
+"k": "text"
+},
+{
+"t": "Sin alergias",
+"k": "text"
+},
+{
+"t": "Consentimiento ✓",
+"k": "text"
+},
+{
+"t": "«Entrecejo, veinte unidades, cinco puntos. Frente, retoque de cuatro unidades. Revisión en quince días…»",
+"k": "text"
+},
+{
+"t": "Entrecejo",
+"k": "text"
+},
+{
+"t": "Frente",
+"k": "text"
+},
+{
+"t": "Patas de gallo",
+"k": "text"
+},
+{
+"t": "Labios",
+"k": "text"
+},
+{
+"t": "0,5 ml",
+"k": "text"
+},
+{
+"t": "Sesión 2 · 48 U en total · revisión a 15 días",
+"k": "text"
+},
+{
+"t": "· 20 U · 5 puntos",
+"k": "text"
+},
+{
+"t": "· 4 U · retoque",
+"k": "text"
+},
+{
+"t": "· en 15 días",
+"k": "text"
+},
+{
+"t": "3 FOTOS · REPOSO Y GESTO",
+"k": "text"
+},
+{
+"t": "Entrecejo 20 U en 5 puntos; frente 4 U.",
+"k": "text"
+},
+{
+"t": "Buen resultado frente a la sesión 1.",
+"k": "text"
+},
+{
+"t": "Sin ejercicio intenso 24 h. Revisión en 15 días.",
+"k": "text"
+},
+{
+"t": "Cobrando 290 €…",
+"k": "text"
+},
+{
+"t": "290 € cobrados · VeriFactu",
+"k": "text"
+},
+{
+"t": "Lo que firma el médico en la clínica llega solo al portal del paciente. Sin volver a teclear nada.",
+"k": "text"
+},
+{
+"t": "El médico habla y hace fotos. La IA prepara el informe y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Ficha, alertas, fotos y consentimientos en una sola vista.",
+"k": "text"
+},
+{
+"t": "Plan facial",
+"k": "text"
+},
+{
+"t": "Zonas y unidades de cada sesión, comparadas con la anterior.",
+"k": "text"
+},
+{
+"t": "Martina R. · 38 años",
+"k": "text"
+},
+{
+"t": "Toxina botulínica · sesión 2 de 3",
+"k": "text"
+},
+{
+"t": "Toxina",
+"k": "text"
+},
+{
+"t": "Buen resultado en entrecejo. Retoque de 4 U en frente.",
+"k": "text"
+},
+{
+"t": "6 fotos faciales, en reposo y gesto, por ángulo.",
+"k": "text"
+},
+{
+"t": "Primera sesión",
+"k": "text"
+},
+{
+"t": "Entrecejo, frente y patas de gallo. 48 U.",
+"k": "text"
+},
+{
+"t": "PLAN FACIAL · PABLO S.",
+"k": "text"
+},
+{
+"t": "Zona tratada hoy",
+"k": "text"
+},
+{
+"t": "↓ 4 U menos que en la sesión 1",
+"k": "text"
+},
+{
+"t": "Unidades",
+"k": "text"
+},
+{
+"t": "Zonas",
+"k": "text"
+},
+{
+"t": "Dictado zona a zona:",
+"k": "text"
+},
+{
+"t": "«Entrecejo, veinte unidades, cinco puntos»",
+"k": "text"
+},
+{
+"t": "Sesión toxina",
+"k": "text"
+},
+{
+"t": "Bono 3 peelings",
+"k": "text"
+},
+{
+"t": "Fase 2 · relleno",
+"k": "text"
+},
+{
+"t": "El médico habla y hace fotos durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text"
+},
+{
+"t": "Hoy · Cabina 1",
+"k": "text"
+},
+{
+"t": "09:30 · Toxina · entrecejo",
+"k": "text"
+},
+{
+"t": "10:15 · Relleno labios",
+"k": "text"
+},
+{
+"t": "12:00 · Peeling químico",
+"k": "text"
+},
+{
+"t": "Pablo S. · Relleno labios",
+"k": "text"
+},
+{
+"t": "«…retoque en frente,",
+"k": "text"
+},
+{
+"t": "cuatro unidades en dos puntos",
+"k": "text"
+},
+{
+"t": ", revisión en quince días…»",
+"k": "text"
+},
+{
+"t": "Retoque en frente, 4 U",
+"k": "text"
+},
+{
+"t": "→ Plan facial",
+"k": "text"
+},
+{
+"t": "Toxina 4 U en 2 puntos",
+"k": "text"
+},
+{
+"t": "Sin ejercicio intenso 24 h",
+"k": "text"
+},
+{
+"t": "Próxima revisión en 15 días",
+"k": "text"
+},
+{
+"t": "Sesión 2 de 3",
+"k": "text"
+},
+{
+"t": "De fotos, análisis facial y dictado salen el informe, el plan y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son del médico.",
+"k": "text"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS OFTALMOLÓGICAS",
+"k": "text"
+},
+{
+"t": "oftalmológica,",
+"k": "text"
+},
+{
+"t": "Cataratas · preoperatorio",
+"k": "text"
+},
+{
+"t": "Miopía −3,25",
+"k": "text"
+},
+{
+"t": "«Ojo derecho, menos tres veinticinco, cilindro menos cero setenta y cinco a ciento ochenta. Presión catorce…»",
+"k": "text"
+},
+{
+"t": "ESFERA",
+"k": "text"
+},
+{
+"t": "CIL.",
+"k": "text"
+},
+{
+"t": "EJE",
+"k": "text"
+},
+{
+"t": "AV",
+"k": "text"
+},
+{
+"t": "OD",
+"k": "text"
+},
+{
+"t": "OS",
+"k": "text"
+},
+{
+"t": "PIO 14 / 15 mmHg",
+"k": "text"
+},
+{
+"t": "OCT mácula · normal",
+"k": "text"
+},
+{
+"t": "OD −0,50 D desde junio",
+"k": "text"
+},
+{
+"t": "PIO",
+"k": "text"
+},
+{
+"t": "· 14 / 15 mmHg",
+"k": "text"
+},
+{
+"t": "· OCT + preoperatorio",
+"k": "text"
+},
+{
+"t": "3 PRUEBAS · POR OJO",
+"k": "text"
+},
+{
+"t": "OD −3,25 −0,75 × 180 · OS −2,75 −0,50 × 175.",
+"k": "text"
+},
+{
+"t": "PIO 14 / 15 mmHg. OCT macular normal.",
+"k": "text"
+},
+{
+"t": "Preoperatorio de cataratas OD. Biometría.",
+"k": "text"
+},
+{
+"t": "Cobrando 120 €…",
+"k": "text"
+},
+{
+"t": "120 € cobrados · VeriFactu",
+"k": "text"
+},
+{
+"t": "Lo que firma la oftalmóloga en la clínica llega solo al portal del paciente. Sin volver a teclear nada.",
+"k": "text"
+},
+{
+"t": "La oftalmóloga habla y adjunta las pruebas. La IA prepara el informe y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Ficha, alertas, OCT y retinografías en una sola vista.",
+"k": "text"
+},
+{
+"t": "Refracción y pruebas",
+"k": "text"
+},
+{
+"t": "OD y OS, OCT y fondo de ojo, comparados con la revisión anterior.",
+"k": "text"
+},
+{
+"t": "Control de miopía · revisión 3 de 6",
+"k": "text"
+},
+{
+"t": "Orto-k",
+"k": "text"
+},
+{
+"t": "OD −3,25 · OS −2,75. Progresión frenada desde junio.",
+"k": "text"
+},
+{
+"t": "Pruebas",
+"k": "text"
+},
+{
+"t": "OCT macular y retinografía de ambos ojos.",
+"k": "text"
+},
+{
+"t": "Adaptación",
+"k": "text"
+},
+{
+"t": "Lentes orto-k. Primera noche sin incidencias.",
+"k": "text"
+},
+{
+"t": "REFRACCIÓN · PABLO S.",
+"k": "text"
+},
+{
+"t": "Progresión > 0,5 D en un año",
+"k": "text"
+},
+{
+"t": "↓ 0,25 D menos que el ritmo de junio",
+"k": "text"
+},
+{
+"t": "14 mmHg",
+"k": "text"
+},
+{
+"t": "Progresión OD",
+"k": "text"
+},
+{
+"t": "AV corregida",
+"k": "text"
+},
+{
+"t": "Dictado ojo a ojo:",
+"k": "text"
+},
+{
+"t": "«Ojo derecho, menos tres veinticinco, cilindro menos cero setenta y cinco a ciento ochenta»",
+"k": "text"
+},
+{
+"t": "Consulta + OCT",
+"k": "text"
+},
+{
+"t": "Lentes orto-k",
+"k": "text"
+},
+{
+"t": "Fase 2 · cirugía",
+"k": "text"
+},
+{
+"t": "CASO CLÍNICO · PRUEBAS",
+"k": "text"
+},
+{
+"t": "Clasificadas por ojo y unidas al caso",
+"k": "text"
+},
+{
+"t": "La oftalmóloga habla y adjunta las pruebas durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text"
+},
+{
+"t": "09:30 · Control de miopía",
+"k": "text"
+},
+{
+"t": "10:15 · Cataratas",
+"k": "text"
+},
+{
+"t": "12:00 · Fondo de ojo",
+"k": "text"
+},
+{
+"t": "Pablo S. · Cataratas",
+"k": "text"
+},
+{
+"t": "«…ojo derecho menos tres veinticinco,",
+"k": "text"
+},
+{
+"t": "cilindro menos cero setenta y cinco a ciento ochenta",
+"k": "text"
+},
+{
+"t": ", agudeza uno…»",
+"k": "text"
+},
+{
+"t": "4 pruebas · 1 dictado",
+"k": "text"
+},
+{
+"t": "Pruebas clasificadas por ojo",
+"k": "text"
+},
+{
+"t": "3 · Pruebas",
+"k": "text"
+},
+{
+"t": "OD −3,25 −0,75 × 180",
+"k": "text"
+},
+{
+"t": "→ Refracción",
+"k": "text"
+},
+{
+"t": "Renovar lentes orto-k OD",
+"k": "text"
+},
+{
+"t": "Dos horas al aire libre al día",
+"k": "text"
+},
+{
+"t": "Próxima revisión en 6 meses",
+"k": "text"
+},
+{
+"t": "Revisión 3 de 6",
+"k": "text"
+},
+{
+"t": "De OCT, retinografías y dictado salen el informe, el plan y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son de la oftalmóloga.",
+"k": "text"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS DE MEDICINA GENERAL",
+"k": "text"
+},
+{
+"t": "general,",
+"k": "text"
+},
+{
+"t": "Chequeo anual",
+"k": "text"
+},
+{
+"t": "Alergia: penicilina",
+"k": "text"
+},
+{
+"t": "HTA",
+"k": "text"
+},
+{
+"t": "«Tensión ciento veintiocho ochenta y dos, frecuencia setenta y dos, auscultación limpia. Analítica y electro…»",
+"k": "text"
+},
+{
+"t": "HOY",
+"k": "text"
+},
+{
+"t": "JUNIO",
+"k": "text"
+},
+{
+"t": "TA",
+"k": "text"
+},
+{
+"t": "FC",
+"k": "text"
+},
+{
+"t": "Glucosa",
+"k": "text"
+},
+{
+"t": "LDL",
+"k": "text"
+},
+{
+"t": "ECG · ritmo sinusal",
+"k": "text"
+},
+{
+"t": "Analítica · 1 fuera de rango",
+"k": "text"
+},
+{
+"t": "LDL 138 mg/dl",
+"k": "text"
+},
+{
+"t": "· 128/82 · en rango",
+"k": "text"
+},
+{
+"t": "Auscultación",
+"k": "text"
+},
+{
+"t": "· limpia",
+"k": "text"
+},
+{
+"t": "· analítica + ECG",
+"k": "text"
+},
+{
+"t": "3 PRUEBAS · DEL CASO",
+"k": "text"
+},
+{
+"t": "TA 128/82, FC 72, auscultación limpia.",
+"k": "text"
+},
+{
+"t": "LDL 138 mg/dl; se repite con perfil lipídico.",
+"k": "text"
+},
+{
+"t": "ECG de control. Revisión en 3 meses.",
+"k": "text"
+},
+{
+"t": "Cobrando 95 €…",
+"k": "text"
+},
+{
+"t": "95 € cobrados · VeriFactu",
+"k": "text"
+},
+{
+"t": "Lo que firma la doctora en la clínica llega solo al portal del paciente. Sin volver a teclear nada.",
+"k": "text"
+},
+{
+"t": "La doctora habla y adjunta las pruebas. La IA prepara el informe y el plan.",
+"k": "text"
+},
+{
+"t": "Ficha, alertas, constantes y analíticas en una sola vista.",
+"k": "text"
+},
+{
+"t": "Constantes y pruebas",
+"k": "text"
+},
+{
+"t": "TA, FC, glucosa y analítica, comparadas con la visita anterior.",
+"k": "text"
+},
+{
+"t": "Martina R. · 62 años",
+"k": "text"
+},
+{
+"t": "Hipertensión · control 3 de 4",
+"k": "text"
+},
+{
+"t": "TA 128/82. Buen control con la nueva pauta.",
+"k": "text"
+},
+{
+"t": "ECG y analítica completa. LDL algo alto.",
+"k": "text"
+},
+{
+"t": "Diagnóstico de hipertensión. Pauta y plan de seguimiento.",
+"k": "text"
+},
+{
+"t": "CONSTANTES · PABLO S.",
+"k": "text"
+},
+{
+"t": "Constante fuera de rango",
+"k": "text"
+},
+{
+"t": "↓ 14 mmHg menos que en junio",
+"k": "text"
+},
+{
+"t": "Dictado constante a constante:",
+"k": "text"
+},
+{
+"t": "«Tensión ciento veintiocho ochenta y dos, frecuencia setenta y dos»",
+"k": "text"
+},
+{
+"t": "Analítica",
+"k": "text"
+},
+{
+"t": "Fase 2 · seguimiento",
+"k": "text"
+},
+{
+"t": "Clasificadas por tipo y unidas al caso",
+"k": "text"
+},
+{
+"t": "La doctora habla y adjunta las pruebas durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text"
+},
+{
+"t": "09:30 · Control de hipertensión",
+"k": "text"
+},
+{
+"t": "10:15 · Chequeo anual",
+"k": "text"
+},
+{
+"t": "12:00 · Vacunación",
+"k": "text"
+},
+{
+"t": "Pablo S. · Chequeo anual",
+"k": "text"
+},
+{
+"t": "«…tensión ciento veintiocho ochenta y dos,",
+"k": "text"
+},
+{
+"t": "auscultación limpia, glucosa noventa y ocho",
+"k": "text"
+},
+{
+"t": ", control en tres meses…»",
+"k": "text"
+},
+{
+"t": "Pruebas unidas al caso",
+"k": "text"
+},
+{
+"t": "TA 128/82 · FC 72",
+"k": "text"
+},
+{
+"t": "→ Constantes",
+"k": "text"
+},
+{
+"t": "Analítica completa + ECG",
+"k": "text"
+},
+{
+"t": "Caminar 30 minutos al día",
+"k": "text"
+},
+{
+"t": "Control 3 de 4",
+"k": "text"
+},
+{
+"t": "De constantes, pruebas y dictado salen el informe, el plan y el presupuesto.",
+"k": "text"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son de la doctora.",
+"k": "text"
+},
+{
+"t": "Proveedores, personal y entregas, coordinados por agentes y no por el teléfono.",
+"k": "text"
+},
+{
+"t": "Pedidos a proveedores, albaranes, facturas e incidencias por un lado; turnos, partes de trabajo y entrega de producto o servicio por otro. Los agentes gestionan los dos frentes en tu ERP y dejan al equipo lo que requiere criterio.",
+"k": "text"
+},
+{
+"t": "Pide una demo para tu planta o servicio técnico",
+"k": "text"
+},
+{
+"t": "recepción de pedidos y avisos",
+"k": "text"
+},
+{
+"t": "Proveedores por email",
+"k": "text"
+},
+{
+"t": "Pedidos, albaranes y facturas que alguien cuadra a mano.",
+"k": "text"
+},
+{
+"t": "Turnos y rutas que no cuadran",
+"k": "text"
+},
+{
+"t": "Personal mal asignado y entregas que esperan.",
+"k": "text"
+},
+{
+"t": "Facturación tardía",
+"k": "text"
+},
+{
+"t": "Partes que llegan días después y servicios que se olvidan de facturar.",
+"k": "text"
+},
+{
+"t": "Gestión de proveedores",
+"k": "text"
+},
+{
+"t": "Del pedido a la factura, cuadrado solo",
+"k": "text"
+},
+{
+"t": "El agente emite el pedido, recibe el albarán, lo cuadra con la factura y detecta diferencias o retrasos. Lo que no cuadra sale a una persona.",
+"k": "text"
+},
+{
+"t": "Pedidos generados desde stock y planificación",
+"k": "text"
+},
+{
+"t": "Albarán · pedido · factura conciliados",
+"k": "text"
+},
+{
+"t": "Incidencias y retrasos escalados",
+"k": "text"
+},
+{
+"t": "Proveedores · conciliación",
+"k": "text"
+},
+{
+"t": "Gestión de proveedores · conciliación",
+"k": "text"
+},
+{
+"t": "Pedido, albarán y factura cuadrados por el agente. Lo que no cuadra sale a compras.",
+"k": "text"
+},
+{
+"t": "Ver albaranes",
+"k": "text"
+},
+{
+"t": "Aprobar 26",
+"k": "text"
+},
+{
+"t": "pedidos abiertos",
+"k": "text"
+},
+{
+"t": "albaranes cuadrados",
+"k": "text"
+},
+{
+"t": "facturas aprobadas",
+"k": "text"
+},
+{
+"t": "incidencias",
+"k": "text"
+},
+{
+"t": "Diferencia",
+"k": "text"
+},
+{
+"t": "P-4471 · 14 ref.",
+"k": "text"
+},
+{
+"t": "Schneider Electric",
+"k": "text"
+},
+{
+"t": "recibido 14/14",
+"k": "text"
+},
+{
+"t": "aprobada",
+"k": "text"
+},
+{
+"t": "P-4468 · 31 ref.",
+"k": "text"
+},
+{
+"t": "recibido 31/31",
+"k": "text"
+},
+{
+"t": "P-4465 · 6 ref.",
+"k": "text"
+},
+{
+"t": "recibido 5/6",
+"k": "text"
+},
+{
+"t": "1 ref. pendiente",
+"k": "text"
+},
+{
+"t": "escalado a compras",
+"k": "text"
+},
+{
+"t": "P-4462 · 2 ref.",
+"k": "text"
+},
+{
+"t": "recibido 2/2",
+"k": "text"
+},
+{
+"t": "diferencia detectada",
+"k": "text"
+},
+{
+"t": "P-4459 · 9 ref.",
+"k": "text"
+},
+{
+"t": "Siemens",
+"k": "text"
+},
+{
+"t": "recibido 9/9",
+"k": "text"
+},
+{
+"t": "Personal y planificación",
+"k": "text"
+},
+{
+"t": "El equipo adecuado, en el turno y la ruta adecuados",
+"k": "text"
+},
+{
+"t": "Asignación por especialidad, disponibilidad, carga y SLA. Reprogramación automática cuando algo cambia.",
+"k": "text"
+},
+{
+"t": "Turnos y rutas por especialidad y carga",
+"k": "text"
+},
+{
+"t": "SLA vigilado en tiempo real",
+"k": "text"
+},
+{
+"t": "Cambios comunicados al personal por su canal",
+"k": "text"
+},
+{
+"t": "Planificación de técnicos",
+"k": "text"
+},
+{
+"t": "Planificación · técnicos y rutas · hoy",
+"k": "text"
+},
+{
+"t": "Asignación por zona, especialidad, carga y SLA. Reprogramación automática cuando algo cambia.",
+"k": "text"
+},
+{
+"t": "Enviar rutas",
+"k": "text"
+},
+{
+"t": "técnicos",
+"k": "text"
+},
+{
+"t": "avisos asignados",
+"k": "text"
+},
+{
+"t": "zonas",
+"k": "text"
+},
+{
+"t": "SLA en riesgo",
+"k": "text"
+},
+{
+"t": "Zona",
+"k": "text"
+},
+{
+"t": "Especialidad",
+"k": "text"
+},
+{
+"t": "Ruta",
+"k": "text"
+},
+{
+"t": "SLA",
+"k": "text"
+},
+{
+"t": "Norte",
+"k": "text"
+},
+{
+"t": "Climatización",
+"k": "text"
+},
+{
+"t": "Centro",
+"k": "text"
+},
+{
+"t": "Eléctrico",
+"k": "text"
+},
+{
+"t": "Sur",
+"k": "text"
+},
+{
+"t": "Fontanería",
+"k": "text"
+},
+{
+"t": "4 + 1 urgente",
+"k": "text"
+},
+{
+"t": "reasignado · 10:40",
+"k": "text"
+},
+{
+"t": "2 h · urgente",
+"k": "text"
+},
+{
+"t": "L. Serra",
+"k": "text"
+},
+{
+"t": "Este",
+"k": "text"
+},
+{
+"t": "Entrega de producto y servicio",
+"k": "text"
+},
+{
+"t": "El parte se cierra en el móvil y la entrega queda facturada",
+"k": "text"
+},
+{
+"t": "Fotos, materiales, firma del cliente. Al cerrar, el agente actualiza stock, genera la factura y registra el histórico del equipo.",
+"k": "text"
+}
+]

@@ -1,0 +1,1806 @@
+[
+{
+"t": "Parte con fotos y firma",
+"k": "text"
+},
+{
+"t": "Stock y materiales actualizados",
+"k": "text"
+},
+{
+"t": "Factura con las condiciones del contrato",
+"k": "text"
+},
+{
+"t": "Parte digital y facturación",
+"k": "text"
+},
+{
+"t": "Parte digital · A-9926 · Ind. Soler",
+"k": "text"
+},
+{
+"t": "El técnico cierra en el móvil; el agente actualiza stock, genera la factura y archiva el histórico.",
+"k": "text"
+},
+{
+"t": "Ver fotos",
+"k": "text"
+},
+{
+"t": "Enviar factura",
+"k": "text"
+},
+{
+"t": "aviso",
+"k": "text"
+},
+{
+"t": "intervención",
+"k": "text"
+},
+{
+"t": "materiales",
+"k": "text"
+},
+{
+"t": "factura generada",
+"k": "text"
+},
+{
+"t": "Parte de trabajo",
+"k": "text"
+},
+{
+"t": "Industrias Soler · contrato C-118",
+"k": "text"
+},
+{
+"t": "Enfriadora Daikin · sala 2",
+"k": "text"
+},
+{
+"t": "Trabajo",
+"k": "text"
+},
+{
+"t": "Sustitución compresor + carga gas",
+"k": "text"
+},
+{
+"t": "Materiales",
+"k": "text"
+},
+{
+"t": "Compresor · R-410A 4 kg · juntas",
+"k": "text"
+},
+{
+"t": "3 · antes / durante / después",
+"k": "text"
+},
+{
+"t": "Firma cliente",
+"k": "text"
+},
+{
+"t": "Lo que hizo el agente al cerrar",
+"k": "text"
+},
+{
+"t": "Stock actualizado · compresor −1 · R-410A −4 kg",
+"k": "text"
+},
+{
+"t": "Factura F-2026-3117 generada con tarifas del contrato",
+"k": "text"
+},
+{
+"t": "Histórico del equipo actualizado · garantía 24 m",
+"k": "text"
+},
+{
+"t": "Pedido de reposición de compresor propuesto a compras",
+"k": "text"
+},
+{
+"t": "Del pedido a la factura: pedido → albarán → conciliación → pago",
+"k": "text"
+},
+{
+"t": "Necesidad",
+"k": "text"
+},
+{
+"t": "Stock bajo mínimos o planificación que requiere material.",
+"k": "text"
+},
+{
+"t": "Stock",
+"k": "text"
+},
+{
+"t": "Mínimos",
+"k": "text"
+},
+{
+"t": "Genera y envía el pedido al proveedor con condiciones acordadas.",
+"k": "text"
+},
+{
+"t": "Condiciones",
+"k": "text"
+},
+{
+"t": "Lee el albarán y lo cuadra con el pedido: cantidades y referencias.",
+"k": "text"
+},
+{
+"t": "Cantidades",
+"k": "text"
+},
+{
+"t": "Referencias",
+"k": "text"
+},
+{
+"t": "Cuadra albarán, pedido y factura; detecta diferencias y retrasos.",
+"k": "text"
+},
+{
+"t": "Diferencias",
+"k": "text"
+},
+{
+"t": "Retrasos",
+"k": "text"
+},
+{
+"t": "Agente + compras",
+"k": "text"
+},
+{
+"t": "Incidencias",
+"k": "text"
+},
+{
+"t": "Escala al responsable lo que no cuadra con la propuesta de solución.",
+"k": "text"
+},
+{
+"t": "Escalado",
+"k": "text"
+},
+{
+"t": "Propuesta",
+"k": "text"
+},
+{
+"t": "Pago",
+"k": "text"
+},
+{
+"t": "Factura aprobada y programada para pago en tu ERP.",
+"k": "text"
+},
+{
+"t": "Aprobación",
+"k": "text"
+},
+{
+"t": "Histórico",
+"k": "text"
+},
+{
+"t": "Personal y entrega",
+"k": "text"
+},
+{
+"t": "Del aviso a la entrega: recepción → planificación → ejecución → facturación",
+"k": "text"
+},
+{
+"t": "Aviso o pedido",
+"k": "text"
+},
+{
+"t": "Entra por teléfono, email, WhatsApp o portal del cliente.",
+"k": "text"
+},
+{
+"t": "Clasificación",
+"k": "text"
+},
+{
+"t": "Identifica cliente, contrato, producto o servicio y urgencia.",
+"k": "text"
+},
+{
+"t": "Asigna personal por turno, zona, especialidad y carga.",
+"k": "text"
+},
+{
+"t": "Turno",
+"k": "text"
+},
+{
+"t": "El equipo cierra el parte en el móvil: fotos, materiales, firma.",
+"k": "text"
+},
+{
+"t": "Firma",
+"k": "text"
+},
+{
+"t": "Genera la factura con las tarifas del contrato y actualiza stock.",
+"k": "text"
+},
+{
+"t": "Tarifas",
+"k": "text"
+},
+{
+"t": "Entregado",
+"k": "text"
+},
+{
+"t": "Producto o servicio entregado, facturado y registrado en el histórico.",
+"k": "text"
+},
+{
+"t": "Garantías",
+"k": "text"
+},
+{
+"t": "KPI",
+"k": "text"
+},
+{
+"t": "Pedidos, albaranes, facturas e incidencias",
+"k": "text"
+},
+{
+"t": "Turnos, rutas y SLA",
+"k": "text"
+},
+{
+"t": "Partes digitales",
+"k": "text"
+},
+{
+"t": "Fotos, materiales y firma en el móvil",
+"k": "text"
+},
+{
+"t": "Facturación automática",
+"k": "text"
+},
+{
+"t": "Con las condiciones de cada contrato",
+"k": "text"
+},
+{
+"t": "Tu ERP, GMAO, almacén y herramienta de rutas",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de industria y mantenimiento corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "¿Funciona con nuestro ERP o GMAO?",
+"k": "text"
+},
+{
+"t": "Sí. Los agentes se conectan a tu sistema actual y escriben en él. No hay que cambiar de herramienta.",
+"k": "text"
+},
+{
+"t": "¿Qué pasa cuando un albarán no cuadra con el pedido?",
+"k": "text"
+},
+{
+"t": "El agente lo detecta, lo marca y lo escala a compras con la diferencia y una propuesta. Nada se aprueba solo.",
+"k": "text"
+},
+{
+"t": "¿El personal tiene que aprender algo nuevo?",
+"k": "text"
+},
+{
+"t": "Solo cerrar el parte en el móvil, más rápido que el papel. Los cambios de turno o ruta les llegan por su canal.",
+"k": "text"
+},
+{
+"t": "Elegimos un frente (proveedores o entregas) y medimos tiempo de asignación, albaranes conciliados sin intervención y días hasta facturar durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos la gestión de proveedores o la planificación de personal y entregas y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cientos de clientes, miles de documentos y pólizas al mes, y el equipo solo revisa.",
+"k": "text"
+},
+{
+"t": "Facturas que llegan por email y WhatsApp, nóminas, modelos trimestrales, requerimientos de Hacienda y Seguridad Social. Los agentes reciben, clasifican, contabilizan y preparan cada presentación; tu equipo valida y firma.",
+"k": "text"
+},
+{
+"t": "Pide una demo para tu gestoría o correduría",
+"k": "text"
+},
+{
+"t": "antes de cada vencimiento",
+"k": "text"
+},
+{
+"t": "Facturas por todos lados",
+"k": "text"
+},
+{
+"t": "Email, WhatsApp, fotos, portales. Alguien las recoge una a una.",
+"k": "text"
+},
+{
+"t": "Plazos que se escapan",
+"k": "text"
+},
+{
+"t": "Modelos trimestrales y requerimientos con fecha que nadie vigila.",
+"k": "text"
+},
+{
+"t": "Teclear para contabilizar",
+"k": "text"
+},
+{
+"t": "Cada factura se mete a mano en el programa contable.",
+"k": "text"
+},
+{
+"t": "Recepción y clasificación",
+"k": "text"
+},
+{
+"t": "Cada documento llega, se lee y se clasifica por cliente",
+"k": "text"
+},
+{
+"t": "El agente recoge facturas, nóminas y notificaciones de cualquier canal, las lee y las asigna al cliente y al periodo correctos.",
+"k": "text"
+},
+{
+"t": "Lectura de facturas con confianza",
+"k": "text"
+},
+{
+"t": "Asignación por cliente y periodo",
+"k": "text"
+},
+{
+"t": "Bandeja de documentos",
+"k": "text"
+},
+{
+"t": "Bandeja de documentos · hoy",
+"k": "text"
+},
+{
+"t": "Todo lo que ha entrado por email, WhatsApp y portal, leído y asignado a su cliente y periodo.",
+"k": "text"
+},
+{
+"t": "Aprobar 63",
+"k": "text"
+},
+{
+"t": "clasificados solos",
+"k": "text"
+},
+{
+"t": "en revisión",
+"k": "text"
+},
+{
+"t": "Periodo",
+"k": "text"
+},
+{
+"t": "Factura 2026-1187 · Endesa",
+"k": "text"
+},
+{
+"t": "Panadería Roca SL",
+"k": "text"
+},
+{
+"t": "Gasto",
+"k": "text"
+},
+{
+"t": "contabilizada",
+"k": "text"
+},
+{
+"t": "Nómina octubre · 6 empleados",
+"k": "text"
+},
+{
+"t": "oct 2026",
+"k": "text"
+},
+{
+"t": "Nómina",
+"k": "text"
+},
+{
+"t": "Factura F-0912 (foto WhatsApp)",
+"k": "text"
+},
+{
+"t": "Taller Hnos. Gil",
+"k": "text"
+},
+{
+"t": "Ingreso",
+"k": "text"
+},
+{
+"t": "Recibo seguro flota · Mapfre",
+"k": "text"
+},
+{
+"t": "nov 2026",
+"k": "text"
+},
+{
+"t": "Póliza",
+"k": "text"
+},
+{
+"t": "archivada",
+"k": "text"
+},
+{
+"t": "Factura sin NIF legible",
+"k": "text"
+},
+{
+"t": "Notificación AEAT · 303 3T",
+"k": "text"
+},
+{
+"t": "plazo 10 d",
+"k": "text"
+},
+{
+"t": "Contabilización y modelos",
+"k": "text"
+},
+{
+"t": "De la factura al asiento y al modelo",
+"k": "text"
+},
+{
+"t": "Contabiliza en tu programa, prepara los modelos trimestrales y anuales y deja cada presentación lista para revisar.",
+"k": "text"
+},
+{
+"t": "Asientos generados automáticamente",
+"k": "text"
+},
+{
+"t": "Modelos 303, 130, 111 preparados",
+"k": "text"
+},
+{
+"t": "Revisión en lote",
+"k": "text"
+},
+{
+"t": "Modelos del trimestre · 4T 2026",
+"k": "text"
+},
+{
+"t": "Asientos generados, modelos preparados y cada vencimiento vigilado. El gestor revisa, firma y presenta.",
+"k": "text"
+},
+{
+"t": "Exportar",
+"k": "text"
+},
+{
+"t": "Revisar y firmar",
+"k": "text"
+},
+{
+"t": "clientes",
+"k": "text"
+},
+{
+"t": "modelos listos",
+"k": "text"
+},
+{
+"t": "pendientes de datos",
+"k": "text"
+},
+{
+"t": "20 ene",
+"k": "text"
+},
+{
+"t": "próximo vencimiento",
+"k": "text"
+},
+{
+"t": "Modelos preparados",
+"k": "text"
+},
+{
+"t": "Modelo",
+"k": "text"
+},
+{
+"t": "Listos",
+"k": "text"
+},
+{
+"t": "303 · IVA trimestral",
+"k": "text"
+},
+{
+"t": "130 · IRPF autónomos",
+"k": "text"
+},
+{
+"t": "111 · retenciones",
+"k": "text"
+},
+{
+"t": "200 · sociedades",
+"k": "text"
+},
+{
+"t": "jul",
+"k": "text"
+},
+{
+"t": "Plazos vigilados",
+"k": "text"
+},
+{
+"t": "12 ene",
+"k": "text"
+},
+{
+"t": "Requerimiento AEAT · Panadería Roca · responder",
+"k": "text"
+},
+{
+"t": "Presentación 303 · 398 clientes",
+"k": "text"
+},
+{
+"t": "31 ene",
+"k": "text"
+},
+{
+"t": "Modelo 190 · resumen anual",
+"k": "text"
+},
+{
+"t": "28 feb",
+"k": "text"
+},
+{
+"t": "Renovación póliza flota · Transportes Ibáñez",
+"k": "text"
+},
+{
+"t": "Requerimientos y plazos",
+"k": "text"
+},
+{
+"t": "Nada vence sin que alguien lo sepa",
+"k": "text"
+},
+{
+"t": "Lee las notificaciones de Hacienda y Seguridad Social, calcula el plazo y prepara la respuesta con la documentación del cliente.",
+"k": "text"
+},
+{
+"t": "Notificaciones leídas y asignadas",
+"k": "text"
+},
+{
+"t": "Plazo calculado y vigilado",
+"k": "text"
+},
+{
+"t": "Respuesta preparada con documentación",
+"k": "text"
+},
+{
+"t": "Pólizas y siniestros · correduría",
+"k": "text"
+},
+{
+"t": "Cada póliza leída y archivada; cada siniestro abierto, documentado y seguido con la aseguradora.",
+"k": "text"
+},
+{
+"t": "Reclamar docs",
+"k": "text"
+},
+{
+"t": "Abrir siniestro",
+"k": "text"
+},
+{
+"t": "pólizas vigentes",
+"k": "text"
+},
+{
+"t": "renuevan este mes",
+"k": "text"
+},
+{
+"t": "siniestros abiertos",
+"k": "text"
+},
+{
+"t": "esperan documentación",
+"k": "text"
+},
+{
+"t": "Siniestro",
+"k": "text"
+},
+{
+"t": "Asegurado",
+"k": "text"
+},
+{
+"t": "Aseguradora",
+"k": "text"
+},
+{
+"t": "Documentación",
+"k": "text"
+},
+{
+"t": "S-2026-0417 · daños agua",
+"k": "text"
+},
+{
+"t": "Comunidad Olmos 12",
+"k": "text"
+},
+{
+"t": "Allianz",
+"k": "text"
+},
+{
+"t": "Peritación",
+"k": "text"
+},
+{
+"t": "en plazo",
+"k": "text"
+},
+{
+"t": "S-2026-0421 · colisión",
+"k": "text"
+},
+{
+"t": "Mapfre",
+"k": "text"
+},
+{
+"t": "Apertura",
+"k": "text"
+},
+{
+"t": "S-2026-0409 · robo local",
+"k": "text"
+},
+{
+"t": "AXA",
+"k": "text"
+},
+{
+"t": "Resolución",
+"k": "text"
+},
+{
+"t": "indemnización",
+"k": "text"
+},
+{
+"t": "S-2026-0430 · incapacidad",
+"k": "text"
+},
+{
+"t": "J. Serrano",
+"k": "text"
+},
+{
+"t": "Generali",
+"k": "text"
+},
+{
+"t": "falta parte médico",
+"k": "text"
+},
+{
+"t": "Renovación · flota 14 vehículos",
+"k": "text"
+},
+{
+"t": "Renovación",
+"k": "text"
+},
+{
+"t": "propuesta enviada",
+"k": "text"
+},
+{
+"t": "Del documento a la presentación: recepción → contabilización → modelo → presentación",
+"k": "text"
+},
+{
+"t": "Facturas, nóminas y notificaciones por email, WhatsApp o portal.",
+"k": "text"
+},
+{
+"t": "Extrae datos y los asigna a cliente y periodo.",
+"k": "text"
+},
+{
+"t": "Contabilización",
+"k": "text"
+},
+{
+"t": "Genera los asientos en tu programa contable.",
+"k": "text"
+},
+{
+"t": "Asientos",
+"k": "text"
+},
+{
+"t": "Cuentas",
+"k": "text"
+},
+{
+"t": "Modelos",
+"k": "text"
+},
+{
+"t": "Prepara trimestrales y anuales listos para revisar.",
+"k": "text"
+},
+{
+"t": "Vigila vencimientos y requerimientos y prepara la respuesta.",
+"k": "text"
+},
+{
+"t": "AEAT",
+"k": "text"
+},
+{
+"t": "TGSS",
+"k": "text"
+},
+{
+"t": "Agente + gestor",
+"k": "text"
+},
+{
+"t": "Presentado",
+"k": "text"
+},
+{
+"t": "El gestor revisa, firma y presenta. Todo registrado por cliente.",
+"k": "text"
+},
+{
+"t": "Presentación",
+"k": "text"
+},
+{
+"t": "Archivo",
+"k": "text"
+},
+{
+"t": "Recepción multicanal",
+"k": "text"
+},
+{
+"t": "Facturas y documentos por email, WhatsApp y portal",
+"k": "text"
+},
+{
+"t": "Lectura masiva y clasificación por cliente",
+"k": "text"
+},
+{
+"t": "Asientos y modelos en tu programa",
+"k": "text"
+},
+{
+"t": "Requerimientos, notificaciones y plazos",
+"k": "text"
+},
+{
+"t": "A3, Sage, Contasol, Holded y portales oficiales",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de gestorías y seguros corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "¿Se integra con nuestro programa contable?",
+"k": "text"
+},
+{
+"t": "Sí. Trabajamos con los programas habituales (A3, Sage, Contasol, Holded…) y con los portales de AEAT y Seguridad Social.",
+"k": "text"
+},
+{
+"t": "¿Quién presenta los modelos?",
+"k": "text"
+},
+{
+"t": "Siempre el gestor. El agente prepara; la persona revisa, firma y presenta.",
+"k": "text"
+},
+{
+"t": "¿Y si una factura viene mal o incompleta?",
+"k": "text"
+},
+{
+"t": "El agente la marca con su nivel de confianza y la manda a una bandeja de revisión. Solo esas pasan por una persona.",
+"k": "text"
+},
+{
+"t": "Elegimos un grupo de clientes y medimos documentos procesados por persona, errores y horas de teclado durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos la recepción y contabilización de facturas y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Todo lo que entra en el despacho, leído y en su expediente antes de que alguien lo abra.",
+"k": "text"
+},
+{
+"t": "Contratos, escrituras, sentencias, notificaciones, correos de clientes. Los agentes leen cada documento, lo clasifican, extraen lo relevante, lo archivan en el expediente correcto y preparan el siguiente paso: un escrito, una alerta de plazo o una respuesta.",
+"k": "text"
+},
+{
+"t": "lógicas aplicadas",
+"k": "text"
+},
+{
+"t": "Correo que nadie lee a tiempo",
+"k": "text"
+},
+{
+"t": "Documentos que llegan y esperan a que alguien los abra y archive.",
+"k": "text"
+},
+{
+"t": "Expedientes incompletos",
+"k": "text"
+},
+{
+"t": "El documento está, pero no donde debería o sin los datos extraídos.",
+"k": "text"
+},
+{
+"t": "Escritos repetidos",
+"k": "text"
+},
+{
+"t": "Se redactan desde cero cuando el 90 % del contenido ya existe.",
+"k": "text"
+},
+{
+"t": "Cada documento leído, entendido y archivado",
+"k": "text"
+},
+{
+"t": "La IA lee contratos, escrituras y notificaciones, extrae los campos y los deja en el expediente correcto con su nivel de confianza.",
+"k": "text"
+},
+{
+"t": "Extracción de campos con confianza",
+"k": "text"
+},
+{
+"t": "Plantillas y documentos",
+"k": "text"
+},
+{
+"t": "Escritos generados desde lo que ya sabes",
+"k": "text"
+},
+{
+"t": "Demandas, contestaciones, recursos y cartas generados desde plantillas con los datos del expediente. El abogado revisa y firma.",
+"k": "text"
+},
+{
+"t": "Plantillas con lógicas propias",
+"k": "text"
+},
+{
+"t": "Versiones y aprobación",
+"k": "text"
+},
+{
+"t": "Firma en lote",
+"k": "text"
+},
+{
+"t": "Notificaciones y plazos",
+"k": "text"
+},
+{
+"t": "Lexnet y juzgados, leídos y con plazo calculado",
+"k": "text"
+},
+{
+"t": "Cada notificación se lee, se asigna al abogado o al procurador y queda con su plazo vigilado.",
+"k": "text"
+},
+{
+"t": "Asignación automática",
+"k": "text"
+},
+{
+"t": "Alertas antes de vencer",
+"k": "text"
+},
+{
+"t": "Del documento al expediente: entrada → lectura → clasificación → acción",
+"k": "text"
+},
+{
+"t": "Email, Lexnet, portal del cliente, escaneos y carpetas compartidas.",
+"k": "text"
+},
+{
+"t": "Extrae campos, partes, fechas e importes con confianza.",
+"k": "text"
+},
+{
+"t": "Fechas",
+"k": "text"
+},
+{
+"t": "Tipo de documento, expediente y lógicas aplicables.",
+"k": "text"
+},
+{
+"t": "Guarda el documento en el expediente correcto y actualiza los datos.",
+"k": "text"
+},
+{
+"t": "Metadatos",
+"k": "text"
+},
+{
+"t": "Siguiente paso",
+"k": "text"
+},
+{
+"t": "Prepara el escrito, la alerta de plazo o la respuesta.",
+"k": "text"
+},
+{
+"t": "Respuesta",
+"k": "text"
+},
+{
+"t": "Revisado",
+"k": "text"
+},
+{
+"t": "El abogado revisa lo preparado y firma. Nada se presenta solo.",
+"k": "text"
+},
+{
+"t": "Lectura masiva y clasificación",
+"k": "text"
+},
+{
+"t": "Plantillas inteligentes",
+"k": "text"
+},
+{
+"t": "Escritos generados con tus lógicas",
+"k": "text"
+},
+{
+"t": "Lexnet, burofax y plazos",
+"k": "text"
+},
+{
+"t": "Archivo automático y datos actualizados",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de despachos · expedientes corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "¿Qué tipos de documento puede leer?",
+"k": "text"
+},
+{
+"t": "Cualquiera: contratos, escrituras, sentencias, notificaciones, facturas, correos. Escaneados o digitales.",
+"k": "text"
+},
+{
+"t": "¿Y si la IA no está segura?",
+"k": "text"
+},
+{
+"t": "Cada campo lleva su nivel de confianza. Lo que no supera tu umbral va a una bandeja de revisión; el resto se archiva solo.",
+"k": "text"
+},
+{
+"t": "En tu gestor de expedientes, como hasta ahora. El agente los coloca y actualiza los datos; no los mueve a otro sitio.",
+"k": "text"
+},
+{
+"t": "Elegimos un tipo de documento o un canal de entrada y medimos documentos archivados sin intervención, errores y horas durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos la ingesta documental y la generación de escritos y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Agentes trabajando",
+"k": "attr"
+},
+{
+"t": "Tu nombre",
+"k": "attr"
+},
+{
+"t": "nombre@empresa.com",
+"k": "attr"
+},
+{
+"t": "Empresa · sector",
+"k": "attr"
+},
+{
+"t": "Cuéntanos el proceso",
+"k": "attr"
+},
+{
+"t": "Nombre de la empresa",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: la lectura o la creación de documentos",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: el reporting o el análisis de desviaciones",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: datos de pacientes, DPIA, residencia de datos",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: el proceso de recobro o de documentación",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: el análisis de P&L y el reporting de participadas",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: la agenda y el seguimiento de pacientes",
+"k": "attr"
+},
+{
+"t": "Casos clínicos",
+"k": "attr"
+},
+{
+"t": "Ajustes",
+"k": "attr"
+},
+{
+"t": "Frontal",
+"k": "attr"
+},
+{
+"t": "Oclusal",
+"k": "attr"
+},
+{
+"t": "Lateral",
+"k": "attr"
+},
+{
+"t": "Martina, niña castaña sonriendo con brackets",
+"k": "attr"
+},
+{
+"t": "Foto frontal del caso",
+"k": "attr"
+},
+{
+"t": "Oclusal superior",
+"k": "attr"
+},
+{
+"t": "Lateral derecha",
+"k": "attr"
+},
+{
+"t": "Foto frontal",
+"k": "attr"
+},
+{
+"t": "Oclusal inferior",
+"k": "attr"
+},
+{
+"t": "Lateral izquierda",
+"k": "attr"
+},
+{
+"t": "Radiografía",
+"k": "attr"
+},
+{
+"t": "Antes del tratamiento",
+"k": "attr"
+},
+{
+"t": "Después del tratamiento",
+"k": "attr"
+},
+{
+"t": "Espalda",
+"k": "attr"
+},
+{
+"t": "Brazo",
+"k": "attr"
+},
+{
+"t": "Martina, niña castaña sonriendo",
+"k": "attr"
+},
+{
+"t": "Espalda alta",
+"k": "attr"
+},
+{
+"t": "Brazo derecho",
+"k": "attr"
+},
+{
+"t": "Dermatoscopia · detalle",
+"k": "attr"
+},
+{
+"t": "Brazo izquierdo",
+"k": "attr"
+},
+{
+"t": "Dermatoscopia polarizada",
+"k": "attr"
+},
+{
+"t": "Perfil derecho",
+"k": "attr"
+},
+{
+"t": "Perfil izquierdo",
+"k": "attr"
+},
+{
+"t": "Martina, mujer castaña sonriendo",
+"k": "attr"
+},
+{
+"t": "Frontal · reposo",
+"k": "attr"
+},
+{
+"t": "Frontal · gesto",
+"k": "attr"
+},
+{
+"t": "Análisis facial",
+"k": "attr"
+},
+{
+"t": "Ojo derecho",
+"k": "attr"
+},
+{
+"t": "Retinografía OD",
+"k": "attr"
+},
+{
+"t": "Ojo izquierdo",
+"k": "attr"
+},
+{
+"t": "OCT mácula OD",
+"k": "attr"
+},
+{
+"t": "Topografía corneal",
+"k": "attr"
+},
+{
+"t": "ECG",
+"k": "attr"
+},
+{
+"t": "Rx tórax",
+"k": "attr"
+},
+{
+"t": "ECG 12 derivaciones",
+"k": "attr"
+},
+{
+"t": "Analítica completa",
+"k": "attr"
+},
+{
+"t": "Rx tórax PA",
+"k": "attr"
+},
+{
+"t": "Analítica · lípidos",
+"k": "attr"
+},
+{
+"t": "Rx tórax lateral",
+"k": "attr"
+},
+{
+"t": "Espirometría",
+"k": "attr"
+},
+{
+"t": "Tensión en junio",
+"k": "attr"
+},
+{
+"t": "Tensión hoy",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: la gestión de proveedores o la planificación de personal y entregas",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: la recepción y contabilización de facturas",
+"k": "attr"
+},
+{
+"t": "Por ejemplo: la ingesta documental y la generación de escritos",
+"k": "attr"
+},
+{
+"t": "Agente recobro",
+"k": "js"
+},
+{
+"t": "Habla con el deudor por el canal que responda, negocia un plan de pago y lo registra en el expediente.",
+"k": "js"
+},
+{
+"t": "Agente lectura masiva",
+"k": "js"
+},
+{
+"t": "Lee cada documento que entra, extrae los campos clave y los deja en tu sistema con su nivel de confianza.",
+"k": "js"
+},
+{
+"t": "Agente IA voice",
+"k": "js"
+},
+{
+"t": "Llama, escucha y resuelve por teléfono. La conversación queda transcrita y resumida en el expediente.",
+"k": "js"
+},
+{
+"t": "Agente notificaciones",
+"k": "js"
+},
+{
+"t": "Envía burofax, email o SMS según la fase del expediente y controla cada acuse y cada plazo.",
+"k": "js"
+},
+{
+"t": "Consolida los datos de todas las participadas, detecta desviaciones y monta el reporting y el deck.",
+"k": "js"
+},
+{
+"t": "Agente creación de documentos",
+"k": "js"
+},
+{
+"t": "<b>Agente:</b> Buenos días, le llamo por el expediente 2214…",
+"k": "js"
+},
+{
+"t": "<b>Cliente:</b> Sí, quería pagarlo en varias veces.",
+"k": "js"
+},
+{
+"t": "<b>Agente:</b> Perfecto, le propongo seis cuotas. ¿Le va bien?",
+"k": "js"
+},
+{
+"t": "<b>Cliente:</b> Sí, de acuerdo.",
+"k": "js"
+},
+{
+"t": "<b>Agente:</b> Registrado. Le envío la confirmación por SMS.",
+"k": "js"
+},
+{
+"t": "<span class=\"cur\"></span>",
+"k": "js"
+},
+{
+"t": "entregado ✓",
+"k": "js"
+},
+{
+"t": "© Cook a Robot · <a href=\"/aviso-legal\" data-page>Aviso legal</a> · <a href=\"/privacidad\" data-page>Privacidad</a> · <a href=\"/cookies\" data-page>Cookies</a>",
+"k": "js"
+},
+{
+"t": "Sector: ",
+"k": "js"
+},
+{
+"t": "Demo · ",
+"k": "js"
+},
+{
+"t": "<div class=\"ok\">Gracias. Te escribimos en menos de 48 h a ",
+"k": "js"
+},
+{
+"t": "nav li.has-mega",
+"k": "js"
+},
+{
+"t": "Aviso legal · Cook a Robot",
+"k": "text"
+},
+{
+"t": "Privacidad",
+"k": "text"
+},
+{
+"t": "Cookies",
+"k": "text"
+},
+{
+"t": "Información legal",
+"k": "text"
+},
+{
+"t": "Última actualización: 9 de diciembre de 2026",
+"k": "text"
+},
+{
+"t": "1. Identificación del titular",
+"k": "text"
+},
+{
+"t": "En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de que el titular de este sitio web es:",
+"k": "text"
+},
+{
+"t": "Titular:",
+"k": "text"
+},
+{
+"t": "Santana Digital, S.L. (titular de la marca Cook a Robot)",
+"k": "text"
+},
+{
+"t": "Domicilio:",
+"k": "text"
+},
+{
+"t": "Calle del Calvario, 13, 28012 Madrid (España)",
+"k": "text"
+},
+{
+"t": "Correo electrónico:",
+"k": "text"
+},
+{
+"t": "Sitio web:",
+"k": "text"
+},
+{
+"t": "cookarobot.com",
+"k": "text"
+},
+{
+"t": "2. Objeto",
+"k": "text"
+},
+{
+"t": "Este sitio web tiene por objeto dar a conocer los productos y servicios de Cook a Robot: agentes de inteligencia artificial, automatizaciones y servicios de tecnología para operaciones de empresas y organizaciones, y permitir que las personas interesadas soliciten una demostración o se pongan en contacto con nosotros.",
+"k": "text"
+},
+{
+"t": "3. Condiciones de uso",
+"k": "text"
+},
+{
+"t": "El acceso a este sitio web es libre y gratuito y atribuye la condición de usuario, lo que implica la aceptación de este aviso legal. El usuario se compromete a hacer un uso adecuado y lícito del sitio, a no realizar acciones que puedan dañarlo o sobrecargarlo y a no utilizar sus contenidos con fines contrarios a la ley o a los derechos de terceros.",
+"k": "text"
+},
+{
+"t": "La información publicada tiene carácter informativo y comercial. Las características, los plazos y las condiciones concretas de cada servicio se fijan en la propuesta o el contrato que se firme con cada cliente.",
+"k": "text"
+},
+{
+"t": "4. Propiedad intelectual e industrial",
+"k": "text"
+},
+{
+"t": "Los contenidos de este sitio (textos, diseños, ilustraciones, maquetas de producto, código, logotipos y marcas, incluidas «Cook a Robot», «LitigaPro», «DocPro» y «AnalystPro») son titularidad de Cook a Robot o de terceros que han autorizado su uso, y están protegidos por la legislación sobre propiedad intelectual e industrial. No se permite su reproducción, distribución, comunicación pública o transformación sin autorización expresa, salvo para uso personal y privado.",
+"k": "text"
+},
+{
+"t": "Las capturas y maquetas de producto son demostraciones con datos ficticios; cualquier nombre de persona o empresa que aparezca en ellas es inventado.",
+"k": "text"
+},
+{
+"t": "5. Exclusión de responsabilidad",
+"k": "text"
+},
+{
+"t": "Cook a Robot procura que la información del sitio sea exacta y esté actualizada, pero no garantiza la ausencia de errores ni la disponibilidad permanente del sitio. No se responsabiliza de los daños que puedan derivarse del uso del sitio, de interrupciones del servicio o de la presencia de virus u otros elementos dañinos ajenos a su control.",
+"k": "text"
+},
+{
+"t": "6. Enlaces",
+"k": "text"
+},
+{
+"t": "El sitio puede incluir enlaces a páginas de terceros. Cook a Robot no controla esos sitios ni se hace responsable de sus contenidos o de sus políticas de privacidad.",
+"k": "text"
+},
+{
+"t": "7. Protección de datos y cookies",
+"k": "text"
+},
+{
+"t": "El tratamiento de los datos personales que nos facilites se rige por la",
+"k": "text"
+},
+{
+"t": ". El uso de cookies se explica en la",
+"k": "text"
+},
+{
+"t": "política de cookies",
+"k": "text"
+},
+{
+"t": "8. Legislación aplicable",
+"k": "text"
+},
+{
+"t": "Este aviso legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la ley, sin perjuicio de los derechos que la normativa de consumidores reconozca al usuario cuando proceda.",
+"k": "text"
+},
+{
+"t": "Para cualquier consulta sobre este aviso puedes escribirnos a",
+"k": "text"
+},
+{
+"t": "© Cook a Robot ·",
+"k": "text"
+},
+{
+"t": "Aviso legal de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
+"k": "attr"
+},
+{
+"t": "Política de cookies · Cook a Robot",
+"k": "text"
+},
+{
+"t": "Protección de datos",
+"k": "text"
+},
+{
+"t": "En resumen: cookarobot.com no utiliza cookies.",
+"k": "text"
+},
+{
+"t": "Ni propias ni de terceros, ni analítica, ni píxeles de seguimiento, ni almacenamiento local en tu navegador. Por eso no verás un banner de consentimiento: no hay nada que consentir.",
+"k": "text"
+},
+{
+"t": "1. Qué es una cookie",
+"k": "text"
+},
+{
+"t": "Una cookie es un pequeño archivo que un sitio web guarda en tu navegador para recordar información entre visitas o entre páginas: una sesión iniciada, una preferencia de idioma o, en el caso de las cookies de terceros, un identificador para medir audiencias o mostrar publicidad.",
+"k": "text"
+},
+{
+"t": "2. Qué hace este sitio",
+"k": "text"
+},
+{
+"t": "Ninguna cookie.",
+"k": "text"
+},
+{
+"t": "Este sitio no crea cookies ni escribe en el almacenamiento local o de sesión de tu navegador.",
+"k": "text"
+},
+{
+"t": "Sin analítica ni seguimiento.",
+"k": "text"
+},
+{
+"t": "No usamos Google Analytics, píxeles de redes sociales, mapas de calor ni herramientas similares.",
+"k": "text"
+},
+{
+"t": "Fuentes propias.",
+"k": "text"
+},
+{
+"t": "La tipografía se sirve desde nuestro dominio; tu navegador no se conecta a Google Fonts ni a otros proveedores externos.",
+"k": "text"
+},
+{
+"t": "Presentaciones.",
+"k": "text"
+},
+{
+"t": "Las presentaciones alojadas en el sitio recuerdan la diapositiva en la que estás únicamente en la dirección de la página (la parte tras «#»), sin guardar nada en tu dispositivo.",
+"k": "text"
+},
+{
+"t": "Alojamiento.",
+"k": "text"
+},
+{
+"t": "El sitio se sirve desde GitHub Pages, que no instala cookies en las páginas publicadas. Los datos técnicos de conexión que registra su servidor se explican en la",
+"k": "text"
+},
+{
+"t": "3. Si esto cambia",
+"k": "text"
+},
+{
+"t": "Si en el futuro incorporamos cookies que no sean estrictamente necesarias (por ejemplo, de medición de audiencia), te lo diremos antes de instalarlas mediante un aviso de consentimiento en el que podrás aceptarlas o rechazarlas con la misma facilidad, de acuerdo con el artículo 22.2 de la LSSI y la Guía sobre el uso de las cookies de la Agencia Española de Protección de Datos, y actualizaremos esta página.",
+"k": "text"
+},
+{
+"t": "4. Cómo gestionar las cookies en tu navegador",
+"k": "text"
+},
+{
+"t": "Aunque este sitio no las use, puedes ver, bloquear o borrar las cookies de cualquier web desde la configuración de tu navegador:",
+"k": "text"
+},
+{
+"t": "Chrome",
+"k": "text"
+},
+{
+"t": "Firefox",
+"k": "text"
+},
+{
+"t": "Safari",
+"k": "text"
+},
+{
+"t": "Edge",
+"k": "text"
+},
+{
+"t": "Para cualquier duda sobre esta política escríbenos a",
+"k": "text"
+},
+{
+"t": "Política de cookies de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
+"k": "attr"
+},
+{
+"t": "Política de privacidad · Cook a Robot",
+"k": "text"
+},
+{
+"t": "Esta política explica qué datos personales tratamos cuando visitas cookarobot.com o te pones en contacto con nosotros, para qué los usamos y qué derechos tienes, conforme al Reglamento (UE) 2016/679 (RGPD) y a la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).",
+"k": "text"
+},
+{
+"t": "1. Responsable del tratamiento",
+"k": "text"
+},
+{
+"t": "2. Qué datos tratamos y de dónde salen",
+"k": "text"
+},
+{
+"t": "Solicitudes de demostración y contacto.",
+"k": "text"
+},
+{
+"t": "Cuando rellenas el formulario «Solicitar demo» o nos escribes, tratamos los datos que nos facilitas: nombre, correo electrónico de trabajo, empresa y sector, y la descripción del proceso que quieres automatizar. El formulario de la web no guarda nada en ningún servidor nuestro: al enviarlo se abre tu propio programa de correo con el mensaje preparado, y los datos nos llegan por correo electrónico.",
+"k": "text"
+},
+{
+"t": "Navegación.",
+"k": "text"
+},
+{
+"t": "Este sitio no utiliza cookies, analítica ni herramientas de seguimiento (ver la",
+"k": "text"
+},
+{
+"t": "). Las fuentes tipográficas se sirven desde nuestro propio dominio, sin llamadas a terceros. El sitio se aloja en GitHub Pages (GitHub, Inc.), cuyo servidor registra, por motivos técnicos y de seguridad, datos de conexión como la dirección IP, conforme a su",
+"k": "text"
+},
+{
+"t": "No tratamos categorías especiales de datos ni datos de menores de 14 años; nuestros servicios se dirigen a empresas y profesionales.",
+"k": "text"
+},
+{
+"t": "3. Para qué los usamos y con qué base legal",
+"k": "text"
+},
+{
+"t": "Finalidad",
+"k": "text"
+},
+{
+"t": "Base jurídica",
+"k": "text"
+},
+{
+"t": "Atender tu solicitud de demostración o de información y preparar una propuesta.",
+"k": "text"
+},
+{
+"t": "Aplicación de medidas precontractuales a petición tuya (art. 6.1.b RGPD).",
+"k": "text"
+},
+{
+"t": "Gestionar la relación comercial y contractual si contratas nuestros servicios.",
+"k": "text"
+},
+{
+"t": "Ejecución del contrato (art. 6.1.b RGPD) y cumplimiento de obligaciones legales, por ejemplo fiscales (art. 6.1.c RGPD).",
+"k": "text"
+},
+{
+"t": "Enviarte información sobre nuestros productos cuando ya seas cliente o nos lo hayas pedido.",
+"k": "text"
+},
+{
+"t": "Interés legítimo (art. 6.1.f RGPD y art. 21.2 LSSI) o tu consentimiento (art. 6.1.a RGPD). Puedes oponerte en cualquier momento.",
+"k": "text"
+},
+{
+"t": "Mantener la seguridad del sitio web.",
+"k": "text"
+},
+{
+"t": "Interés legítimo en proteger nuestros sistemas (art. 6.1.f RGPD).",
+"k": "text"
+},
+{
+"t": "No tomamos decisiones automatizadas con efectos jurídicos sobre ti ni elaboramos perfiles a partir de tus datos.",
+"k": "text"
+},
+{
+"t": "4. Cuánto tiempo los conservamos",
+"k": "text"
+},
+{
+"t": "Solicitudes de demostración o información: mientras gestionamos tu petición y, como máximo, un año desde el último contacto si no se formaliza una relación comercial.",
+"k": "text"
+},
+{
+"t": "Datos de clientes: durante la relación contractual y, después, durante los plazos de prescripción de las obligaciones legales que apliquen (en general, entre cuatro y seis años).",
+"k": "text"
+},
+{
+"t": "Comunicaciones comerciales: hasta que te opongas o retires tu consentimiento.",
+"k": "text"
+},
+{
+"t": "5. A quién comunicamos los datos",
+"k": "text"
+},
+{
+"t": "No vendemos ni cedemos tus datos a terceros. Solo acceden a ellos, como encargados del tratamiento y con las garantías del artículo 28 del RGPD, los proveedores que necesitamos para operar: el servicio de correo electrónico y el alojamiento web. GitHub, Inc. (alojamiento) está establecido en Estados Unidos; la transferencia se ampara en el Marco de Privacidad de Datos UE-EE. UU. y en las cláusulas contractuales tipo de la Comisión Europea. Comunicaremos datos a autoridades públicas únicamente cuando una obligación legal lo exija.",
+"k": "text"
+},
+{
+"t": "6. Tus derechos",
+"k": "text"
+},
+{
+"t": "Puedes ejercer en cualquier momento tus derechos de",
+"k": "text"
+},
+{
+"t": "acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad",
+"k": "text"
+},
+{
+"t": ", así como retirar el consentimiento que nos hayas dado, escribiendo a",
+"k": "text"
+},
+{
+"t": "e indicando qué derecho quieres ejercer. Podemos pedirte que acredites tu identidad. Te responderemos en el plazo máximo de un mes.",
+"k": "text"
+},
+{
+"t": "Si consideras que no hemos tratado tus datos correctamente, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (",
+"k": "text"
+},
+{
+"t": "www.aepd.es",
+"k": "text"
+},
+{
+"t": "), aunque te agradeceremos que antes nos escribas para intentar resolverlo.",
+"k": "text"
+},
+{
+"t": "7. Seguridad",
+"k": "text"
+},
+{
+"t": "Aplicamos medidas técnicas y organizativas adecuadas al riesgo para proteger tus datos frente a accesos no autorizados, pérdida o alteración: cifrado de las comunicaciones (HTTPS), control de acceso a los buzones y a los sistemas, y la minimización de los datos que recogemos.",
+"k": "text"
+},
+{
+"t": "8. Cambios en esta política",
+"k": "text"
+},
+{
+"t": "Si cambiamos esta política publicaremos la versión nueva en esta misma página, con la fecha de actualización. Si el cambio afecta a cómo usamos tus datos, te lo comunicaremos por correo cuando tengamos tu dirección.",
+"k": "text"
+},
+{
+"t": "Política de privacidad de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
+"k": "attr"
+}
+]

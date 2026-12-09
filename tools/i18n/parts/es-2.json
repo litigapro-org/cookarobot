@@ -1,0 +1,2406 @@
+[
+{
+"t": "Plantillas con tus lógicas",
+"k": "text"
+},
+{
+"t": "Generación en lote",
+"k": "text"
+},
+{
+"t": "Versión y firma",
+"k": "text"
+},
+{
+"t": "Panel DocPro",
+"k": "text"
+},
+{
+"t": "Panel DocPro · noviembre",
+"k": "text"
+},
+{
+"t": "Lo que los agentes han leído, decidido y generado este mes, y lo que ha pasado por una persona.",
+"k": "text"
+},
+{
+"t": "Por tipo",
+"k": "text"
+},
+{
+"t": "Contratos",
+"k": "text"
+},
+{
+"t": "Extractos",
+"k": "text"
+},
+{
+"t": "Escrituras",
+"k": "text"
+},
+{
+"t": "Otros",
+"k": "text"
+},
+{
+"t": "Factura (foto)",
+"k": "text"
+},
+{
+"t": "Contrato sin fecha",
+"k": "text"
+},
+{
+"t": "campo vacío",
+"k": "text"
+},
+{
+"t": "Notificación ilegible",
+"k": "text"
+},
+{
+"t": "escaneo 48 %",
+"k": "text"
+},
+{
+"t": "Escritura 40 págs",
+"k": "text"
+},
+{
+"t": "cláusula no reconocida",
+"k": "text"
+},
+{
+"t": "¿Cómo mejoran tus procesos nuestros agentes?",
+"k": "text"
+},
+{
+"t": "Cada paso lo ejecuta un agente. Tu equipo ve el resultado y decide.",
+"k": "text"
+},
+{
+"t": "Del documento a la acción: entrada → lectura → lógicas → documento",
+"k": "text"
+},
+{
+"t": "Sistema",
+"k": "text"
+},
+{
+"t": "Entrada",
+"k": "text"
+},
+{
+"t": "Email, portal, escaneo, Lexnet o carpeta compartida.",
+"k": "text"
+},
+{
+"t": "Agente",
+"k": "text"
+},
+{
+"t": "Extrae cada campo con su nivel de confianza.",
+"k": "text"
+},
+{
+"t": "OCR",
+"k": "text"
+},
+{
+"t": "Campos",
+"k": "text"
+},
+{
+"t": "Aplica tus reglas: qué hacer, a quién, cuándo.",
+"k": "text"
+},
+{
+"t": "Reglas",
+"k": "text"
+},
+{
+"t": "Plazos",
+"k": "text"
+},
+{
+"t": "Importes",
+"k": "text"
+},
+{
+"t": "Outputs",
+"k": "text"
+},
+{
+"t": "Decisión y datos listos en tu sistema.",
+"k": "text"
+},
+{
+"t": "Decisión",
+"k": "text"
+},
+{
+"t": "Alertas",
+"k": "text"
+},
+{
+"t": "Agente + equipo",
+"k": "text"
+},
+{
+"t": "Generado desde plantilla, listo para revisar y firmar.",
+"k": "text"
+},
+{
+"t": "Demanda",
+"k": "text"
+},
+{
+"t": "Carta",
+"k": "text"
+},
+{
+"t": "Informe",
+"k": "text"
+},
+{
+"t": "Qué incluye",
+"k": "text"
+},
+{
+"t": "Ingesta multicanal",
+"k": "text"
+},
+{
+"t": "Email, portal, escaneo, Lexnet",
+"k": "text"
+},
+{
+"t": "Lectura con confianza",
+"k": "text"
+},
+{
+"t": "Campos, partes, fechas, cláusulas",
+"k": "text"
+},
+{
+"t": "Lógicas de negocio",
+"k": "text"
+},
+{
+"t": "Tus reglas aplicadas automáticamente",
+"k": "text"
+},
+{
+"t": "Plantillas, lote, versión y firma",
+"k": "text"
+},
+{
+"t": "Tu gestor documental, ERP y correo",
+"k": "text"
+},
+{
+"t": "Control total",
+"k": "text"
+},
+{
+"t": "Cada lectura y decisión registrada",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente de despachos y litigación masiva corre sobre la misma capa de seguridad, con tus datos donde están y cada acción registrada.",
+"k": "text"
+},
+{
+"t": "Preguntas frecuentes",
+"k": "text"
+},
+{
+"t": "¿Qué tipos de documento lee?",
+"k": "text"
+},
+{
+"t": "Cualquiera: contratos, facturas, escrituras, notificaciones, correos. Digitales o escaneados.",
+"k": "text"
+},
+{
+"t": "¿Y si no está seguro?",
+"k": "text"
+},
+{
+"t": "Cada campo lleva su nivel de confianza. Lo que no supera tu umbral va a una persona; el resto sigue solo.",
+"k": "text"
+},
+{
+"t": "¿Dónde se guardan los documentos?",
+"k": "text"
+},
+{
+"t": "En tus sistemas, como hasta ahora. El agente los coloca y actualiza los datos; no los mueve a otro sitio.",
+"k": "text"
+},
+{
+"t": "¿Cómo se mide el piloto?",
+"k": "text"
+},
+{
+"t": "Elegimos un tipo de documento o un canal y medimos documentos procesados sin intervención, errores y horas durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos la lectura o la creación de documentos y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Piloto controlado de 4 semanas",
+"k": "text"
+},
+{
+"t": "Sin tocar tus sistemas ni tus datos",
+"k": "text"
+},
+{
+"t": "Pedir demo",
+"k": "text"
+},
+{
+"t": "Te respondemos en menos de 48 h. Sin spam.",
+"k": "text"
+},
+{
+"t": "Producto · AnalystPro Agents",
+"k": "text"
+},
+{
+"t": "Un analista de IA que entiende tus datos y te entrega el informe hecho.",
+"k": "text"
+},
+{
+"t": "Agentes que consolidan datos de varias fuentes, detectan y explican desviaciones y generan reportings, dashboards y presentaciones. Precisión de analista, sin esperar al cierre.",
+"k": "text"
+},
+{
+"t": "Pide una demo de AnalystPro",
+"k": "text"
+},
+{
+"t": "compañías analizadas",
+"k": "text"
+},
+{
+"t": "1 clic",
+"k": "text"
+},
+{
+"t": "informe o deck",
+"k": "text"
+},
+{
+"t": "Datos en mil formatos",
+"k": "text"
+},
+{
+"t": "Cada fuente reporta a su manera y alguien lo normaliza a mano.",
+"k": "text"
+},
+{
+"t": "Desviaciones tarde",
+"k": "text"
+},
+{
+"t": "Se ven en el comité, sin causa ni impacto.",
+"k": "text"
+},
+{
+"t": "Informes a mano",
+"k": "text"
+},
+{
+"t": "Días de copiar y pegar y siempre un dato viejo.",
+"k": "text"
+},
+{
+"t": "Pregunta a tus datos como a un analista",
+"k": "text"
+},
+{
+"t": "\"¿Qué compañías llevan dos cierres por debajo de EBITDA?\" Responde con cifras, gráficos y contexto sobre tus datos reales.",
+"k": "text"
+},
+{
+"t": "Respuestas con datos, no opiniones",
+"k": "text"
+},
+{
+"t": "Comparativas entre periodos y unidades",
+"k": "text"
+},
+{
+"t": "Desde cualquier pantalla",
+"k": "text"
+},
+{
+"t": "AI Analyst · pregunta lo que quieras",
+"k": "text"
+},
+{
+"t": "Responde con cifras, gráficos y contexto sobre tus datos reales. Nunca inventa: cada número enlaza con su origen.",
+"k": "text"
+},
+{
+"t": "Exportar respuesta",
+"k": "text"
+},
+{
+"t": "Nueva pregunta",
+"k": "text"
+},
+{
+"t": "Conversación",
+"k": "text"
+},
+{
+"t": "¿Qué participadas llevan dos cierres seguidos por debajo del EBITDA presupuestado?",
+"k": "text"
+},
+{
+"t": "Tres:",
+"k": "text"
+},
+{
+"t": "A. Milan (−27 % y −22 %), A. London (−18,5 % y −12 %) y L. Berlin (−7,7 % y −6 %). En las tres la causa principal es ocupación por debajo del comp set; en Milan además el ADR cayó un 9 % tras el cambio de pricing de septiembre.",
+"k": "text"
+},
+{
+"t": "Acción propuesta:",
+"k": "text"
+},
+{
+"t": "revisar pricing de Milan y London con el operador antes del comité del 28; Berlin, vigilar un mes más.",
+"k": "text"
+},
+{
+"t": "Impacto en EBITDA del fondo si siguen así hasta diciembre",
+"k": "text"
+},
+{
+"t": "−€1,1M sobre presupuesto anual (−4,2 %). Fuentes: P&L oct · forecast · comp set.",
+"k": "text"
+},
+{
+"t": "Prueba con",
+"k": "text"
+},
+{
+"t": "Pregunta",
+"k": "text"
+},
+{
+"t": "¿Qué hotel tiene mayor desviación de GOP?",
+"k": "text"
+},
+{
+"t": "Compara Ericeira con su comp set en Q3",
+"k": "text"
+},
+{
+"t": "Resume el feedback para el operador de Milan",
+"k": "text"
+},
+{
+"t": "¿Cuánto nos cuesta un punto de ocupación en Lisbon?",
+"k": "text"
+},
+{
+"t": "Prepara el pack del comité del 28",
+"k": "text"
+},
+{
+"t": "Fuentes",
+"k": "text"
+},
+{
+"t": "P&L participadas · forecast · comp set · presupuesto",
+"k": "text"
+},
+{
+"t": "Desviaciones explicadas",
+"k": "text"
+},
+{
+"t": "No solo cuánto se desvía: por qué y qué hacer",
+"k": "text"
+},
+{
+"t": "Compara real, presupuesto y forecast, detecta lo que se sale del plan y explica causa, impacto y acción propuesta.",
+"k": "text"
+},
+{
+"t": "Causa raíz en lenguaje normal",
+"k": "text"
+},
+{
+"t": "Impacto cuantificado",
+"k": "text"
+},
+{
+"t": "Acción propuesta y responsable",
+"k": "text"
+},
+{
+"t": "Desviaciones explicadas · octubre",
+"k": "text"
+},
+{
+"t": "Solo lo que supera tus umbrales. Cada una con causa, impacto y acción propuesta con responsable.",
+"k": "text"
+},
+{
+"t": "Ajustar umbrales",
+"k": "text"
+},
+{
+"t": "Enviar al comité",
+"k": "text"
+},
+{
+"t": "desviaciones",
+"k": "text"
+},
+{
+"t": "críticas",
+"k": "text"
+},
+{
+"t": "a vigilar",
+"k": "text"
+},
+{
+"t": "impacto anual estimado",
+"k": "text"
+},
+{
+"t": "A. Milan · EBITDA −27,0 %",
+"k": "text"
+},
+{
+"t": "Detalle",
+"k": "text"
+},
+{
+"t": "Ocupación 52 % vs 71 % comp set",
+"k": "text"
+},
+{
+"t": "Agravante",
+"k": "text"
+},
+{
+"t": "ADR −9 % tras cambio pricing sep.",
+"k": "text"
+},
+{
+"t": "Impacto",
+"k": "text"
+},
+{
+"t": "−€310k en el trimestre",
+"k": "text"
+},
+{
+"t": "Acción",
+"k": "text"
+},
+{
+"t": "Revisar pricing con el operador",
+"k": "text"
+},
+{
+"t": "Responsable",
+"k": "text"
+},
+{
+"t": "L. Conti · antes del 28",
+"k": "text"
+},
+{
+"t": "A. London · EBITDA −18,5 %",
+"k": "text"
+},
+{
+"t": "Ocupación 61 % vs 74 % comp set",
+"k": "text"
+},
+{
+"t": "Costes de personal +6 %",
+"k": "text"
+},
+{
+"t": "−€190k en el trimestre",
+"k": "text"
+},
+{
+"t": "Plan comercial corporate + revisión turnos",
+"k": "text"
+},
+{
+"t": "M. Ruiz · antes del 28",
+"k": "text"
+},
+{
+"t": "Reporting y presentaciones",
+"k": "text"
+},
+{
+"t": "El informe y el deck, hechos solos",
+"k": "text"
+},
+{
+"t": "Feedback a cada unidad, reporting a dirección o inversores y pack de comité generados con tu plantilla.",
+"k": "text"
+},
+{
+"t": "Plantillas con tu marca",
+"k": "text"
+},
+{
+"t": "Dashboards vivos",
+"k": "text"
+},
+{
+"t": "Versiones trazables",
+"k": "text"
+},
+{
+"t": "Reporting generado",
+"k": "text"
+},
+{
+"t": "Reporting · generado solo",
+"k": "text"
+},
+{
+"t": "Feedback a cada participada, reporting a inversores y pack de comité, con tu plantilla. Tú revisas y envías.",
+"k": "text"
+},
+{
+"t": "Previsualizar",
+"k": "text"
+},
+{
+"t": "Enviar a inversores",
+"k": "text"
+},
+{
+"t": "feedbacks a participadas",
+"k": "text"
+},
+{
+"t": "reporting a inversores",
+"k": "text"
+},
+{
+"t": "pack de comité",
+"k": "text"
+},
+{
+"t": "slides · listo",
+"k": "text"
+},
+{
+"t": "Para",
+"k": "text"
+},
+{
+"t": "Slides",
+"k": "text"
+},
+{
+"t": "AM Report · octubre 2026",
+"k": "text"
+},
+{
+"t": "Inversores · LPs",
+"k": "text"
+},
+{
+"t": "listo para revisar",
+"k": "text"
+},
+{
+"t": "Pack comité · 28 nov",
+"k": "text"
+},
+{
+"t": "Comité de inversión",
+"k": "text"
+},
+{
+"t": "Comité",
+"k": "text"
+},
+{
+"t": "Feedback de resultados · A. Milan",
+"k": "text"
+},
+{
+"t": "Operador",
+"k": "text"
+},
+{
+"t": "Participada",
+"k": "text"
+},
+{
+"t": "enviado",
+"k": "text"
+},
+{
+"t": "Feedback de resultados · A. London",
+"k": "text"
+},
+{
+"t": "Feedback de resultados · C. Munich",
+"k": "text"
+},
+{
+"t": "Dashboard portfolio",
+"k": "text"
+},
+{
+"t": "Dirección",
+"k": "text"
+},
+{
+"t": "Dashboard",
+"k": "text"
+},
+{
+"t": "actualizado 06:00",
+"k": "text"
+},
+{
+"t": "De los datos al informe: lectura → análisis → desviaciones → reporting",
+"k": "text"
+},
+{
+"t": "Excel, ERP, PMS, data rooms: cada fuente en su formato.",
+"k": "text"
+},
+{
+"t": "Excel",
+"k": "text"
+},
+{
+"t": "Data room",
+"k": "text"
+},
+{
+"t": "Analista IA",
+"k": "text"
+},
+{
+"t": "Lectura precisa",
+"k": "text"
+},
+{
+"t": "Normaliza y cuadra cada línea con presupuesto y forecast.",
+"k": "text"
+},
+{
+"t": "Revenue",
+"k": "text"
+},
+{
+"t": "Costes",
+"k": "text"
+},
+{
+"t": "EBITDA",
+"k": "text"
+},
+{
+"t": "Detecta lo que se sale del plan con tus umbrales.",
+"k": "text"
+},
+{
+"t": "Umbrales",
+"k": "text"
+},
+{
+"t": "Tendencias",
+"k": "text"
+},
+{
+"t": "Explicación",
+"k": "text"
+},
+{
+"t": "Causa, impacto y acción para cada desviación.",
+"k": "text"
+},
+{
+"t": "Causa raíz",
+"k": "text"
+},
+{
+"t": "Genera dashboards, informes y presentaciones.",
+"k": "text"
+},
+{
+"t": "Deck",
+"k": "text"
+},
+{
+"t": "Equipo",
+"k": "text"
+},
+{
+"t": "El equipo revisa, envía y decide con la información antes.",
+"k": "text"
+},
+{
+"t": "Revisión",
+"k": "text"
+},
+{
+"t": "Envío",
+"k": "text"
+},
+{
+"t": "Consolidación y normalización de fuentes",
+"k": "text"
+},
+{
+"t": "Cuadros de mando vivos por unidad",
+"k": "text"
+},
+{
+"t": "P&L, desviaciones y tendencias",
+"k": "text"
+},
+{
+"t": "Presentaciones automáticas",
+"k": "text"
+},
+{
+"t": "Informes y decks con tu plantilla",
+"k": "text"
+},
+{
+"t": "Preguntas en lenguaje natural",
+"k": "text"
+},
+{
+"t": "Excel, ERP, PMS, BI y data rooms",
+"k": "text"
+},
+{
+"t": "¿De dónde salen los datos?",
+"k": "text"
+},
+{
+"t": "De lo que ya tienes: Excel, ERP, PMS u otras herramientas. El agente los lee cada noche y los normaliza.",
+"k": "text"
+},
+{
+"t": "¿Podemos definir nuestros umbrales?",
+"k": "text"
+},
+{
+"t": "Sí. Qué se considera desviación, por KPI o unidad, lo defines tú. El analista aplica tus reglas y explica cada alerta.",
+"k": "text"
+},
+{
+"t": "¿Sustituye al equipo financiero?",
+"k": "text"
+},
+{
+"t": "No. Les quita consolidar y maquetar y les deja decidir.",
+"k": "text"
+},
+{
+"t": "Elegimos un cierre (por ejemplo, 5 unidades) y medimos días de cierre, desviaciones detectadas y horas de preparación durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "Cuéntanos el reporting o el análisis de desviaciones y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "← Volver a Cook a Robot",
+"k": "text"
+},
+{
+"t": "Seguridad, datos, protección y auditoría: cómo lo hacemos, y por qué importa tanto.",
+"k": "text"
+},
+{
+"t": "Somos una empresa de back end antes que de interfaz. Cada agente que ponemos en producción corre sobre la misma capa de seguridad, con tus datos donde están, permisos mínimos y cada acción registrada. Esta página explica qué significa eso en la práctica, qué hacemos cada año y qué te exige la ley.",
+"k": "text"
+},
+{
+"t": "Pide el informe de seguridad",
+"k": "text"
+},
+{
+"t": "Cómo lo hacemos",
+"k": "text"
+},
+{
+"t": "copias de tus datos fuera de tus sistemas",
+"k": "text"
+},
+{
+"t": "de acciones registradas y reversibles",
+"k": "text"
+},
+{
+"t": "para revocar cualquier acceso",
+"k": "text"
+},
+{
+"t": "comunicación de incidentes, como exige el RGPD",
+"k": "text"
+},
+{
+"t": "Tus datos",
+"k": "text"
+},
+{
+"t": "en tus sistemas",
+"k": "text"
+},
+{
+"t": "Permisos mínimos",
+"k": "text"
+},
+{
+"t": "Cifrado",
+"k": "text"
+},
+{
+"t": "Registro",
+"k": "text"
+},
+{
+"t": "Control humano",
+"k": "text"
+},
+{
+"t": "Por qué importa: multas y qué debe aportar tu equipo técnico",
+"k": "text"
+},
+{
+"t": "Cada norma tiene una sanción concreta y una lista de evidencias que el responsable técnico tiene que poder enseñar. Así te las organizamos.",
+"k": "text"
+},
+{
+"t": "RGPD · LOPDGDD",
+"k": "text"
+},
+{
+"t": "Hasta 20 M € o el 4 % de la facturación global",
+"k": "text"
+},
+{
+"t": "Datos personales de deudores, pacientes, empleados o inversores.",
+"k": "text"
+},
+{
+"t": "Lo que debe aportar el equipo técnico",
+"k": "text"
+},
+{
+"t": "Registro de actividades de tratamiento",
+"k": "text"
+},
+{
+"t": "Contrato de encargado y subencargados",
+"k": "text"
+},
+{
+"t": "DPIA y medidas técnicas documentadas",
+"k": "text"
+},
+{
+"t": "Reglamento de IA (UE)",
+"k": "text"
+},
+{
+"t": "Hasta 35 M € o el 7 % de la facturación global",
+"k": "text"
+},
+{
+"t": "Sistemas que preparan decisiones sobre personas: crédito, salud, empleo.",
+"k": "text"
+},
+{
+"t": "Supervisión humana en acciones críticas",
+"k": "text"
+},
+{
+"t": "Registro y trazabilidad de cada decisión",
+"k": "text"
+},
+{
+"t": "Documentación técnica del sistema",
+"k": "text"
+},
+{
+"t": "Secreto profesional",
+"k": "text"
+},
+{
+"t": "Sanción colegial, responsabilidad civil y penal",
+"k": "text"
+},
+{
+"t": "Expedientes, historias clínicas, cuentas y pólizas bajo deber de secreto.",
+"k": "text"
+},
+{
+"t": "Aislamiento por cliente y mínimo privilegio",
+"k": "text"
+},
+{
+"t": "Modelos sin retención ni entrenamiento",
+"k": "text"
+},
+{
+"t": "Certificado de borrado al terminar",
+"k": "text"
+},
+{
+"t": "Incidente de seguridad",
+"k": "text"
+},
+{
+"t": "Notificación en 72 h; sanción por no avisar",
+"k": "text"
+},
+{
+"t": "Una fuga o un acceso indebido con datos de terceros.",
+"k": "text"
+},
+{
+"t": "Plan de respuesta ensayado",
+"k": "text"
+},
+{
+"t": "Detección y contención 24/7",
+"k": "text"
+},
+{
+"t": "Comunicación a autoridad y afectados",
+"k": "text"
+},
+{
+"t": "Así lo ves en la plataforma",
+"k": "text"
+},
+{
+"t": "Un panel de cumplimiento por cliente, con cada obligación, su estado y su evidencia",
+"k": "text"
+},
+{
+"t": "No es un PDF que caduca: es una pantalla viva que se actualiza con cada revisión, cada permiso retirado y cada simulacro.",
+"k": "text"
+},
+{
+"t": "Shield",
+"k": "text"
+},
+{
+"t": "entorno aislado · UE",
+"k": "text"
+},
+{
+"t": "Cumplimiento",
+"k": "text"
+},
+{
+"t": "Permisos",
+"k": "text"
+},
+{
+"t": "Incidentes",
+"k": "text"
+},
+{
+"t": "Informes",
+"k": "text"
+},
+{
+"t": "Protección activa",
+"k": "text"
+},
+{
+"t": "última revisión · hoy 06:00",
+"k": "text"
+},
+{
+"t": "Panel de cumplimiento",
+"k": "text"
+},
+{
+"t": "Cada obligación legal, su control técnico y la evidencia que la cubre.",
+"k": "text"
+},
+{
+"t": "Informe para el DPO",
+"k": "text"
+},
+{
+"t": "1 alerta",
+"k": "text"
+},
+{
+"t": "cubierto",
+"k": "text"
+},
+{
+"t": "normas",
+"k": "text"
+},
+{
+"t": "controles",
+"k": "text"
+},
+{
+"t": "cubiertos",
+"k": "text"
+},
+{
+"t": "programado",
+"k": "text"
+},
+{
+"t": "Próximas acciones",
+"k": "text"
+},
+{
+"t": "14 jul",
+"k": "text"
+},
+{
+"t": "Simulacro de incidente",
+"k": "text"
+},
+{
+"t": "1 oct",
+"k": "text"
+},
+{
+"t": "Revisión de permisos Q4",
+"k": "text"
+},
+{
+"t": "15 oct",
+"k": "text"
+},
+{
+"t": "Pentest externo",
+"k": "text"
+},
+{
+"t": "ene",
+"k": "text"
+},
+{
+"t": "Auditoría técnica anual",
+"k": "text"
+},
+{
+"t": "Hasta 20 M € · 4 %",
+"k": "text"
+},
+{
+"t": "3/3 controles",
+"k": "text"
+},
+{
+"t": "Reglamento de IA",
+"k": "text"
+},
+{
+"t": "Hasta 35 M € · 7 %",
+"k": "text"
+},
+{
+"t": "2/2 controles",
+"k": "text"
+},
+{
+"t": "Civil y penal",
+"k": "text"
+},
+{
+"t": "72 h de aviso",
+"k": "text"
+},
+{
+"t": "1/2 controles",
+"k": "text"
+},
+{
+"t": "Controles y evidencias",
+"k": "text"
+},
+{
+"t": "RGPD",
+"k": "text"
+},
+{
+"t": "Contrato de encargado · 3 subencargados",
+"k": "text"
+},
+{
+"t": "firmado",
+"k": "text"
+},
+{
+"t": "DPIA · datos de salud",
+"k": "text"
+},
+{
+"t": "Supervisión humana · 4 puntos de control",
+"k": "text"
+},
+{
+"t": "Reg. IA",
+"k": "text"
+},
+{
+"t": "activo",
+"k": "text"
+},
+{
+"t": "Trazabilidad · log inmutable 100 %",
+"k": "text"
+},
+{
+"t": "Aislamiento por cliente · entorno dedicado",
+"k": "text"
+},
+{
+"t": "Secreto",
+"k": "text"
+},
+{
+"t": "Modelos sin retención · modo empresa UE",
+"k": "text"
+},
+{
+"t": "Simulacro anual de incidente",
+"k": "text"
+},
+{
+"t": "Revisión trimestral de permisos · 3 retirados",
+"k": "text"
+},
+{
+"t": "Seis decisiones de arquitectura que están en cada agente, desde el primer piloto.",
+"k": "text"
+},
+{
+"t": "Tus datos no se mueven",
+"k": "text"
+},
+{
+"t": "Los agentes leen y escriben en tus sistemas (ERP, gestor, CRM, correo) con conectores autorizados. No copiamos tu base de datos a ningún sitio; lo que un agente procesa vive en un entorno aislado por cliente y se borra al terminar la tarea.",
+"k": "text"
+},
+{
+"t": "Mínimo privilegio por agente",
+"k": "text"
+},
+{
+"t": "Cada agente tiene su identidad y sus permisos: el de notificaciones no ve cobros, el de lectura no envía nada. Los secretos (credenciales, claves) viven en un gestor cifrado, nunca en el código ni en prompts.",
+"k": "text"
+},
+{
+"t": "Cifrado y aislamiento",
+"k": "text"
+},
+{
+"t": "Cifrado en tránsito (TLS 1.2+) y en reposo. Entornos separados por cliente, redes privadas, sin acceso público a los agentes. Los modelos de IA se usan en modo empresa: sin retención ni entrenamiento con tus datos.",
+"k": "text"
+},
+{
+"t": "Registro completo y reversible",
+"k": "text"
+},
+{
+"t": "Cada lectura, decisión y escritura queda en un log inmutable: qué agente, qué dato, qué regla, qué resultado. Cualquier acción se puede revertir y cualquier decisión se puede explicar.",
+"k": "text"
+},
+{
+"t": "Humano donde hay riesgo",
+"k": "text"
+},
+{
+"t": "Lo que afecta a una persona (una demanda, un diagnóstico, un pago) lo prepara el agente y lo aprueba alguien. Definimos contigo esos puntos de control y quedan auditados.",
+"k": "text"
+},
+{
+"t": "Revocación inmediata",
+"k": "text"
+},
+{
+"t": "Puedes cortar el acceso de cualquier agente o de todos en un clic. Al terminar la relación, se revocan credenciales, se destruyen los entornos y se certifica el borrado.",
+"k": "text"
+},
+{
+"t": "Ciclo anual de seguridad",
+"k": "text"
+},
+{
+"t": "Qué hacemos cada año",
+"k": "text"
+},
+{
+"t": "La seguridad no se configura una vez. Tiene calendario, responsables y entregables que compartimos contigo.",
+"k": "text"
+},
+{
+"t": "Enero",
+"k": "text"
+},
+{
+"t": "Revisión completa de arquitectura, permisos, conectores y registros de todos los agentes. Informe escrito con hallazgos y plan de corrección.",
+"k": "text"
+},
+{
+"t": "Trimestral",
+"k": "text"
+},
+{
+"t": "Revisión de permisos y accesos",
+"k": "text"
+},
+{
+"t": "Cada tres meses revisamos qué agente accede a qué, retiramos lo que ya no se usa y validamos los puntos de control humano.",
+"k": "text"
+},
+{
+"t": "Semestral",
+"k": "text"
+},
+{
+"t": "Pruebas de intrusión",
+"k": "text"
+},
+{
+"t": "Pentest externo sobre la plataforma y los conectores, con remediación verificada. Resultados compartidos contigo.",
+"k": "text"
+},
+{
+"t": "Anual",
+"k": "text"
+},
+{
+"t": "Renovación de acuerdos",
+"k": "text"
+},
+{
+"t": "Actualización del contrato de encargado de tratamiento, del registro de actividades y, si aplica, de la evaluación de impacto.",
+"k": "text"
+},
+{
+"t": "Ensayamos contigo un incidente: detección, contención, comunicación en 72 h a la autoridad y a los afectados, recuperación.",
+"k": "text"
+},
+{
+"t": "Continuo",
+"k": "text"
+},
+{
+"t": "Monitorización y mejora",
+"k": "text"
+},
+{
+"t": "Alertas 24/7 sobre accesos anómalos, errores de agentes y cambios en tus sistemas. Cada release pasa revisión de seguridad antes de desplegarse.",
+"k": "text"
+},
+{
+"t": "Marco de cumplimiento",
+"k": "text"
+},
+{
+"t": "A qué nos alineamos y qué firmamos contigo antes de conectar nada.",
+"k": "text"
+},
+{
+"t": "RGPD / LOPDGDD",
+"k": "text"
+},
+{
+"t": "Encargado de tratamiento, registro de actividades, DPIA cuando aplica",
+"k": "text"
+},
+{
+"t": "Supervisión humana, transparencia y trazabilidad de decisiones",
+"k": "text"
+},
+{
+"t": "ISO 27001",
+"k": "text"
+},
+{
+"t": "Controles alineados; certificación en curso",
+"k": "text"
+},
+{
+"t": "ENS",
+"k": "text"
+},
+{
+"t": "Alineación con el Esquema Nacional de Seguridad para clientes públicos",
+"k": "text"
+},
+{
+"t": "Modelos en modo empresa",
+"k": "text"
+},
+{
+"t": "Sin retención ni entrenamiento con datos de cliente",
+"k": "text"
+},
+{
+"t": "Residencia de datos en la UE",
+"k": "text"
+},
+{
+"t": "Infraestructura y proveedores europeos",
+"k": "text"
+},
+{
+"t": "Auditoría y trazabilidad: lo que puedes ver cuando quieras",
+"k": "text"
+},
+{
+"t": "Cada agente deja un rastro completo. No es un informe que te enviamos: es un acceso que tienes.",
+"k": "text"
+},
+{
+"t": "Log de acciones",
+"k": "text"
+},
+{
+"t": "Qué agente hizo qué, sobre qué dato, con qué regla y con qué resultado. Inmutable y consultable.",
+"k": "text"
+},
+{
+"t": "Explicabilidad",
+"k": "text"
+},
+{
+"t": "Cada decisión enlaza con los datos y las reglas que la produjeron. Ninguna caja negra.",
+"k": "text"
+},
+{
+"t": "Reversibilidad",
+"k": "text"
+},
+{
+"t": "Cualquier escritura se puede deshacer. Las acciones críticas pasan por aprobación humana.",
+"k": "text"
+},
+{
+"t": "Auditoría técnica anual por escrito, revisiones trimestrales de permisos y resultados de pentest.",
+"k": "text"
+},
+{
+"t": "¿Los modelos de IA ven nuestros datos?",
+"k": "text"
+},
+{
+"t": "Sí, para procesarlos, igual que una herramienta de OCR. Pero en modo empresa: sin retención, sin entrenamiento y sin acceso humano del proveedor. Y solo ven el fragmento necesario para la tarea.",
+"k": "text"
+},
+{
+"t": "¿Podemos auditar lo que hacen los agentes?",
+"k": "text"
+},
+{
+"t": "Sí. Tienes acceso al log completo (qué agente, qué dato, qué regla, qué resultado) y un informe de auditoría técnica anual. También puedes pedir una auditoría externa.",
+"k": "text"
+},
+{
+"t": "¿Qué pasa si hay un incidente?",
+"k": "text"
+},
+{
+"t": "Plan de respuesta pactado: contención, análisis, comunicación a ti en horas y, si aplica, a la autoridad y a los afectados en 72 h. Lo ensayamos una vez al año.",
+"k": "text"
+},
+{
+"t": "¿Qué pasa con nuestros datos si dejamos de trabajar juntos?",
+"k": "text"
+},
+{
+"t": "Se revocan credenciales, se destruyen los entornos y te entregamos un certificado de borrado. Tus datos nunca salieron de tus sistemas, así que no hay nada que migrar.",
+"k": "text"
+},
+{
+"t": "¿Firmáis un contrato de encargado de tratamiento?",
+"k": "text"
+},
+{
+"t": "Siempre, antes de conectar nada. Incluye finalidades, subencargados, medidas de seguridad y plazos de conservación.",
+"k": "text"
+},
+{
+"t": "Arquitectura, medidas y cumplimiento, listos para tu DPO o tu responsable de IT.",
+"k": "text"
+},
+{
+"t": "Arquitectura y medidas técnicas",
+"k": "text"
+},
+{
+"t": "Contrato de encargado de tratamiento",
+"k": "text"
+},
+{
+"t": "Calendario anual de auditoría",
+"k": "text"
+},
+{
+"t": "¿Qué necesitas revisar?",
+"k": "text"
+},
+{
+"t": "Pedir informe",
+"k": "text"
+},
+{
+"t": "Tu despacho gestiona la deuda sin gestionarla a mano.",
+"k": "text"
+},
+{
+"t": "Decenas de miles de expedientes, documentación que entra por cualquier canal y plazos que no admiten retraso. Los agentes leen, clasifican, notifican en la fase que toca y dejan la demanda preparada. El equipo revisa, decide y firma.",
+"k": "text"
+},
+{
+"t": "Pide una demo para tu despacho",
+"k": "text"
+},
+{
+"t": "Expedientes atascados",
+"k": "text"
+},
+{
+"t": "Entre fases porque alguien tiene que mover cada uno a mano.",
+"k": "text"
+},
+{
+"t": "Documentación duplicada",
+"k": "text"
+},
+{
+"t": "Llega por email, portal, burofax y Lexnet y se lee dos veces.",
+"k": "text"
+},
+{
+"t": "Escritos desde cero",
+"k": "text"
+},
+{
+"t": "Demandas que se redactan a mano cuando el 90 % es igual.",
+"k": "text"
+},
+{
+"t": "Cada abogado ve solo lo que necesita su firma",
+"k": "text"
+},
+{
+"t": "La IA prepara recursos, escritos y demandas; el abogado los revisa en lotes y firma. Plazos, urgencias y propuestas, en una sola bandeja.",
+"k": "text"
+},
+{
+"t": "Escritos preparados por la IA, listos para revisar",
+"k": "text"
+},
+{
+"t": "Urgencias por plazo arriba, siempre",
+"k": "text"
+},
+{
+"t": "Firma en lote cuando todo está bien",
+"k": "text"
+},
+{
+"t": "Bandeja del abogado · hoy",
+"k": "text"
+},
+{
+"t": "La IA prepara recursos, escritos y demandas; el abogado los revisa en lotes y firma. Urgencias por plazo, siempre arriba.",
+"k": "text"
+},
+{
+"t": "Ver lotes",
+"k": "text"
+},
+{
+"t": "Firmar 5 urgentes",
+"k": "text"
+},
+{
+"t": "vencen en 3 días",
+"k": "text"
+},
+{
+"t": "preparados por la IA",
+"k": "text"
+},
+{
+"t": "en lotes para firmar",
+"k": "text"
+},
+{
+"t": "en bandeja",
+"k": "text"
+},
+{
+"t": "Escrito",
+"k": "text"
+},
+{
+"t": "Plazo",
+"k": "text"
+},
+{
+"t": "Preparado",
+"k": "text"
+},
+{
+"t": "EXP-25059 · Ramón Carmona",
+"k": "text"
+},
+{
+"t": "IA · revisado",
+"k": "text"
+},
+{
+"t": "EXP-25060 · Carmen Deleg.",
+"k": "text"
+},
+{
+"t": "EXP-25069 · García L.",
+"k": "text"
+},
+{
+"t": "IA · plantilla P-3",
+"k": "text"
+},
+{
+"t": "Contestación demanda",
+"k": "text"
+},
+{
+"t": "EXP-25142 · Soler R.",
+"k": "text"
+},
+{
+"t": "IA · borrador",
+"k": "text"
+},
+{
+"t": "EXP-24790 · Ibáñez M.",
+"k": "text"
+},
+{
+"t": "11 días",
+"k": "text"
+},
+{
+"t": "Los agentes negocian por chat, WhatsApp y email",
+"k": "text"
+},
+{
+"t": "Miles de conversaciones al día con deudores. El agente propone, negocia y cierra acuerdos; solo escala a una persona lo que de verdad lo necesita.",
+"k": "text"
+},
+{
+"t": "Acuerdos de pago cerrados sin intervención",
+"k": "text"
+},
+{
+"t": "Escalado automático de casos sensibles",
+"k": "text"
+},
+{
+"t": "Todo transcrito en el expediente",
+"k": "text"
+},
+{
+"t": "Conversaciones · agentes con deudores",
+"k": "text"
+},
+{
+"t": "Chat, WhatsApp y email. El agente propone, negocia y cierra; solo escala lo que de verdad lo necesita.",
+"k": "text"
+},
+{
+"t": "Escuchar llamadas",
+"k": "text"
+},
+{
+"t": "Aprobar 11 acuerdos",
+"k": "text"
+},
+{
+"t": "conversaciones",
+"k": "text"
+},
+{
+"t": "resueltas por el agente",
+"k": "text"
+},
+{
+"t": "acuerdos por aprobar",
+"k": "text"
+},
+{
+"t": "necesitan persona",
+"k": "text"
+},
+{
+"t": "EXP-25201 · WhatsApp",
+"k": "text"
+},
+{
+"t": "Entiendo. ¿Te encaja en 6 cuotas de 713 €? La primera el 5 de noviembre.",
+"k": "text"
+},
+{
+"t": "Perfecto. Te envío el acuerdo por este chat y el recibo de cada cuota. Gracias.",
+"k": "text"
+},
+{
+"t": "Acuerdo registrado · plan 6 × 713 € · expediente actualizado",
+"k": "text"
+},
+{
+"t": "Hoy",
+"k": "text"
+},
+{
+"t": "Último mensaje",
+"k": "text"
+},
+{
+"t": "Chat",
+"k": "text"
+},
+{
+"t": "Quiero pagar en 6 cuotas",
+"k": "text"
+},
+{
+"t": "acuerdo",
+"k": "text"
+},
+{
+"t": "Elena P.",
+"k": "text"
+},
+{
+"t": "Pago confirmado por Bizum",
+"k": "text"
+},
+{
+"t": "Irene G.",
+"k": "text"
+},
+{
+"t": "Pago confirmado · fuera de límites",
+"k": "text"
+},
+{
+"t": "Marcos H.",
+"k": "text"
+},
+{
+"t": "Llamada IA",
+"k": "text"
+},
+{
+"t": "Quiere pagar en 6 cuotas",
+"k": "text"
+},
+{
+"t": "Lucía F.",
+"k": "text"
+},
+{
+"t": "Disputa importe",
+"k": "text"
+},
+{
+"t": "Cada documento leído, entendido y convertido en acción",
+"k": "text"
+},
+{
+"t": "La IA lee contratos, facturas y escaneos, aplica tus lógicas y produce el output: qué reclamar, a quién y con qué documento.",
+"k": "text"
+},
+{
+"t": "Extracción de campos con nivel de confianza",
+"k": "text"
+},
+{
+"t": "Lógicas de negocio aplicadas automáticamente",
+"k": "text"
+},
+{
+"t": "Documentos generados a partir de plantillas",
+"k": "text"
+},
+{
+"t": "Lectura documental · 59.200 expedientes",
+"k": "text"
+},
+{
+"t": "La IA lee cada expediente con todos sus documentos, en cuatro capas. Una persona solo entra en grupo: dudas por patrón, decisiones por regla.",
+"k": "text"
+},
+{
+"t": "Explorar",
+"k": "text"
+},
+{
+"t": "Generar 27.080 demandas",
+"k": "text"
+},
+{
+"t": "expedientes evaluados",
+"k": "text"
+},
+{
+"t": "aptos para demanda en lote",
+"k": "text"
+},
+{
+"t": "en 43 grupos para una persona",
+"k": "text"
+},
+{
+"t": "Resultado por patrón",
+"k": "text"
+},
+{
+"t": "Apto",
+"k": "text"
+},
+{
+"t": "Apto · con garantía",
+"k": "text"
+},
+{
+"t": "No apto",
+"k": "text"
+},
+{
+"t": "Revisión humana",
+"k": "text"
+},
+{
+"t": "Inconsistencia",
+"k": "text"
+},
+{
+"t": "Lógicas aplicadas · ejemplos",
+"k": "text"
+},
+{
+"t": "Precisión",
+"k": "text"
+},
+{
+"t": "R-03 · gastos hipoteca",
+"k": "text"
+},
+{
+"t": "R-20 · plazos",
+"k": "text"
+},
+{
+"t": "Buzón de notificaciones",
+"k": "text"
+},
+{
+"t": "Lexnet, burofax y juzgados en un solo buzón",
+"k": "text"
+},
+{
+"t": "Cada notificación entra, se lee y se asigna al abogado o al procurador con su plazo calculado. Nada se pierde entre bandejas.",
+"k": "text"
+},
+{
+"t": "Plazos calculados desde la notificación",
+"k": "text"
+},
+{
+"t": "Asignación automática a abogado o procurador",
+"k": "text"
+},
+{
+"t": "Alertas antes de que venza nada",
+"k": "text"
+},
+{
+"t": "Buzón de notificaciones · Lexnet, burofax, juzgados",
+"k": "text"
+},
+{
+"t": "Cada notificación entra, se lee y se asigna al abogado o al procurador con su plazo calculado.",
+"k": "text"
+},
+{
+"t": "Subir notificación",
+"k": "text"
+},
+{
+"t": "Asignar 39",
+"k": "text"
+},
+{
+"t": "abiertas hoy",
+"k": "text"
+},
+{
+"t": "con el abogado",
+"k": "text"
+},
+{
+"t": "con el procurador",
+"k": "text"
+},
+{
+"t": "vencen en 5 días",
+"k": "text"
+},
+{
+"t": "Asignado",
+"k": "text"
+},
+{
+"t": "Sentencia",
+"k": "text"
+},
+{
+"t": "EXP-25139",
+"k": "text"
+},
+{
+"t": "Delegación 2 · Sevilla",
+"k": "text"
+},
+{
+"t": "20 días",
+"k": "text"
+},
+{
+"t": "Jorge Pérez",
+"k": "text"
+},
+{
+"t": "Decidir actuación",
+"k": "text"
+},
+{
+"t": "Tasación de costas",
+"k": "text"
+},
+{
+"t": "EXP-25154",
+"k": "text"
+},
+{
+"t": "10 días",
+"k": "text"
+},
+{
+"t": "Ana Ruiz",
+"k": "text"
+},
+{
+"t": "Impugnar",
+"k": "text"
+},
+{
+"t": "Señalamiento audiencia",
+"k": "text"
+},
+{
+"t": "1ª Inst. nº 8 · Madrid",
+"k": "text"
+},
+{
+"t": "Sara Molina",
+"k": "text"
+},
+{
+"t": "Preparar",
+"k": "text"
+},
+{
+"t": "Requerimiento documental",
+"k": "text"
+},
+{
+"t": "Juzgado 3 · Palma",
+"k": "text"
+},
+{
+"t": "Procurador",
+"k": "text"
+},
+{
+"t": "Aportar",
+"k": "text"
+},
+{
+"t": "Traslado de la contraria",
+"k": "text"
+},
+{
+"t": "8 días",
+"k": "text"
+},
+{
+"t": "Iñigo Sáez",
+"k": "text"
+},
+{
+"t": "Contestar",
+"k": "text"
+},
+{
+"t": "Cada cobro conciliado con su deuda",
+"k": "text"
+},
+{
+"t": "Stripe, Bizum y transferencias conciliados con el expediente. Lo que no cuadra sale a una persona; el resto, solo.",
+"k": "text"
+},
+{
+"t": "Conciliación automática de pagos",
+"k": "text"
+},
+{
+"t": "Liquidación por cartera y cliente",
+"k": "text"
+},
+{
+"t": "Excepciones a una bandeja",
+"k": "text"
+},
+{
+"t": "Cobros · conciliación",
+"k": "text"
+},
+{
+"t": "Liquidación",
+"k": "text"
+},
+{
+"t": "Conciliar 17",
+"k": "text"
+},
+{
+"t": "cobrado este mes",
+"k": "text"
+},
+{
+"t": "hoy",
+"k": "text"
+},
+{
+"t": "conciliado solo",
+"k": "text"
+},
+{
+"t": "necesitan a alguien",
+"k": "text"
+},
+{
+"t": "Método",
+"k": "text"
+},
+{
+"t": "Antes",
+"k": "text"
+},
+{
+"t": "Conciliación",
+"k": "text"
+},
+{
+"t": "conciliado",
+"k": "text"
+},
+{
+"t": "Nuria C.",
+"k": "text"
+},
+{
+"t": "diferencia 3,20 €",
+"k": "text"
+},
+{
+"t": "Antonio M.",
+"k": "text"
+},
+{
+"t": "fuera de límites",
+"k": "text"
+},
+{
+"t": "Cobro",
+"k": "text"
+},
+{
+"t": "De la cartera al cobro: amistosa → prejudicial → judicial",
+"k": "text"
+},
+{
+"t": "Entran los expedientes con su deuda, deudor y documentación.",
+"k": "text"
+},
+{
+"t": "Importación",
+"k": "text"
+},
+{
+"t": "Validación",
+"k": "text"
+},
+{
+"t": "Fase amistosa",
+"k": "text"
+},
+{
+"t": "El agente contacta, negocia y cierra planes de pago.",
+"k": "text"
+},
+{
+"t": "Llamada",
+"k": "text"
+},
+{
+"t": "Fase prejudicial",
+"k": "text"
+},
+{
+"t": "Burofax y último aviso con acuse; escalado si no responde.",
+"k": "text"
+},
+{
+"t": "Email certificado",
+"k": "text"
+},
+{
+"t": "Agente + abogado",
+"k": "text"
+},
+{
+"t": "Fase judicial",
+"k": "text"
+},
+{
+"t": "Prepara monitorio, verbal o ejecución; el abogado revisa y firma.",
+"k": "text"
+},
+{
+"t": "Acuerdo cumplido o sentencia ejecutada, conciliado en tu sistema.",
+"k": "text"
+},
+{
+"t": "Stripe",
+"k": "text"
+},
+{
+"t": "Del documento a la acción: lectura → lógicas → outputs → creación",
+"k": "text"
+},
+{
+"t": "Contratos, facturas, escaneos y notificaciones, por cualquier canal.",
+"k": "text"
+},
+{
+"t": "PDF",
+"k": "text"
+},
+{
+"t": "Análisis de lógicas",
+"k": "text"
+},
+{
+"t": "Aplica tus reglas: qué reclamar, a quién y cuándo.",
+"k": "text"
+},
+{
+"t": "Produce la decisión y los datos listos para usar.",
+"k": "text"
+},
+{
+"t": "Documento creado",
+"k": "text"
+},
+{
+"t": "Demanda, carta o escrito generado desde tu plantilla, listo para firmar.",
+"k": "text"
+},
+{
+"t": "Recobro amistoso, prejudicial y judicial",
+"k": "text"
+},
+{
+"t": "NotiPro Agents",
+"k": "text"
+},
+{
+"t": "Burofax, Lexnet y organización de expedientes",
+"k": "text"
+},
+{
+"t": "Lectura masiva y creación de documentos",
+"k": "text"
+},
+{
+"t": "Tu gestor de expedientes, correo y Lexnet",
+"k": "text"
+},
+{
+"t": "Cada acción registrada y reversible",
+"k": "text"
+},
+{
+"t": "Mantenimiento, fixes y mejora continua",
+"k": "text"
+},
+{
+"t": "Cómo empezamos",
+"k": "text"
+},
+{
+"t": "Análisis de tu entorno y necesidades. Elegimos el primer proceso.",
+"k": "text"
+},
+{
+"t": "Implantación: conectamos los agentes a tus sistemas, sin tocar tus datos.",
+"k": "text"
+},
+{
+"t": "Semana 4",
+"k": "text"
+},
+{
+"t": "Piloto con datos reales. Medimos horas, errores y volumen, antes y después.",
+"k": "text"
+},
+{
+"t": "Después",
+"k": "text"
+},
+{
+"t": "Puesta en marcha y siguiente bloque. Nos quedamos como tu equipo técnico.",
+"k": "text"
+},
+{
+"t": "¿Tenemos que cambiar nuestro software de gestión?",
+"k": "text"
+},
+{
+"t": "No. Los agentes se conectan a lo que ya usas (gestor de expedientes, correo, Lexnet) y escriben de vuelta en él. No hay migración.",
+"k": "text"
+},
+{
+"t": "¿Quién firma los escritos?",
+"k": "text"
+},
+{
+"t": "Siempre una persona. La IA prepara; el abogado revisa y firma. El agente nunca presenta nada por su cuenta.",
+"k": "text"
+},
+{
+"t": "Elegimos un proceso (por ejemplo, prejudicial de una cartera) y medimos horas, errores y volumen antes y después, durante 4 semanas.",
+"k": "text"
+},
+{
+"t": "¿Qué pasa con los datos de los deudores?",
+"k": "text"
+},
+{
+"t": "Se quedan en tus sistemas. Los agentes leen y escriben con los permisos que tú defines, y todo queda registrado.",
+"k": "text"
+},
+{
+"t": "Cuéntanos el proceso de recobro o de documentación y te decimos en 48 h si tiene sentido un piloto de 4 semanas.",
+"k": "text"
+},
+{
+"t": "Un analista de IA que entiende cada P&L de tu cartera mejor que un Excel.",
+"k": "text"
+},
+{
+"t": "Lee las cuentas de resultados de todas las participadas, las normaliza, detecta y explica cada desviación con su causa y su impacto, y prepara el reporting para participadas, inversores, LPs y comités. Con precisión de analista y sin esperar al cierre.",
+"k": "text"
+},
+{
+"t": "Pide una demo para tu fondo",
+"k": "text"
+},
+{
+"t": "reportings: participada · inversor · comité",
+"k": "text"
+},
+{
+"t": "Reportings poco fiables",
+"k": "text"
+},
+{
+"t": "Cada participada reporta a su manera; el consolidado lleva errores y datos viejos.",
+"k": "text"
+},
+{
+"t": "Desviaciones sin analizar",
+"k": "text"
+},
+{
+"t": "Se ven en el comité sin causa ni impacto, cuando ya es tarde para actuar.",
+"k": "text"
+},
+{
+"t": "Mucho tiempo en reportings",
+"k": "text"
+},
+{
+"t": "Participadas, inversores y comité piden lo mismo de tres formas y se hace tres veces a mano.",
+"k": "text"
+},
+{
+"t": "Análisis de P&L",
+"k": "text"
+},
+{
+"t": "Cada línea de cada cuenta de resultados, analizada",
+"k": "text"
+},
+{
+"t": "El analista de IA lee revenue, costes, GOP, EBITDA y NOI por participada y por mes, los compara con presupuesto y forecast y señala lo que no cuadra.",
+"k": "text"
+},
+{
+"t": "Normalización automática de formatos",
+"k": "text"
+},
+{
+"t": "Comparación real · presupuesto · forecast",
+"k": "text"
+},
+{
+"t": "Precisión línea a línea, con trazabilidad al origen",
+"k": "text"
+},
+{
+"t": "Análisis de P&L · A. Ericeira · octubre",
+"k": "text"
+},
+{
+"t": "Cada línea de la cuenta de resultados cuadrada con presupuesto y forecast, con trazabilidad al origen.",
+"k": "text"
+},
+{
+"t": "Preguntar al analista",
+"k": "text"
+},
+{
+"t": "Feedback al operador",
+"k": "text"
+},
+{
+"t": "revenue · −8,7 % vs bdg",
+"k": "text"
+},
+{
+"t": "GOP · 55,8 %",
+"k": "text"
+},
+{
+"t": "NOI · +3,9 %",
+"k": "text"
+},
+{
+"t": "yield to cost",
+"k": "text"
+},
+{
+"t": "Línea",
+"k": "text"
+},
+{
+"t": "Real",
+"k": "text"
+},
+{
+"t": "Presupuesto",
+"k": "text"
+},
+{
+"t": "Forecast",
+"k": "text"
+},
+{
+"t": "Origen",
+"k": "text"
+},
+{
+"t": "Ocupación",
+"k": "text"
+},
+{
+"t": "+10 pp",
+"k": "text"
+},
+{
+"t": "PMS",
+"k": "text"
+},
+{
+"t": "ADR",
+"k": "text"
+},
+{
+"t": "RevPAR",
+"k": "text"
+},
+{
+"t": "calc.",
+"k": "text"
+},
+{
+"t": "Revenue total",
+"k": "text"
+},
+{
+"t": "Excel participada",
+"k": "text"
+},
+{
+"t": "Costes personal",
+"k": "text"
+},
+{
+"t": "GOP",
+"k": "text"
+},
+{
+"t": "Cada desviación viene con su causa (ocupación, pricing, costes, calendario), su impacto en el resultado y una acción propuesta con responsable.",
+"k": "text"
+}
+]
