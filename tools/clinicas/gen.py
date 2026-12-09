@@ -26,6 +26,10 @@ sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(HERE, "..", "..", "index.html")
 ORDER = ["dental", "dermatologia", "estetica", "oftalmologia", "general"]
+HERO_CLARO = False  # True: hero sobre el fondo claro de la web (opción A); False: azul marino
+APP_CLARA = True    # True: la app del hero en tema claro (rail oscuro), como en la propuesta de producto
+ACC_H1 = "#3F5BF0" if HERO_CLARO else "#7D91FF"
+INK_H1 = "#121833" if HERO_CLARO else "#FFFFFF"
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -240,6 +244,12 @@ ICON_PULSE = '<path d="M3 12h4l2-5 3 10 2-7 1.5 2H21"/>'
 ICON_BODY = '<path d="M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 8h6l2 1 1 6h-2l-1-4v10h-2v-6h-2v6H9V11l-1 4H6l1-6z"/>'
 ICON_SPARK = '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z M5 17l.8 2 2 .8-2 .8L5 22.5l-.8-1.9-2-.8 2-.8z M19 15l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>'
 ICON_EYE = '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
+ICON_DOC = '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'
+ICON_PHONE = '<path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/>'
+ICON_CARD = '<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h4"/>'
+ICON_MIC = '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/>'
+ICON_CHECK = '<path d="M5 12l4 4 10-10"/>'
+ICON_ARROW = '<path d="M5 12h14M13 6l6 6-6 6"/>'
 BADGE = {  # 120×120, misma paleta que los de la dental
     "clinic": {
         "general": '<path d="M38 14v34a22 22 0 0 0 44 0V14" fill="none" stroke="#C9D2FF" stroke-width="10" stroke-linecap="round"/><path d="M60 70v14a16 16 0 0 0 32 0V72" fill="none" stroke="#7D91FF" stroke-width="9" stroke-linecap="round"/><circle cx="92" cy="60" r="13" fill="#FFFFFF" stroke="#3F5BF0" stroke-width="7"/><path d="M30 14h16M74 14h16" stroke="#C9D2FF" stroke-width="10" stroke-linecap="round"/>',
@@ -280,6 +290,14 @@ ICON_TOOTH = '<path d="M7 4c-2 0-3 2-3 4 0 3 1 5 2 8s1 5 2 5 1-3 2-5h4c1 2 1 5 2
 
 SPECS = {
     "dental": dict(
+        scene=dict(
+            patient=("Pablo S.", "Brackets · revisión 6", ["Alergia: látex", "Ortodoncia"]),
+            dictado="«16 vestibular, cuatro milímetros, sangra. Encía inflamada en el 4.2. Cambio de arco…»",
+            entendido=[("16 V", "bolsa 4 mm, sangra"), ("4.2", "encía inflamada"), ("Plan", "arco 0.016 NiTi")],
+            informe=["Bolsa de 4 mm en 16 V con sangrado al sondaje.", "Gingivitis localizada en 4.2; refuerzo de higiene.", "Cambio de arco 0.016 NiTi. Revisión en 6 semanas."],
+            presupuesto="3.200", fotos="3 fotos · por zona", widget="Periodontograma",
+            agents=[("Llamadas", "Llamando a Hugo M.…", "Cita de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 150 €…", "150 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
         name="Clínica dental", short="Dental", adj="dental", acc="#0EA5A4", soft="#E6F7F7",
         kicker="COOK A ROBOT PARA CLÍNICAS DENTALES",
         card_p="Agenda, periodontograma, casos clínicos por voz y foto y un portal para cada paciente, conectados por agentes de IA.",
@@ -288,6 +306,14 @@ SPECS = {
         hub_p="Periodontograma dictado diente a diente, fotos intraorales clasificadas solas y el plan de ortodoncia en el portal del paciente.",
     ),
     "dermatologia": dict(
+        scene=dict(
+            patient=("Pablo S.", "Nevus atípico · espalda alta", ["Alergia: níquel", "Fototipo II"]),
+            dictado="«Espalda alta, seis milímetros, bordes irregulares. Dermatoscopia con retículo atípico. Biopsia…»",
+            entendido=[("Nevus", "6 mm, bordes irregulares"), ("Dermatoscopia", "retículo atípico"), ("Plan", "biopsia por punch")],
+            informe=["Nevus de 6 mm en espalda alta, asimétrico.", "Dermatoscopia: retículo pigmentado atípico.", "Biopsia por punch. Control en 3 meses."],
+            presupuesto="480", fotos="3 fotos · por zona", widget="Mapa corporal",
+            agents=[("Llamadas", "Llamando a Hugo M.…", "Cita de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 180 €…", "180 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
         name="Clínica dermatológica", short="Dermatología", adj="dermatológica", acc="#E11D48", soft="#FFE4E6",
         kicker="COOK A ROBOT PARA CLÍNICAS DERMATOLÓGICAS",
         card_p="Mapa corporal, dermatoscopias clasificadas solas, casos clínicos por voz y un portal para cada paciente, conectados por agentes de IA.",
@@ -325,6 +351,14 @@ SPECS = {
         ],
     ),
     "estetica": dict(
+        scene=dict(
+            patient=("Pablo S.", "Toxina · sesión 2 de 3", ["Sin alergias", "Consentimiento ✓"]),
+            dictado="«Entrecejo, veinte unidades, cinco puntos. Frente, retoque de cuatro unidades. Revisión en quince días…»",
+            entendido=[("Entrecejo", "20 U · 5 puntos"), ("Frente", "4 U · retoque"), ("Revisión", "en 15 días")],
+            informe=["Entrecejo 20 U en 5 puntos; frente 4 U.", "Buen resultado frente a la sesión 1.", "Sin ejercicio intenso 24 h. Revisión en 15 días."],
+            presupuesto="390", fotos="3 fotos · reposo y gesto", widget="Plan facial",
+            agents=[("Llamadas", "Llamando a Hugo M.…", "Cita de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 290 €…", "290 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
         name="Clínica de medicina estética", short="Estética", adj="estética", acc="#A21CAF", soft="#FAE8FF",
         kicker="COOK A ROBOT PARA CLÍNICAS DE MEDICINA ESTÉTICA",
         card_p="Plan facial por zonas y unidades, fotos antes y después, presupuestos al momento y un portal para cada paciente, conectados por agentes de IA.",
@@ -362,6 +396,14 @@ SPECS = {
         ],
     ),
     "general": dict(
+        scene=dict(
+            patient=("Pablo S.", "Chequeo anual", ["Alergia: penicilina", "HTA"]),
+            dictado="«Tensión ciento veintiocho ochenta y dos, frecuencia setenta y dos, auscultación limpia. Analítica y electro…»",
+            entendido=[("TA", "128/82 · en rango"), ("Auscultación", "limpia"), ("Plan", "analítica + ECG")],
+            informe=["TA 128/82, FC 72, auscultación limpia.", "LDL 138 mg/dl; se repite con perfil lipídico.", "ECG de control. Revisión en 3 meses."],
+            presupuesto="210", fotos="3 pruebas · del caso", widget="Constantes",
+            agents=[("Llamadas", "Llamando a Hugo M.…", "Cita de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 95 €…", "95 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
         name="Clínica de medicina general", short="Medicina general", adj="general", acc="#16A34A", soft="#DCFCE7",
         kicker="COOK A ROBOT PARA CLÍNICAS DE MEDICINA GENERAL",
         card_p="Constantes y analíticas en la ficha, casos clínicos por voz, pruebas unidas al caso y un portal para cada paciente, conectados por agentes de IA.",
@@ -401,6 +443,14 @@ SPECS = {
         ],
     ),
     "oftalmologia": dict(
+        scene=dict(
+            patient=("Pablo S.", "Cataratas · preoperatorio", ["Sin alergias", "Miopía −3,25"]),
+            dictado="«Ojo derecho, menos tres veinticinco, cilindro menos cero setenta y cinco a ciento ochenta. Presión catorce…»",
+            entendido=[("OD", "−3,25 −0,75 × 180"), ("PIO", "14 / 15 mmHg"), ("Plan", "OCT + preoperatorio")],
+            informe=["OD −3,25 −0,75 × 180 · OS −2,75 −0,50 × 175.", "PIO 14 / 15 mmHg. OCT macular normal.", "Preoperatorio de cataratas OD. Biometría."],
+            presupuesto="720", fotos="3 pruebas · por ojo", widget="Refracción",
+            agents=[("Llamadas", "Llamando a Hugo M.…", "Cita de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 120 €…", "120 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
         name="Clínica oftalmológica", short="Oftalmología", adj="oftalmológica", acc="#2563EB", soft="#DBEAFE",
         kicker="COOK A ROBOT PARA CLÍNICAS OFTALMOLÓGICAS",
         card_p="Refracción, OCT y fondo de ojo en la ficha, casos clínicos por voz y un portal para cada paciente, conectados por agentes de IA.",
@@ -442,42 +492,166 @@ SPECS = {
 }
 
 
+# ----------------------------------------------------------------------------- hero claro
+def hero_claro(h):
+    """El hero pasa del azul marino al fondo claro de la web: la app oscura queda recortada."""
+    h = raw(h, '<section style="background: #121833; position: relative; overflow: hidden">', '<section style="background: #F7F8FC; position: relative; overflow: hidden; border-bottom: 1px solid #E6E7EE">')
+    h = raw(h, '<circle cx="450" cy="450" r="440" fill="#18204A"/><circle cx="450" cy="450" r="290" fill="#1E2A6B"/><circle cx="450" cy="450" r="160" fill="#3F5BF0" opacity=".55"/><circle cx="400" cy="390" r="52" fill="#B8C0FF" opacity=".7"/>',
+            '<circle cx="450" cy="450" r="440" fill="#EEF0FA"/><circle cx="450" cy="450" r="290" fill="#E3E7FB"/><circle cx="450" cy="450" r="160" fill="#C9D2FF" opacity=".8"/><circle cx="400" cy="390" r="52" fill="#3F5BF0" opacity=".35"/>')
+    h = raw(h, 'color: #FFFFFF; background: #1E2650; padding: 9px 16px; border-radius: 99px">', 'color: #FFFFFF; background: #121833; padding: 9px 16px; border-radius: 99px">')
+    h = raw(h, 'letter-spacing: -2.5px; color: #FFFFFF">', 'letter-spacing: -2.5px; color: #121833">')
+    h = raw(h, 'line-height: 1.6; color: #C3C7DA; max-width: 560px">', 'line-height: 1.6; color: #545B78; max-width: 560px">')
+    h = raw(h, 'style="background: #1E2650; color: #FFFFFF; text-decoration: none', 'style="background: #FFFFFF; color: #121833; box-shadow: inset 0 0 0 1px #D9DCEA; text-decoration: none')
+    h = raw(h, 'box-shadow: 0 40px 100px rgba(10,14,40,.55)', 'box-shadow: 0 40px 90px rgba(18,24,51,.28)')  # el mock del hero
+    return h
+
+
+# ----------------------------------------------------------------------------- app clara
+DARK2LIGHT = [
+    ("#141A33", "#FFFFFF"), ("#1B2450", "#F7F8FC"), ("#232B52", "#EEF0FA"), ("#262D4A", "#E6E7EE"),
+    ("#2A3570", "#E6E7EE"), ("#2B3566", "#E6E7EE"), ("#3A4685", "#C9D2FF"), ("#C3C7DA", "#545B78"), ("#7D91FF", "#3F5BF0"),
+]
+
+
+def _light(t):
+    for a, b in DARK2LIGHT:
+        t = t.replace(a, b)
+    t = t.replace("color: #FFFFFF", "color: #121833")
+    # lo que va sobre un fondo de color (chips, avatares) sigue en blanco
+    t = re.sub(r"background: #(?!FFFFFF|F7F8FC|EEF0FA|E6E7EE)([0-9A-Fa-f]{6}); color: #121833", r"background: #\1; color: #FFFFFF", t)
+    t = t.replace("background: #FFFFFF; border-radius: 14px", "background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 14px")
+    t = t.replace("background: #FFFFFF; border-radius: 12px", "background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 12px")
+    t = t.replace("border-radius: 99px; background: #FFFFFF", "border-radius: 99px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #E6E7EE")
+    return t
+
+
+def app_clara(h):
+    """La app del hero en tema claro: todo menos el rail (que sigue oscuro) y el script de pestañas."""
+    sec_end = h.index("</section>")
+    fs = h.rfind("<div", 0, h.index("border-radius: 26px; overflow: hidden; background: #1B2450; border: 1px solid #2B3566"))
+    r0 = h.rfind("<div", 0, h.index('class="cl-rail"'))
+    r1 = h.index("</button></div>", h.rfind('class="cl-rail"', 0, sec_end)) + len("</button></div>")
+    h = h[:fs] + _light(h[fs:r0]) + h[r0:r1] + _light(h[r1:sec_end]) + h[sec_end:]
+    h = raw(h, "p.style.color=k===n?'#FFFFFF':'#8F96B8'", "p.style.color=k===n?'#121833':'#8F96B8'")
+    return h
+
+
+
+# ----------------------------------------------------------------------------- escena «consulta en directo»
+PERIO = io.open(os.path.join(HERE, "perio.html"), encoding="utf-8").read()
+FOTOS = io.open(os.path.join(HERE, "fotos.html"), encoding="utf-8").read().split("\n")
+TIMES = [0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 7, 8, 8.5, 9, 10, 11]
+LOOP = 14.0
+
+
+def tcls(t):
+    return "t" + str(t).replace(".", "")
+
+
+def ico(paths, color="#FFFFFF", size=14):
+    return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths}</svg>'
+
+
+def scene_css():
+    out = []
+    for t in TIMES:
+        a = round(t / LOOP * 100, 2)
+        k = tcls(t)
+        out.append(f'@keyframes sck{k}{{0%,{a}%{{opacity:0;transform:translateY(10px)}}{a + 4}%{{opacity:1;transform:none}}93%{{opacity:1;transform:none}}100%{{opacity:0}}}}')
+        out.append(f'.lv .k.{k}{{animation:sck{k} {LOOP}s cubic-bezier(.2,.7,.2,1) infinite}}')
+        out.append(f'@keyframes ska{k}{{0%,{a}%{{opacity:1}}{a + 2}%{{opacity:0}}100%{{opacity:0}}}}')
+        out.append(f'.lv .sa.{k}{{animation:ska{k} {LOOP}s linear infinite}}')
+        out.append(f'@keyframes skb{k}{{0%,{a}%{{opacity:0}}{a + 3}%{{opacity:1}}93%{{opacity:1}}100%{{opacity:0}}}}')
+        out.append(f'.lv .sb.{k}{{animation:skb{k} {LOOP}s linear infinite}}')
+    return "\n".join(out)
+
+
+def swap(a, b, t, style=""):
+    """Un texto que cambia en el segundo t: a desaparece, b aparece encima."""
+    return (f'<span style="position: relative; display: block; {style}"><span class="sa {tcls(t)}" style="display: block">{a}</span>'
+            f'<span class="sb {tcls(t)}" style="position: absolute; left: 0; top: 0; right: 0; display: block; opacity: 0">{b}</span></span>')
+
+
+def scene_main(sp, slug):
+    sc = sp["scene"]
+    name, psub, tags = sc["patient"]
+    tags_html = "".join(f'<span style="font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: #EEF0FA; color: #3F5BF0; white-space: nowrap">{t}</span>' for t in tags)
+    wave = "".join(f'<i style="--d: {i * 0.07:.2f}s; --h: {h}px"></i>' for i, h in enumerate([8, 14, 20, 12, 22, 16, 9, 18, 24, 13, 19, 10, 15, 21, 11, 17, 9, 14]))
+    fotos = "".join(f'<div class="k {tcls(t)}" style="flex: 1; min-width: 0; aspect-ratio: 1; border-radius: 10px; overflow: hidden; border: 1px solid #E6E7EE">{f.replace(chr(10), "")}</div>' for f, t in zip(FOTOS, [2, 2.5, 3]))
+    ent = "".join(f'<div class="k {tcls(t)}" style="display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 8px; background: #EEF0FA"><span style="width: 16px; height: 16px; flex: none; border-radius: 8px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(ICON_CHECK, size=10)}</span><p style="margin: 0; font-size: 11px; color: #121833; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"><b>{a}</b> · {b}</p></div>' for (a, b), t in zip(sc["entendido"], [3.5, 4.5, 5.5]))
+    lines = "".join(f'<p class="k {tcls(t)}" style="margin: 0; font-size: 11px; line-height: 1.4; color: #545B78">{l}</p>' for l, t in zip(sc["informe"], [6, 7, 8]))
+    widget = _light(PERIO).replace("#EEF0FA", "#FFFFFF") if slug == "dental" else sp["widget_light"]
+    btn_a = f'<span style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 9px; background: #3F5BF0; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">Enviar al portal {ico(ICON_ARROW, size=12)}</span>'
+    btn_b = f'<span style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 9px; background: #2E8B57; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">{ico(ICON_CHECK, size=12)} Enviado · lo ha visto</span>'
+    card = "background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px"
+    label = "margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; color: #3F5BF0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"
+    return (
+        '<div class="lv" style="display: flex; flex-direction: column; gap: 9px; flex: 1; min-width: 0">'
+        '<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">'
+        '<p style="margin: 0; font-size: 17px; font-weight: 700; color: #121833; white-space: nowrap">Consulta en directo</p>'
+        '<p style="margin: 0; display: flex; align-items: center; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #FDECEC; color: #E5484D; white-space: nowrap"><i class="rec"></i>Grabando <span class="tick" style="margin-left: 4px; font-variant-numeric: tabular-nums">02:17</span></p></div>'
+        f'<div class="k t05" style="{card}; flex-direction: row; align-items: center; gap: 10px; padding: 9px 12px"><div style="width: 32px; height: 32px; flex: none; border-radius: 16px; background: #7B5CF0; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">PS</div><div style="min-width: 0; flex: 1"><p style="margin: 0; font-size: 13px; font-weight: 700; color: #121833; white-space: nowrap">{name}</p><p style="margin: 0; font-size: 11px; color: #545B78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{psub}</p></div><div style="display: flex; gap: 5px; flex: none">{tags_html}</div></div>'
+        '<div style="display: flex; gap: 9px; align-items: stretch">'
+        f'<div class="k t1" style="flex: 1 1 0; min-width: 0; background: #EEF0FA; border: 1px solid #C9D2FF; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; flex: none; border-radius: 8px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(ICON_MIC, size=13)}</span><p style="{label}">DICTADO POR VOZ</p></div><div class="wv" style="display: flex; align-items: center; gap: 3px; height: 26px">{wave}</div><p class="typer" style="margin: 0; font-size: 11.5px; line-height: 1.45; color: #121833; flex: 1">{sc["dictado"]}</p></div>'
+        f'<div class="k t2" style="flex: 1.15 1 0; min-width: 0; {card}"><div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><p style="{label}">LA IA ENTIENDE</p><span style="width: 20px; height: 20px; flex: none; border-radius: 6px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(sp.get("icon", ICON_TOOTH), size=12)}</span></div><div style="background: #EEF0FA; border-radius: 10px; padding: 7px; display: flex; flex-direction: column; gap: 7px; overflow: hidden">{widget}</div><div style="display: flex; flex-direction: column; gap: 4px">{ent}</div></div>'
+        '</div>'
+        '<div style="display: flex; gap: 9px; align-items: stretch">'
+        f'<div class="k t15" style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><p style="{label}">{sc["fotos"].upper()}</p><div style="display: flex; gap: 6px">{fotos}</div>'
+        f'<div class="k t9" style="margin-top: auto; {card}; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px"><p style="margin: 0; font-size: 11px; color: #545B78; white-space: nowrap">Presupuesto</p><b style="font-size: 16px; color: #121833; font-variant-numeric: tabular-nums; white-space: nowrap"><span class="cnt" data-v="{sc["presupuesto"]}">{sc["presupuesto"]}</span> €</b></div></div>'
+        f'<div class="k t55" style="flex: 1.15 1 0; min-width: 0; {card}"><div style="display: flex; align-items: center; gap: 8px"><span style="width: 20px; height: 20px; flex: none; border-radius: 6px; background: #121833; display: flex; align-items: center; justify-content: center">{ico(ICON_SPARK, size=11)}</span><p style="{label}">INFORME · BORRADOR IA</p></div>{lines}'
+        f'<div class="k t10" style="margin-top: auto; padding-top: 8px; border-top: 1px solid #E6E7EE">{swap(btn_a, btn_b, 11)}</div></div>'
+        '</div></div>'
+    )
+
+
+def scene_agents(sp):
+    rows = []
+    for (label, working, done, color, icon), t in zip(sp["scene"]["agents"], [5, 8.5, 10]):
+        rows.append(
+            f'<div style="display: flex; gap: 10px; align-items: flex-start"><span style="position: relative; width: 26px; height: 26px; flex: none; margin-top: 2px"><span class="sa {tcls(t)} spin" style="position: absolute; inset: -4px; border-radius: 50%; border: 2px dashed {color}; opacity: .85"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: {color}; display: flex; align-items: center; justify-content: center">{ico(icon, size=13)}</span></span>'
+            f'<div style="min-width: 0; flex: 1"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; color: #3F5BF0">{label.upper()}</p>'
+            + swap(f'<span style="font-size: 11px; line-height: 1.35; color: #545B78">{working}</span>', f'<span style="font-size: 11px; line-height: 1.35; color: #121833; font-weight: 600">{done}</span>', t, "margin-top: 2px")
+            + '</div></div>')
+    return ('<div style="flex: 0 0 152px; min-width: 0; background: #FFFFFF; border-left: 1px solid #E6E7EE; padding: 18px 12px; display: flex; flex-direction: column; gap: 14px">'
+            f'<div style="display: flex; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; border-radius: 12px; background: #3F5BF0; box-shadow: 0 0 0 4px rgba(63,91,240,.18); display: flex; align-items: center; justify-content: center">{ico(ICON_SPARK, size=13)}</span><p style="margin: 0; font-size: 13px; font-weight: 700; color: #121833">Agentes</p><span style="margin-left: auto; display: flex; align-items: center; font-size: 10px; font-weight: 700; color: #2E8B57; white-space: nowrap"><i class="rec" style="background: #2E8B57"></i>activos</span></div>'
+            + "".join(rows) + '</div>')
+
+
 # ----------------------------------------------------------------------------- una landing
 def build(slug, base):
     sp = SPECS[slug]
     h = base.replace("{SLUG}", slug)
-    h = raw(h, 'Tu clínica,<br><span style="color: #7D91FF">con agentes</span>', f'Tu clínica<br>{sp["adj"]},<br><span style="color: #7D91FF">con agentes de IA</span>')
+    h = h.replace("{SCENE_MAIN}", scene_main(sp, slug)).replace("{SCENE_AGENTS}", scene_agents(sp))
+    if HERO_CLARO:
+        h = hero_claro(h)
+    h = raw(h, 'Tu clínica,<br><span style="color: #7D91FF">con agentes</span>', f'Tu clínica<br>{sp["adj"]},<br><span style="color: {ACC_H1}">con agentes de IA</span>')
     if slug != "dental":  # «dermatológica,» no cabe a 88px en la columna de 500px
-        h = raw(h, '<h1 style="margin: 0 0 24px; font-size: clamp(46px, 6.2vw, 88px); line-height: 1; letter-spacing: -2.5px; color: #FFFFFF">', '<h1 style="margin: 0 0 24px; font-size: clamp(40px, 4.7vw, 66px); line-height: 1.02; letter-spacing: -2px; color: #FFFFFF">')
+        h = raw(h, f'<h1 style="margin: 0 0 24px; font-size: clamp(46px, 6.2vw, 88px); line-height: 1; letter-spacing: -2.5px; color: {INK_H1}">', f'<h1 style="margin: 0 0 24px; font-size: clamp(40px, 4.7vw, 66px); line-height: 1.02; letter-spacing: -2px; color: {INK_H1}">')
     h = rep(h, "COOK A ROBOT PARA CLÍNICAS DENTALES", sp["kicker"])
     h = raw(h, '<a class="back" href="/#casos">← Volver a Cook a Robot</a>', '<a class="back" href="/clinicas">← Todas las clínicas</a>')
     # microinteracciones: marcas en la plantilla (valen para todas)
     h = raw(h, ">Grabando<", '><i class="rec"></i>Grabando<')
     h = raw(h, ">03:42<", '><span class="tick">03:42</span><')
-    h = raw(h, ">86 % <", '><span class="cnt">86</span> % <')
-    h = raw(h, ">43 % <", '><span class="cnt">43</span> % <')
-    h = raw(h, ">32 s <", '><span class="cnt">32</span> s <')
     h = raw(h, ">12 %<", '><span class="cnt">12</span> %<')
     i = h.index(">«…cambio de arco, <")
     j = h.rfind("<p ", 0, i)
     h = h[:j] + '<p class="typer" ' + h[j + 3:]
     if slug == "dental":
-        h = raw(h, ">18.420 €<", '><span class="cnt">18.420</span> €<', 2)
-        return h
+        h = raw(h, ">18.420 €<", '><span class="cnt">18.420</span> €<')
+        return app_clara(h) if APP_CLARA else h
     # --- textos
     for item in sp["T"]:
         old, new = item[0], item[1]
         n = item[2] if len(item) > 2 else 1
-        h = rep(h, old, new, n)
-    h = raw(h, ">18.420 €<", f'><span class="cnt">{sp["cobrado"].replace(" €", "")}</span> €<', 2)
+        c = h.count(">" + old + "<")
+        if c == 0:
+            continue  # vivía en el mock antiguo del hero
+        h = rep(h, old, new, min(n, c))
+    h = raw(h, ">18.420 €<", f'><span class="cnt">{sp["cobrado"].replace(" €", "")}</span> €<')
     # --- widget propio: tarjeta grande + diapositiva 2 + pestaña + icono del rail + bullet
     a = h.index('<div style="background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 18px 50px rgba(30,40,90,.07); "><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3F5BF0">PERIODONTOGRAMA · PABLO S.</p>')
     b = h.index('<div style="background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 22px', a + 10)
     h = h[:a] + widget_card(sp, sp["widget_light"]) + "\n" + h[b:]
-    a = h.index('<div class="cl-slide" data-slide="2"')
-    b = h.index('<div class="cl-slide" data-slide="3"')
-    h = h[:a] + slide2(sp, sp["widget_dark"]) + "\n" + h[b:]
-    h = rep(h, "Periodonto.", sp["tab"])
     h = rep(h, "Periodontograma", sp["feature"][0])
     h = rep(h, "Las dos arcadas, comparadas con la revisión anterior.", sp["feature"][1])
     h = raw(h, 'aria-label="Periodontograma" class="cl-rail"', f'aria-label="{sp["feature"][0]}" class="cl-rail"')
@@ -508,7 +682,7 @@ def build(slug, base):
     else:
         por = por.replace("Martina, niña castaña sonriendo con brackets", "Martina, niña castaña sonriendo")
     h = h[:a] + por + h[b:]
-    return h
+    return app_clara(h) if APP_CLARA else h
 
 
 # ----------------------------------------------------------------------------- tarjetas y hub
@@ -533,7 +707,7 @@ def hub(tpl):
 
 
 # ----------------------------------------------------------------------------- microinteracciones (una vez)
-MI = r"""<style>
+MI_RAW = r"""<style>
 /* ===== Clínicas · microinteracciones (tools/clinicas/gen.py) ===== */
 [id^="l-clinicas-"] .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 [id^="l-clinicas-"] .rv.in{opacity:1;transform:none}
@@ -544,6 +718,10 @@ MI = r"""<style>
 [id^="l-clinicas-"] a[style*="background: #3F5BF0"]:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(63,91,240,.38);filter:brightness(1.06);opacity:1}
 [id^="l-clinicas-"] a[style*="background: #1E2650"]:hover{transform:translateY(-2px);filter:brightness(1.18);opacity:1}
 [id^="l-clinicas-"] a[style*="background: #3F5BF0"]:active{transform:scale(.98)}
+[id^="l-clinicas-"] a[style*="background: #FFFFFF; color: #121833"]{transition:transform .18s ease,box-shadow .25s ease}
+[id^="l-clinicas-"] a[style*="background: #FFFFFF; color: #121833"]:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 1px #C9D2FF,0 10px 24px rgba(18,24,51,.10);opacity:1}
+[id^="l-clinicas-"] .grow{animation:clgrow 3.2s ease-in-out infinite alternate}
+@keyframes clgrow{from{width:34%}to{width:88%}}
 [id^="l-clinicas-"] .cl-rail{transition:transform .15s ease,background .35s ease}
 [id^="l-clinicas-"] .cl-rail:hover{transform:scale(1.1)}
 [id^="l-clinicas-"] .cl-tab p{transition:color .3s}
@@ -553,7 +731,13 @@ MI = r"""<style>
 @keyframes clcaret{to{opacity:0}}
 [id^="l-clinicas-"] .float{animation:clfloat 9s ease-in-out infinite}
 @keyframes clfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@media (prefers-reduced-motion:reduce){[id^="l-clinicas-"] .rv{opacity:1;transform:none;transition:none}[id^="l-clinicas-"] .float,[id^="l-clinicas-"] .rec,[id^="l-clinicas-"] .typer::after{animation:none}}
+[id^="l-clinicas-"] .lv .k{opacity:0}
+[id^="l-clinicas-"] .lv .wv i{display:inline-block;width:3px;height:var(--h,16px);border-radius:2px;background:#3F5BF0;transform-origin:center;animation:clwv 1.1s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes clwv{0%,100%{transform:scaleY(.3);opacity:.55}50%{transform:scaleY(1);opacity:1}}
+[id^="l-clinicas-"] .spin{animation:clspin 2.6s linear infinite}
+@keyframes clspin{to{transform:rotate(360deg)}}
+/*SCENE_CSS*/
+@media (prefers-reduced-motion:reduce){[id^="l-clinicas-"] .rv{opacity:1;transform:none;transition:none}[id^="l-clinicas-"] .float,[id^="l-clinicas-"] .rec,[id^="l-clinicas-"] .grow,[id^="l-clinicas-"] .typer::after,[id^="l-clinicas-"] .wv i,[id^="l-clinicas-"] .spin{animation:none}[id^="l-clinicas-"] .lv .k{animation:none!important;opacity:1!important;transform:none!important}[id^="l-clinicas-"] .lv .sa{display:none!important}[id^="l-clinicas-"] .lv .sb{animation:none!important;opacity:1!important;position:static!important}}
 </style>
 <script>
 (function(){
@@ -569,6 +753,7 @@ MI = r"""<style>
     root.querySelectorAll('.typer').forEach(function(p){typer(p,root);});
     root.querySelectorAll('.tick').forEach(function(t){var parts=t.textContent.split(':'),s=(+parts[0])*60+(+parts[1]);setInterval(function(){if(root.hidden||reduce)return;s++;t.textContent=('0'+Math.floor(s/60)).slice(-2)+':'+('0'+s%60).slice(-2);},1000);});
     var blob=root.querySelector('section > svg[style*="position: absolute"]');if(blob)blob.classList.add('float');
+    root.querySelectorAll('.lv').forEach(function(sc){function go(){var els=sc.querySelectorAll('.k,.sa,.sb');els.forEach(function(e){e.style.animation='none';});void sc.offsetWidth;els.forEach(function(e){e.style.animation='';});clearTimeout(sc._c);sc._c=setTimeout(function(){sc.querySelectorAll('.cnt[data-v]').forEach(function(s){s.removeAttribute('data-done');s.textContent=s.getAttribute('data-v');});countUp(sc);},9000);clearTimeout(sc._l);sc._l=setTimeout(go,14000);}go();});
   }
   var pend=false;function sweep(){pend=false;document.querySelectorAll('[id^="l-clinicas-"] .rv:not(.in)').forEach(function(el){if(el.closest('[id^="l-clinicas-"]').hidden)return;if(el.getBoundingClientRect().top<innerHeight*.94){el.classList.add('in');countUp(el);setTimeout(function(){el.classList.add('rd');},900);}});}
   window.addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(sweep);}},{passive:true});
@@ -577,6 +762,7 @@ MI = r"""<style>
 })();
 </script>
 """
+MI = MI_RAW.replace("/*SCENE_CSS*/", scene_css())
 
 
 # ----------------------------------------------------------------------------- escribir
