@@ -1,35 +1,46 @@
 # cookarobot.com
 
-Landing de Cook a Robot. Una sola página estática (`index.html`), publicada con **GitHub Pages** desde la rama `main`.
+Landing de Cook a Robot. Una sola página fuente (`index.html`) con una landing por sector, publicada con **GitHub Pages** desde la rama `main` a través de GitHub Actions.
 
 ## Cómo se publica
 
-Cada push a `main` publica automáticamente. No hay build: lo que hay en el repo es lo que sirve cookarobot.com.
+Cada push a `main` lanza el workflow `.github/workflows/pages.yml`, que ejecuta `build.py` y despliega la carpeta `_site/` (no se versiona). Tarda alrededor de un minuto.
 
-- `index.html` — la página entera (CSS y SVG en línea; solo carga Google Fonts).
+- `index.html` — la página entera: home y todas las landings (CSS y SVG en línea; solo carga Google Fonts).
+- `build.py` — genera `_site/`: la home, **una página por landing con su propio `title`, descripción, canonical y Open Graph** (`hospitales.html` → `cookarobot.com/hospitales`, `clinicas/dental.html` → `/clinicas/dental`…), más `404.html` (la home con router, para rutas desconocidas), `sitemap.xml` y `robots.txt`.
 - `CNAME` — el dominio propio. No borrar: sin él GitHub Pages olvida el dominio.
 - `.nojekyll` — evita que GitHub procese el sitio con Jekyll.
+
+### Rutas
+
+Las landings viven en rutas limpias: `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
+
+El router de `index.html` lee `location.pathname`: `/clinicas/dental` enseña el bloque `id="l-clinicas-dental"`. Los enlaces antiguos con almohadilla (`#hospitales`) se redirigen a la ruta limpia. Para añadir una landing nueva basta con un `<div class="landing" id="l-<ruta>">`, su clave en la lista `L` del router y una tarjeta; `build.py` la recoge sola.
+
+## Landings de clínicas (generadas)
+
+Las cuatro landings de clínica (dental, dermatología, medicina estética y oftalmología) y el hub `/clinicas` **no se editan en `index.html`**: salen de `tools/clinicas/`.
+
+- `tools/clinicas/base.html` — la landing dental importada del artboard de Claude Design, con el token `{SLUG}`. Es la fuente: lo que se cambie aquí sale en las cuatro.
+- `tools/clinicas/card.html` — la tarjeta de sector (home y `/sectores`).
+- `tools/clinicas/gen.py` — una especificación por especialidad (textos, fotos simuladas, iconos y el widget propio: periodontograma, mapa corporal, plan facial, refracción) y la capa de microinteracciones compartida (revelado al hacer scroll, contadores, dictado que se escribe solo, hover en tarjetas y botones). Escribe en `index.html` entre `<!-- clinicas:start -->` y `<!-- clinicas:end -->` y entre `<!-- clinicas-cards:start -->` y `<!-- clinicas-cards:end -->`.
+
+```powershell
+python tools/clinicas/gen.py
+```
+
+Para una especialidad nueva: añadir su entrada en `SPECS` (con los textos que cambian respecto a la dental), su slug en `ORDER`, y ejecutar el generador.
 
 ## Cambios
 
 1. Rama nueva desde `main`.
-2. Editar `index.html`.
-3. Pull request → revisar → fusionar. Al fusionar se publica solo (tarda ~1 minuto).
+2. Editar `index.html` (o `tools/clinicas/` y regenerar).
+3. Comprobar en local: `python build.py` y servir `_site/` con un servidor que resuelva `/foo` → `foo.html` (como hace Pages).
+4. Pull request → revisar → fusionar. Al fusionar se publica solo.
 
-## Puesta en marcha (una sola vez)
+## Puesta en marcha (ya hecha el 2026-12-09)
 
-1. **Hacer público el repo** `litigapro-org/cookarobot` (Settings → General → Danger Zone → *Change visibility*). GitHub Pages en un repo privado exige plan de pago; la página ya es pública en la web, así que no expone nada nuevo.
-2. **Activar Pages**: Settings → Pages → *Build and deployment* → Source: *Deploy from a branch* → Branch `main`, carpeta `/ (root)` → Save.
-3. **Dominio**: en esa misma pantalla, *Custom domain* = `cookarobot.com` → Save. Cuando el DNS resuelva, marcar *Enforce HTTPS*.
-4. **DNS en Hostinger** (panel del dominio → DNS / Name servers → registros):
-   - Borrar los registros `A` y `AAAA` actuales de `@` (los que apuntan al hosting de Hostinger).
-   - Añadir cuatro registros `A` para `@`:
-     - `185.199.108.153`
-     - `185.199.109.153`
-     - `185.199.110.153`
-     - `185.199.111.153`
-   - Añadir un `CNAME` para `www` → `litigapro-org.github.io`.
-   - Propaga en minutos, hasta unas horas como mucho.
-5. Comprobar: `https://cookarobot.com` debe servir la página con candado.
-
-El hosting de Hostinger deja de usarse para esta web; el dominio sigue registrado allí.
+1. Repo `litigapro-org/cookarobot` público (GitHub Pages en un repo privado exige plan de pago).
+2. Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
+3. *Custom domain* = `cookarobot.com`, con *Enforce HTTPS*.
+4. DNS en Hostinger (solo registrador y DNS; el hosting ya no se usa): cuatro registros `A` para `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, y un `CNAME` para `www` → `litigapro-org.github.io`.

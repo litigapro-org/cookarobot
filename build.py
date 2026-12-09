@@ -8,6 +8,8 @@ landing. Este script los genera al publicar (no se versionan):
 
   _site/index.html                la home
   _site/hospitales.html           /hospitales   (Pages sirve foo.html para /foo)
+  _site/clinicas/index.html       /clinicas     (además de clinicas.html: al existir la carpeta
+                                  clinicas/ de las especialidades, Pages la mira primero)
   _site/404.html                  cualquier otra ruta (/hospitales/, /clinicas/dental…):
                                   es la home entera y su router enseña la landing que toque
   _site/sitemap.xml, robots.txt, CNAME, .nojekyll
@@ -98,6 +100,8 @@ def main():
     for path, lid, title, desc, name in landings(doc):
         page = with_head(doc, SITE + path, f"{title} · Cook a Robot", desc or home_desc)
         write(path.lstrip("/") + ".html", page)
+        if any(p2 != path and p2.startswith(path + "/") for p2, *_ in landings(doc)):
+            write(path.lstrip("/") + "/index.html", page)  # Pages sirve el directorio antes que foo.html
         urls.append(SITE + path)
         rows.append((path, title, len(desc)))
     for f in ("CNAME", ".nojekyll"):
