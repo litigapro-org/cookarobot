@@ -28,7 +28,7 @@ SLUGS = {
         "mantenimiento": "industry-maintenance", "gestorias": "agencies-insurance",
         "ingesta": "document-ingestion", "clinicas": "clinics", "dental": "dental",
         "dermatologia": "dermatology", "estetica": "aesthetic", "oftalmologia": "ophthalmology",
-        "general": "general", "aviso-legal": "legal-notice", "privacidad": "privacy", "cookies": "cookies",
+        "general": "general", "hoteles": "hotels", "hotel1": "hotel1", "hotel2": "hotel2", "hotel3": "hotel3", "hotel4": "hotel4", "aviso-legal": "legal-notice", "privacidad": "privacy", "cookies": "cookies",
     },
     "fr": {
         "sectores": "secteurs", "automatizaciones": "automatisations", "seguridad": "securite",
@@ -36,7 +36,7 @@ SLUGS = {
         "mantenimiento": "industrie-maintenance", "gestorias": "cabinets-gestion-assurances",
         "ingesta": "ingestion-documentaire", "clinicas": "cliniques", "dental": "dentaire",
         "dermatologia": "dermatologie", "estetica": "esthetique", "oftalmologia": "ophtalmologie",
-        "general": "generale", "aviso-legal": "mentions-legales", "privacidad": "confidentialite", "cookies": "cookies",
+        "general": "generale", "hoteles": "hotels", "hotel1": "hotel1", "hotel2": "hotel2", "hotel3": "hotel3", "hotel4": "hotel4", "aviso-legal": "mentions-legales", "privacidad": "confidentialite", "cookies": "cookies",
     },
 }
 SLUGS["es"] = {}

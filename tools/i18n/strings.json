@@ -670,6 +670,26 @@
 "f": "index.html"
 },
 {
+"t": "PMS",
+"k": "svg",
+"f": "index.html"
+},
+{
+"t": "CONTABILIDAD",
+"k": "svg",
+"f": "index.html"
+},
+{
+"t": "OTAs",
+"k": "svg",
+"f": "index.html"
+},
+{
+"t": "CHANNEL MGR",
+"k": "svg",
+"f": "index.html"
+},
+{
 "t": "Cook a Robot — Agentes de IA para las operaciones de tu empresa",
 "k": "text",
 "f": "index.html"
@@ -981,6 +1001,21 @@
 },
 {
 "t": "Contacto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "ES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "EN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "FR",
 "k": "text",
 "f": "index.html"
 },
@@ -1730,7 +1765,7 @@
 "f": "index.html"
 },
 {
-"t": "Siete sectores y cinco especialidades de clínica donde los agentes ya trabajan en producción. Entra en el tuyo.",
+"t": "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel donde los agentes ya trabajan en producción. Entra en el tuyo.",
 "k": "text",
 "f": "index.html"
 },
@@ -1756,6 +1791,11 @@
 },
 {
 "t": "Industria",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoteles",
 "k": "text",
 "f": "index.html"
 },
@@ -2410,6 +2450,166 @@
 "f": "index.html"
 },
 {
+"t": "Panel del hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hotel Mirador",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "2 hoteles · 180 habitaciones · agentes activos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reservas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuentas por cobrar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Proveedores",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reseñas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal huésped",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Panel del hotel · hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que los agentes han hecho hoy entre recepción, pisos, administración y el huésped.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "cobrado este mes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "facturas de proveedor casadas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "reseñas respondidas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "facturas vencidas +30 d",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Partes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuenta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Factura vencida 31 d",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "sin respuesta · 2 recordatorios",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reseña de 1 estrella",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Booking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "queja de ruido · dirección",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Precio +9 %",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pescados Mar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "subida sin aviso",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Factura duplicada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Energía Sur",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "misma referencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuatro casos de uso con agentes de IA: operaciones de pisos y mantenimiento, cobro y administración, huésped y reputación, y datos con analistas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "casos de uso, cada uno con su landing",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "parte dictado por voz",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "agentes de IA adicionales por caso",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Clínicas · Dental",
 "k": "text",
 "f": "index.html"
@@ -2585,17 +2785,7 @@
 "f": "index.html"
 },
 {
-"t": "Proveedores",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Planificación",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Partes",
 "k": "text",
 "f": "index.html"
 },
@@ -3150,6 +3340,21 @@
 "f": "index.html"
 },
 {
+"t": "Español",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "English",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Français",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "LitigaPro Agents",
 "k": "text",
 "f": "index.html"
@@ -3210,7 +3415,7 @@
 "f": "index.html"
 },
 {
-"t": "Siete sectores y cinco especialidades de clínica con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.",
+"t": "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.",
 "k": "text",
 "f": "index.html"
 },
@@ -6410,11 +6615,6 @@
 "f": "index.html"
 },
 {
-"t": "cobrado este mes",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "hoy",
 "k": "text",
 "f": "index.html"
@@ -6851,11 +7051,6 @@
 },
 {
 "t": "+10 pp",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "PMS",
 "k": "text",
 "f": "index.html"
 },
@@ -10035,6 +10230,2796 @@
 "f": "index.html"
 },
 {
+"t": "Tu hotel, con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuatro casos de uso, cada uno con su landing y las pantallas de ese equipo: operaciones de pisos y mantenimiento, cobro y administración, huésped y reputación, y datos con agentes analistas. Entra en el tuyo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Operaciones",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cobro y administración",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Huésped y reputación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Datos y análisis",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoteles · hotel1",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ronda de pisos y mantenimiento por voz y foto, estado de planta al minuto, partes y órdenes de trabajo que se abren solos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "habitaciones por planta, con su estado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "parte de habitación dictado por voz",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoteles · hotel2",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuentas por cobrar de agencias y empresas, facturas de proveedor leídas y casadas, no-shows cobrados y un portal de pagos para cada cliente.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "de media para cobrar a una agencia, a la vista",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "facturas de proveedor tecleadas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoteles · hotel3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Check-in online, WhatsApp con el huésped en su idioma, extras propuestos en el momento justo, reseñas respondidas y un agente de voz para reservas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "para responder cada reseña, como mucho",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "2 min",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "de respuesta al huésped por WhatsApp",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoteles · hotel4",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un solo espacio con los datos del PMS, el channel manager, contabilidad y las OTAs, bajo vuestro control, y agentes analistas que responden por voz o por escrito.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "espacio de datos, en vuestra cuenta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "fuentes cargadas cada noche",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "← Todos los casos de uso",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "COOK A ROBOT PARA HOTELES · OPERACIONES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu hotel,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un portal para el hotel, partes de operaciones que se hacen solos con voz y foto, y un portal para cada huésped. Conectados y trabajando con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ronda en directo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Habitación 312",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Salida · revisión de pisos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Planta 3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Salida 11:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«312, mancha en la moqueta junto a la ventana. El grifo del lavabo gotea. Falta un albornoz…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lista",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ocupada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Incidencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Bloqueada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Moqueta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· limpieza en profundidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Grifo lavabo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· orden a mantenimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Albornoz",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· reposición · lencería",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Coste estimado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PARTE · BORRADOR IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Habitación 312 lista a las 14:10 salvo el grifo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Orden de trabajo abierta a mantenimiento.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reposición de albornoz pedida a lencería.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviar a recepción",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reclamando a Viajes Norte…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "2.340 € cobrados · 31 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESEÑAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respondiendo en Booking…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respuesta publicada · inglés",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegada confirmada · 19:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que cierra el equipo en el hotel llega solo al huésped. Sin volver a teclear nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "01 · HOTEL",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal del hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Facturación, cobros, proveedores, reseñas y un copiloto al que se le habla.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "02 · OPERACIONES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Partes con IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pisos y mantenimiento hablan y hacen fotos. La IA abre el parte y la orden de trabajo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 · HUÉSPED",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal del huésped",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegada, estancia, extras, factura y mensajes, desde el móvil.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todo lo que hoy repartís entre el PMS, el Excel y el correo, en una herramienta vuestra y con IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencias, empresas y grupos: quién debe qué, desde cuándo y el recordatorio ya enviado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Proveedores y reseñas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Facturas leídas y casadas con el pedido; reseñas con la respuesta propuesta en su idioma.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Estado de planta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada habitación con su estado y sus incidencias, comparado con ayer.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Datáfono, link de pago, cargo de no-show y domiciliación, con VeriFactu.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CUENTA POR COBRAR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte S.L. · agencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Crédito a 30 días · 4 facturas abiertas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vencido: 31 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Segundo recordatorio por email, con el extracto. Abierto, sin respuesta.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "F-2026-0380 vence sin pago y pasa a cuentas por cobrar.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuatro facturas de grupos de septiembre: 2.340 € en total.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "ESTADO DE PLANTA · PLANTA 3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Planta 3 · 18 habitaciones · 14 salidas hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Incidencia abierta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↓ 3 incidencias menos que ayer",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Listas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Con incidencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pendientes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dictado habitación a habitación:",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«312, el grifo del lavabo gotea, falta un albornoz»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cobrado en noviembre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 8 % frente a octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "No-show · hab. 207",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cargo a tarjeta · F-2026-0412",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Evento · sala Goya",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Empresa Alfa · mensual",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RONDA · FOTOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Clasificadas por zona y unidas al parte",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La gobernanta y mantenimiento hablan y hacen fotos durante la ronda. La IA ordena el parte y abre lo que haga falta. Nada se cierra sin su visto bueno.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoy · Planta 3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Elige habitación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Salida · 11:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Salida · revisión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cliente · limpieza",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Bloqueada · mantenimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 · Habitación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "312 · Salida",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«…mancha en la moqueta,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "el grifo del lavabo gotea",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": ", falta un albornoz…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cambios para el parte",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Grifo del lavabo gotea",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Mantenimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Moqueta · limpieza en profundidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Pisos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Falta un albornoz",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Lencería",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Habitación lista a las 14:10",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Recepción",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PARTE LISTO PARA CERRAR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Orden de trabajo, aviso a recepción y lista de reposición, con vuestras plantillas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El hotel en su bolsillo. Un huésped que lo tiene todo claro llega antes, gasta más y deja una reseña.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sin contraseñas ni app. Hace el check-in y sube su documento antes de llegar.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pide lo que necesita",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hora de llegada, parking, cuna o late check-out, por WhatsApp o desde el portal.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Añade extras",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desayuno, habitación superior, spa o traslado, con un toque y al precio del día.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Paga y se lleva la factura",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Al llegar, al salir o domiciliado si es empresa. Facturas siempre a mano.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hola, Hugo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu estancia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Habitación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desayuno",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Noche 1 de 3 · hab. 312",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "LLEGADA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Martes 16 · 19:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Añadir late check-out",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Se añaden cuando queráis: cada agente se implanta una vez, adaptado a vuestra operativa, y se paga solo por lo que trabaja.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de cobro a agencias y empresas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reclama cada factura vencida por email y teléfono, con el tono del hotel, y escala cuando toca.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de facturas de proveedor",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lee, casa con pedido y albarán, y detecta duplicados y subidas de precio.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de reseñas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Responde en el idioma del huésped en menos de 24 horas y avisa a dirección de las quejas reales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de no-shows",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Detecta la reserva no presentada, aplica vuestra política y cobra la tarjeta.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Confirma llegadas, avisa de cambios y rellena huecos con la lista de espera.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de partes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pasa el dictado y las fotos de la ronda al parte y a la orden de trabajo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de voz para reservas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Atiende por teléfono o desde la web: entiende lo que necesita, mira la disponibilidad real y crea, mueve o cancela la reserva. Las peticiones especiales pasan siempre al equipo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reserva creada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Quería una doble con vistas para el puente, dos noches.» →",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vie 5 – Dom 7 · doble superior",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El dato es del hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Infraestructura en cuentas del hotel, cifrada y en Europa. Vosotros decidís quién entra y qué ve.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "DATOS DE HUÉSPEDES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Base de datos e IA a nombre del hotel, en servidores europeos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pensado para datos de huéspedes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RGPD, parte de viajeros, accesos por persona y registro de quién ve y hace qué.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA no decide precios",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Prepara borradores y propuestas. La decisión es del hotel, y las tarjetas nunca pasan por nosotros.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dos meses en total. Primero el portal del hotel, que ya usáis en el mes 1; después los partes con IA y el portal del huésped.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "De vuestra operativa a un hotel con agentes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos sentamos con recepción, pisos y administración, vemos cómo trabajáis hoy y recogemos vuestras tarifas, políticas y plantillas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Construimos vuestra plataforma por fases: primero el hotel, después los partes con IA y el portal del huésped, conectados a vuestro PMS.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agentizamos tu hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Implantamos los agentes de IA que necesitéis, ajustados a vuestro flujo y afinados con vuestros partes y facturas reales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "vuestro hotel?",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "COOK A ROBOT PARA HOTELES · COBRO Y ADMINISTRACIÓN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu hotel cobra,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un portal para administración, facturas de agencias y proveedores que se leen solas, y un portal de pagos para cada cliente. Conectados y trabajando con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reclamación en directo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "VN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte S.L.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencia · crédito a 30 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "4 facturas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vencido 31 d",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "LLAMADA DEL AGENTE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Buenos días, llamo de Hotel Mirador por las cuatro facturas de septiembre, 2.340 euros vencidos desde el día 3…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "EL AGENTE ENTIENDE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "0–30 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "31–60 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "61–90 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "+90 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte · 2.340 € · 31 d",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Promesa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· pago el viernes 13",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· pide copia · enviada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· nuevo email de contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FACTURAS · DEL EXTRACTO",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cobrado hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESUMEN · BORRADOR IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte promete el pago el viernes 13.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Copia de F-2026-0380 enviada a su contabilidad.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Si no entra, recordatorio el lunes y escalado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Anotar en la cuenta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PROVEEDORES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Casando F-7731 con el pedido…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1.204 € · lista para contabilizar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "NO-SHOWS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cargando hab. 207…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "145 € cobrados · VeriFactu",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RECORDATORIOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviando 12 recordatorios…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "12 enviados · 3 abiertos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que administración cierra llega solo al cliente y a contabilidad. Sin volver a teclear nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "01 · ADMINISTRACIÓN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal de administración",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuentas por cobrar, proveedores, cobros y un copiloto al que se le habla.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "02 · FACTURAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Facturas con IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA lee cada factura, la casa con la reserva o el pedido y la deja contabilizada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 · CLIENTE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal del cliente",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencias y empresas ven sus facturas y extractos y pagan desde el móvil.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todo lo que hoy repartís entre el PMS, contabilidad, el Excel y el correo, en una herramienta vuestra y con IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Facturas de proveedor",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Leídas y casadas con pedido y albarán; duplicados y subidas de precio avisados.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cartera por antigüedad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo pendiente por días de retraso, comparado con el mes pasado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CARTERA POR ANTIGÜEDAD · NOVIEMBRE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pendiente de cobro · 33.940 € · 31 facturas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vencido más de 30 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↓ 3 facturas menos que en octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "+30 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dictado tras la llamada:",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Viajes Norte promete el pago el viernes 13»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "FACTURAS · PROVEEDORES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Leídas, casadas con el pedido y contabilizadas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA lee la factura y administración dicta lo que haga falta. La IA la casa con el pedido, prepara el asiento y avisa a compras. Nada se contabiliza sin su visto bueno.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoy · Bandeja de facturas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Elige factura",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lavandería Sol",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "F-3310 · 3.410 € · duplicada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Extracto · 4 facturas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 · Factura",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pescados Mar · F-0921",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«…Pescados Mar, 618 euros,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "la merluza ha subido un nueve por ciento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": ", que lo revise compras…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 factura · 1 dictado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Líneas casadas con el pedido",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cambios para contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviar a contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 · Revisión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Merluza 24 kg · +9 % sobre octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Compras",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Casada con el pedido P-2211",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pago a 30 días · vence el 12 dic",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Tesorería",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Albarán 0921 sin firmar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Recepción de mercancía",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "FACTURA LISTA PARA CONTABILIZAR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Asiento, vencimiento y aviso a compras, con vuestras reglas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La cuenta en su bolsillo. Una agencia que ve claro lo que debe paga antes y discute menos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sin contraseñas. Ve sus facturas, abonos y el extracto al día.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Descarga y reclama",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Facturas y extractos a mano; una incidencia se abre con un toque y llega a administración.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Paga lo que elija",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Una factura, varias o todo el saldo, con tarjeta o transferencia.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Domicilia si quiere",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Empresas con cargo mensual y recibo automático, con VeriFactu.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hola, Viajes Norte",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu cuenta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "4 facturas · 2.340 €",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PRÓXIMO VENCIMIENTO",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Viernes 13 · 2.340 €",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pagar ahora",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de conciliación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Casa cada ingreso del banco con su factura y marca lo que no cuadra.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de recordatorios",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Avisa antes del vencimiento y después, por email y SMS, con el extracto adjunto.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Prepara los asientos y los envía a vuestro programa, con VeriFactu.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de voz para cobros",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llama a agencias y empresas con facturas vencidas, entiende la respuesta y anota la promesa de pago o la incidencia. Lo que necesita criterio pasa siempre a administración.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Promesa de pago",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Os lo pagamos el viernes, mandadme la copia de la 0380.» →",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "DATOS DE FACTURACIÓN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pensado para datos de facturación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RGPD, facturas y datos bancarios cifrados, accesos por persona y registro de quién ve y hace qué.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA no cobra sola",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Prepara reclamaciones y asientos. Quién cobra, cuánto y cuándo lo decide administración.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dos meses en total. Primero el portal de administración, que ya usáis en el mes 1; después las facturas con IA y el portal del cliente.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos sentamos con administración y recepción, vemos cómo cobráis y contabilizáis hoy y recogemos vuestras condiciones, plantillas y cuentas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Construimos vuestra plataforma por fases: primero administración, después las facturas con IA y el portal del cliente, conectados a vuestro PMS y a contabilidad.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Implantamos los agentes de IA que necesitéis, ajustados a vuestro flujo y afinados con vuestras facturas y cuentas reales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "COOK A ROBOT PARA HOTELES · HUÉSPED Y REPUTACIÓN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu huésped,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un portal para recepción, conversaciones con el huésped que se atienden solas por WhatsApp y voz, y un portal para cada huésped. Conectados y trabajando con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Conversación en directo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "HM",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hugo Martín",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hab. 312 · llega hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Inglés",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "WHATSAPP · HUÉSPED",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Hi! We land at 6pm. Could we get a late check-out on Sunday and a cot for the baby?»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Great location, breakfast could…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respondida",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Google",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Ruido por la noche en la 204»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "TripAdvisor",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Le personnel est adorable»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· 18:00 · confirmada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Late check-out",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· domingo · 25 € · propuesto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuna",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· pedida a pisos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 EXTRAS · PROPUESTOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Extras vendidos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESPUESTA · BORRADOR IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hi Hugo, see you at 6pm. Late check-out on Sunday until 2pm is 25 €.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "A cot will be ready in room 312.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Shall I add breakfast for 14 € per person?",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviar por WhatsApp",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llamando a Elena G.…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegada confirmada · 21:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESERVAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cotizando doble superior…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reserva creada · 2 noches",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que recepción decide llega solo al huésped, en su idioma. Sin volver a teclear nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "01 · RECEPCIÓN",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal de recepción",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegadas, conversaciones, reseñas, extras y un copiloto al que se le habla.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "02 · CONVERSACIONES",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Conversaciones con IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El huésped escribe o llama. La IA responde, vende el extra y avisa a quien toque.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todo lo que hoy repartís entre el PMS, el WhatsApp del hotel, el correo y las OTAs, en una herramienta vuestra y con IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegadas del día",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Quién llega, a qué hora, con qué peticiones y qué falta por preparar.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "WhatsApp, email y teléfono en una bandeja, con la respuesta propuesta en su idioma.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Booking, Google y TripAdvisor, respondidas en 24 h y comparadas con el mes pasado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Extras y upselling",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desayuno, late check-out, habitación superior y spa, propuestos en el momento justo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "HUÉSPED",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hugo M. · 2.ª estancia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Doble superior · 16–19 dic · Booking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llega 18:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pide late check-out y cuna. Respondido en inglés en 2 minutos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ayer",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Check-in online",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Documento subido y parte de viajeros enviado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reserva",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desde Booking, 3 noches, desayuno no incluido.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESEÑAS · NOVIEMBRE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Noviembre · 43 reseñas · nota media 8,7",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Queja real, avisada a dirección",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 0,3 puntos más que en octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respondidas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sin responder",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nota media",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respuesta propuesta:",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Thank you, Anna. We've fixed the shower pressure in 204»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "EXTRAS VENDIDOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vendido en noviembre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 18 % frente a octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Late check-out · hab. 312",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "WhatsApp · propuesto por la IA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desayuno · 2 personas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Habitación superior",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Propuesta antes de llegar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reseña pedida ✓",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Al salir, por WhatsApp, solo si la estancia fue bien",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "62 % responden",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "EXTRAS · FOTOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Propuestos con foto en el momento justo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El huésped escribe por WhatsApp o llama. La IA responde en su idioma, vende el extra y avisa a recepción o a pisos. Nada sale fuera de vuestras reglas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoy · Bandeja",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Elige conversación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Anna K.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Booking · pregunta por el parking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hugo M. · 312",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "WhatsApp · late check-out",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Grupo Alfa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Email · factura del evento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Marc V.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llamada · cambio de fecha",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 · Conversación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hugo M. · hab. 312",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«…we land at six,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "can we park at the hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "and leave late on Sunday?…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 respuesta · 1 extra",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respuesta en su idioma",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Extra propuesto con precio",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Aviso a pisos: cuna",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 · Respuesta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llegada a las 18:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Late check-out domingo · 25 €",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Extras",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuna para el bebé",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Plaza de parking reservada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RESPUESTA LISTA PARA ENVIAR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "En su idioma, con el extra y los avisos a cada equipo, con vuestras reglas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de upselling",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Propone el extra adecuado a cada huésped antes de llegar y durante la estancia.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de check-in",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Recoge el documento, envía el parte de viajeros y prepara la llave digital.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente post-estancia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pide la reseña a quien salió contento y avisa a dirección del resto.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA no promete lo que no hay",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Responde con la disponibilidad y las reglas que le dais. Las excepciones pasan a recepción.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dos meses en total. Primero el portal de recepción, que ya usáis en el mes 1; después las conversaciones con IA y el portal del huésped.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos sentamos con recepción y dirección, vemos qué os preguntan los huéspedes hoy y recogemos vuestras tarifas, extras y tono.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Construimos vuestra plataforma por fases: primero recepción, después las conversaciones con IA y el portal del huésped, conectados a vuestro PMS y a las OTAs.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Implantamos los agentes de IA que necesitéis, ajustados a vuestro flujo y afinados con vuestras conversaciones y reseñas reales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "COOK A ROBOT PARA HOTELES · DATOS Y ANÁLISIS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tus datos,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un solo espacio con los datos del PMS, el channel manager, contabilidad y las OTAs, bajo vuestro control, y agentes analistas que responden en lenguaje natural. Conectados y trabajando con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pregunta en directo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "DIR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pregunta a los datos del hotel",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PREGUNTA POR VOZ",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«¿Qué canal nos deja más margen este mes y cuánto nos está costando Booking en comisiones?»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "EL ANALISTA RESPONDE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "+4 pts",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Margen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "+2 pts",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Directa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Expedia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencias",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· web directa · 34 %",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Comisiones Booking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tendencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· directa +6 pts frente a octubre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FUENTES · CONECTADAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Margen del mes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La web directa deja un 34 % de margen; Booking, un 19 %.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Comisiones OTA de noviembre: 18.420 €, un 15,2 % de su venta.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Propuesta: oferta directa a los 312 repetidores de Booking.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviar a dirección",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "DATOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cargando PMS y contabilidad…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Al día · 06:10 · 0 errores",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "ANALISTA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Calculando margen por canal…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Informe listo · con origen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CONTROL",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisando accesos…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "0 incidencias · RGPD",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada cifra sale de una sola fuente, con su origen y su fecha. Sin volver a pegar un Excel.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "01 · DATOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Espacio de datos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PMS, channel manager, contabilidad y OTAs en un sitio, en vuestra cuenta.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "02 · ANALISTAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Preguntas en lenguaje natural, informes que se hacen solos y alertas cuando algo se tuerce.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 · CONTROL",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Control del dato",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Quién ve qué, de dónde sale cada cifra y registro de cada acceso. RGPD de serie.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todo lo que hoy vive repartido en el PMS, el channel manager, contabilidad, las OTAs y tres Excel, en un espacio vuestro y con IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todas las fuentes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PMS, channel manager, contabilidad, OTAs y Excel, cargados cada noche sin tocar nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Una sola verdad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada cifra con su origen y su fecha. Se acabaron tres informes con tres totales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuadro de mando",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ocupación, ADR, RevPAR y margen por canal, comparados con el año pasado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Si el pick-up de la semana que viene cae o una OTA sube la comisión, aviso al móvil.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "FUENTE DE DATOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PMS · Opera Cloud",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Reservas, estancias y folios · cada noche",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Al día 06:10",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1,2 M filas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Carga",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "2.140 reservas nuevas, 0 errores. Listo a las 06:10.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cambio",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nuevo tipo de tarifa detectado y mapeado a «Directa · flexible».",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Conexión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Alta de la fuente con permisos de solo lectura.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CUADRO DE MANDO · NOVIEMBRE",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Noviembre · frente a noviembre de 2025 · margen por canal",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Fuera del objetivo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 9 € de RevPAR más que en 2025",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Comisiones OTA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pregunta por voz:",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«¿Qué canal nos deja más margen este mes?»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "ANALISTA · INFORME SEMANAL",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Margen de noviembre",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 11 % frente a 2025",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Directa · web",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "34 % de margen · +6 pts",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "19 % de margen · 18.420 € de comisión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Grupos y eventos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cierre el día 5",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviado a dirección ✓",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada lunes a las 08:00, con las cifras y su origen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "FUENTES · CONECTADAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cargadas cada noche, con su origen en cada cifra",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dirección pregunta por voz o por escrito. El analista mira los datos reales, responde con la cifra y su origen y prepara el informe. Nada sale sin vuestra revisión.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hoy · Preguntas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Elige pregunta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ocupación próxima semana",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revenue · hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Margen por canal",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dirección · hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Coste de personal por estancia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RR. HH. · ayer",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Comisiones OTA 2026",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Finanzas · lunes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 · Pregunta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«…qué canal nos deja más margen,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "y cuánto pagamos a Booking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "este mes…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "4 cifras · 1 informe",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cifras con su origen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pregunta transcrita",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Gráfico listo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 · Informe",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Web directa · 34 % de margen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Canal",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Booking · 18.420 € de comisión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Coste",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "312 repetidores de Booking",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Oportunidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Informe el lunes a las 08:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "INFORME LISTO PARA ENVIAR",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cifras, gráfico, origen de cada dato y propuesta, con vuestras plantillas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El dato en vuestra mano. Un hotel que sabe de dónde sale cada cifra decide antes y discute menos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Todo en vuestra cuenta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Base de datos e IA a vuestro nombre, en la UE. Nada sale a terceros.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Quién ve qué",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dirección, revenue, finanzas y recepción ven lo suyo, y cada acceso queda registrado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "De dónde sale cada cifra",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada número lleva su fuente y su fecha. Un toque y ves la fila original.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RGPD de serie",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Datos de huéspedes seudonimizados para el análisis; acceso y borrado automatizados.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hola, Dirección",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu hotel hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Semana 50 · 78 % de ocupación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "ALERTA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Booking · comisión +1 pt",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ver el origen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Responde preguntas de negocio con cifras y su origen, por voz o por escrito.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de informes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El semanal y el mensual, hechos y enviados solos con vuestras plantillas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de alertas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vigila ocupación, pick-up, comisiones y costes y avisa al móvil.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de carga",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Trae cada noche PMS, channel manager, contabilidad y OTAs, y mapea lo nuevo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de calidad del dato",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Detecta duplicados, huecos y cifras que no cuadran entre fuentes.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de RGPD",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Atiende derechos de acceso y borrado y seudonimiza lo que va a análisis.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agente de voz para dirección",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pregunta por teléfono o desde el móvil: entiende qué quieres saber, mira los datos reales y responde con la cifra y de dónde sale. Lo que no está en los datos, lo dice.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respuesta con origen",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«¿Cómo vamos de ocupación para el puente?» →",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Puente · 91 % · PMS a las 21:10",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "DATOS DEL HOTEL",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pensado para datos sensibles",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "RGPD, seudonimización para el análisis, accesos por persona y registro de quién ve y hace qué.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La IA no inventa cifras",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Responde solo con lo que hay en los datos y enseña el origen. Si no está, lo dice.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dos meses en total. Primero el espacio de datos, que ya usáis en el mes 1; después los agentes analistas y el control del dato.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos sentamos con dirección, revenue y finanzas, vemos qué informes hacéis hoy y de dónde sale cada cifra.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Construimos vuestra plataforma por fases: primero el espacio de datos, después los analistas y el control del dato, conectados a vuestro PMS, channel manager y contabilidad.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Implantamos los agentes analistas que necesitéis, afinados con vuestras preguntas e informes reales.",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Proveedores, personal y entregas, coordinados por agentes y no por el teléfono.",
 "k": "text",
 "f": "index.html"
@@ -12016,6 +15001,86 @@
 },
 {
 "t": "Tensión hoy",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Moqueta · mancha",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Grifo del lavabo",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Armario · falta albornoz",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Viajes Norte, agencia de viajes",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Baño",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Cama",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Minibar",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Factura F-0380",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Factura F-0381",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Factura Pescados Mar",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Albarán 0921",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Pedido P-2211",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Spa",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Hugo, huésped sonriendo",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Base de datos del hotel",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Channel manager",
 "k": "attr",
 "f": "index.html"
 },

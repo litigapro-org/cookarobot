@@ -345,7 +345,6 @@
  "Desde la semana 5": "From week 5",
  "En producción · escalado continuo": "In production · continuous scaling",
  "Soluciones por sector": "Solutions by sector",
- "Siete sectores y cinco especialidades de clínica donde los agentes ya trabajan en producción. Entra en el tuyo.": "Seven sectors and five clinic specialities where agents already work in production. Find yours.",
  "Todos": "All",
  "Legal": "Legal",
  "Financiero": "Financial",
@@ -641,7 +640,6 @@
  "© Cook a Robot": "© Cook a Robot",
  "← Volver": "← Back",
  "Agentes que ya trabajan en tu sector.": "Agents already working in your sector.",
- "Siete sectores y cinco especialidades de clínica con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.": "Seven sectors and five clinic specialities with agents in production. Each has its own landing page with real screens, the agent pipeline, results and a measured 4-week pilot. Find yours.",
  "Casos · amistosa, prejudicial y judicial": "Cases · amicable, pre-court and court",
  "Lectura documental · 29.741 expedientes leídos": "Document reading · 29,741 case files read",
  "¿Tu sector no está? También lo hacemos.": "Your sector isn't here? We do that too.",
@@ -777,5 +775,7 @@
  "generada · v3": "generated · v3",
  "espera firma": "awaiting signature",
  "Plantilla más datos: documento listo para firmar": "Template plus data: document ready to sign",
- "Demandas, cartas, informes o contratos generados en lote desde tus plantillas, con versión y aprobación.": "Claims, letters, reports or contracts generated in batches from your templates, with versioning and approval."
+ "Demandas, cartas, informes o contratos generados en lote desde tus plantillas, con versión y aprobación.": "Claims, letters, reports or contracts generated in batches from your templates, with versioning and approval.",
+ "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel donde los agentes ya trabajan en producción. Entra en el tuyo.": "Eight sectors, five clinic specialities and four hotel use cases where agents already work in production. Find yours.",
+ "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.": "Eight sectors, five clinic specialities and four hotel use cases with agents in production. Each has its own landing page with real screens, the agent pipeline, results and a measured 4-week pilot. Find yours."
 }
