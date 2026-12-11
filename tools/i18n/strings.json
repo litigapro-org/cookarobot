@@ -15773,5 +15773,25 @@
 "t": "D500004 · Bilbao",
 "k": "text",
 "f": "index.html"
+},
+{
+"t": "Deuda en gestión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "cobrados",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "casos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Buscar deudor…",
+"k": "text",
+"f": "index.html"
 }
 ]
