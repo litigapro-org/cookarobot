@@ -66,13 +66,15 @@ fit();fromHash();setTimeout(function(){hint.style.opacity='0';},3500);
 """
 
 
-def main():
-    deck = json.load(open(os.path.join(HERE, "deck.json"), encoding="utf-8"))
-    css = open(os.path.join(HERE, "deck.css"), encoding="utf-8").read()
-    imgs = {f[:-4] for f in os.listdir(os.path.join(OUT, "img")) if f.endswith(".png")}
+def build(src=HERE, out=OUT, name="clinicalorien"):
+    """Junta el deck de `src` (deck.json, deck.css, slides/) en `out`/index.html; las imágenes ya están en `out`/img/.
+    Lo reutiliza tools/presentaciones/make.py para las presentaciones por especialidad."""
+    deck = json.load(open(os.path.join(src, "deck.json"), encoding="utf-8"))
+    css = open(os.path.join(src, "deck.css"), encoding="utf-8").read()
+    imgs = {f[:-4] for f in os.listdir(os.path.join(out, "img")) if f.endswith(".png")}
     sections, missing = [], set()
     for sid in deck["order"]:
-        s = open(os.path.join(HERE, "slides", sid + ".html"), encoding="utf-8").read().strip()
+        s = open(os.path.join(src, "slides", sid + ".html"), encoding="utf-8").read().strip()
         assert s.startswith("<section") and s.endswith("</section>"), sid
 
         def blob(m):
@@ -83,7 +85,7 @@ def main():
         s = re.sub(r'src="/_blob/([0-9a-f]+)"', blob, s)
         sections.append(s)
     if missing:
-        raise SystemExit("faltan imágenes en clinicalorien/img/: " + ", ".join(sorted(missing)))
+        raise SystemExit(f"faltan imágenes en {name}/img/: " + ", ".join(sorted(missing)))
     fonts = "".join(f'<link rel="stylesheet" href="{html.escape(f["href"])}">' for f in deck["faces"].values() if f.get("href"))
     title = html.escape(deck["title"])
     page = (
@@ -101,10 +103,10 @@ def main():
         '<button id="full" aria-label="Pantalla completa"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>\n'
         f"<script>{JS}</script>\n</body>\n</html>\n"
     )
-    out = os.path.join(OUT, "index.html")
-    open(out, "w", encoding="utf-8", newline="\n").write(page)
-    print(f"clinicalorien/index.html: {len(sections)} diapositivas, {len(imgs)} imágenes, {os.path.getsize(out) / 1024:.0f} KB")
+    dst = os.path.join(out, "index.html")
+    open(dst, "w", encoding="utf-8", newline="\n").write(page)
+    print(f"{name}/index.html: {len(sections)} diapositivas, {len(imgs)} imágenes, {os.path.getsize(dst) / 1024:.0f} KB")
 
 
 if __name__ == "__main__":
-    main()
+    build()

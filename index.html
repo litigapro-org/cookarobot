@@ -765,6 +765,18 @@ body{overflow-x:clip}
   .sectors .sector .slink .ic{box-sizing:border-box;width:26px;height:26px;padding:6px;border-radius:50%;background:#121833;stroke:#fff;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
   .sectors .sector .slink:hover .ic{transform:translateX(3px)}
 
+  /* presentaciones: pastillas al pie de la lista (un .spres tras el último sector); cada una abre su deck en /presentaciones/<slug>/.
+     data-cat = filtro con el que se enseñan (además de «Todos»), lo aplica el script del filtro */
+  .sectors .spres{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:16px 16px 12px}
+  .sectors .spres[hidden]{display:none}
+  .sectors .spres > span{flex:none;margin-right:4px;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .sectors .spres a{display:inline-flex;align-items:center;gap:8px;padding:7px 10px 7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:.82rem;font-weight:500;line-height:1.2;transition:border-color .2s,transform .15s}
+  .sectors .spres a i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+  .sectors .spres a .ic{width:14px;height:14px;color:var(--muted);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+  .sectors .spres a:hover{border-color:var(--line-strong);transform:translateY(-1px)}
+  .sectors .spres a:hover .ic{transform:translate(1px,-1px)}
+  .sectors .spres a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
   /* --- acordeón (móvil): el sector abierto se despliega en su sitio --- */
   @media (max-width:759.98px){
     .sectors .sector{display:flex;flex-direction:column}
@@ -793,7 +805,8 @@ body{overflow-x:clip}
 
   /* --- lista + escenario (desde 760 px) --- */
   @media (min-width:760px){
-    .sectors{--stage:57%;--pad:44px;min-height:700px;padding:10px calc(var(--stage) + 10px) 10px 10px;border-radius:28px;overflow:hidden}
+    .sectors{--stage:57%;--pad:44px;display:flex;flex-direction:column;min-height:700px;padding:10px calc(var(--stage) + 10px) 10px 10px;border-radius:28px;overflow:hidden}
+    .sectors .spres{margin-top:auto;padding:22px 16px 16px}
     .sectors::after{content:"";position:absolute;top:0;right:0;bottom:0;width:var(--stage);background:var(--night-stage)}
     .sectors .sector{display:block;border-radius:14px}
     .sectors .sector .sbody > h3{min-height:50px}
@@ -2328,6 +2341,7 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
           <span class="slink">Ver la solución <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
         </div>
       </a>
+      <div class="spres" data-cat="salud"><span>Presentaciones</span><a href="/presentaciones/general/" target="_blank" rel="noopener" data-page style="--acc:#0EA5A4"><i></i>General<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 12.5 13 7M8.5 7H13v4.5"/></svg></a><a href="/presentaciones/pediatria/" target="_blank" rel="noopener" data-page style="--acc:#EA580C"><i></i>Pediatría<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 12.5 13 7M8.5 7H13v4.5"/></svg></a></div>
     </div>
   </section>
 
@@ -2498,6 +2512,7 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
           <span class="slink">Ver la solución <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
         </div>
       </a>
+      <div class="spres" data-cat="salud"><span>Presentaciones</span><a href="/presentaciones/general/" target="_blank" rel="noopener" data-page style="--acc:#0EA5A4"><i></i>General<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 12.5 13 7M8.5 7H13v4.5"/></svg></a><a href="/presentaciones/pediatria/" target="_blank" rel="noopener" data-page style="--acc:#EA580C"><i></i>Pediatría<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 12.5 13 7M8.5 7H13v4.5"/></svg></a></div>
     </div>
     <section class="atext"><h2>¿Tu sector no está? También lo hacemos.</h2><p>Los agentes se construyen sobre el proceso, no sobre el sector. Si tienes documentación que entra, expedientes que avanzan por fases, datos que consolidar o clientes a los que notificar, encaja.</p></section>
     <section class="lform"><div><h2>Cuéntanos tu operación</h2><p class="sub">Te decimos en 48 h qué procesos pueden funcionar solos y qué resultado esperar.</p><ul class="checks"><li><svg class="ic" viewBox="0 0 20 20"><path d="m5 10.5 3.2 3L15 6.5"/></svg><span>Diagnóstico gratuito</span></li><li><svg class="ic" viewBox="0 0 20 20"><path d="m5 10.5 3.2 3L15 6.5"/></svg><span>Piloto de 4 semanas</span></li><li><svg class="ic" viewBox="0 0 20 20"><path d="m5 10.5 3.2 3L15 6.5"/></svg><span>Sin tocar tus sistemas</span></li></ul></div><form class="form" data-sector="Sectores"><label>Nombre<input name="nombre" required placeholder="Tu nombre"></label><label>Email de trabajo<input name="email" type="email" required placeholder="nombre@empresa.com"></label><label>Empresa y sector<input name="empresa" required placeholder="Empresa · sector"></label><label>¿Qué proceso te gustaría automatizar?<textarea name="proceso" rows="3" placeholder="Cuéntanos el proceso"></textarea></label><label class="consent"><input type="checkbox" name="rgpd" required><span>He leído la <a href="/privacidad" data-page>política de privacidad</a> y acepto que Cook a Robot use estos datos para responder a mi solicitud.</span></label><button class="btn primary" type="submit">Solicitar demo</button><small>Te respondemos en menos de 48 h.</small></form></section>
@@ -4524,7 +4539,7 @@ show(0);start();})();
 })();
 </script>
 <script>
-(function(){ document.querySelectorAll('.atags.sfilter').forEach(function(tags){ var node=tags.parentNode, sectors=null; while(node&&node!==document.body){ sectors=node.querySelector('.sectors'); if(sectors) break; node=node.parentNode; } if(!sectors) return; tags.addEventListener('click',function(e){ var b=e.target.closest('b'); if(!b) return; tags.querySelectorAll('b').forEach(function(x){x.classList.remove('on');}); b.classList.add('on'); var f=b.dataset.f; sectors.querySelectorAll('.sector').forEach(function(c){ var show=(f==='all'||c.dataset.cat===f); c.classList.toggle('hid',!show); c.classList.remove('pop'); if(show){ void c.offsetWidth; c.classList.add('pop'); } }); }); }); })();
+(function(){ document.querySelectorAll('.atags.sfilter').forEach(function(tags){ var node=tags.parentNode, sectors=null; while(node&&node!==document.body){ sectors=node.querySelector('.sectors'); if(sectors) break; node=node.parentNode; } if(!sectors) return; tags.addEventListener('click',function(e){ var b=e.target.closest('b'); if(!b) return; tags.querySelectorAll('b').forEach(function(x){x.classList.remove('on');}); b.classList.add('on'); var f=b.dataset.f; sectors.querySelectorAll('.sector').forEach(function(c){ var show=(f==='all'||c.dataset.cat===f); c.classList.toggle('hid',!show); c.classList.remove('pop'); if(show){ void c.offsetWidth; c.classList.add('pop'); } }); var sp=sectors.querySelector('.spres'); if(sp) sp.hidden=!(f==='all'||f===sp.dataset.cat); }); }); })();
 </script>
 <script>
 /* escaparate: marca con .on el sector activo de cada .sectors (ratón, foco, toque, filtro y avance automático) */

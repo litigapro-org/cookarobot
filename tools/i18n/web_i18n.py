@@ -41,7 +41,7 @@ SLUGS = {
 }
 SLUGS["es"] = {}
 ATTRS = ("placeholder", "alt", "title", "aria-label")
-FIJAS = ("/fonts/", "/clinicalorien")  # rutas que no cambian de idioma
+FIJAS = ("/fonts/", "/clinicalorien", "/presentaciones")  # rutas que no cambian de idioma
 
 
 def load(lang):

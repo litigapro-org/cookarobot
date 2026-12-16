@@ -1,0 +1,80 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-12-16T15:48:04Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "poppins": {
+      "family": "Poppins",
+      "href": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "equipo",
+    "situacion-problema",
+    "propuesta",
+    "c-intro",
+    "portal-clinica",
+    "c-historial",
+    "c-perio",
+    "c-cobros-datos",
+    "c-agenda",
+    "ingesta",
+    "i-app",
+    "i-aprende",
+    "p-intro",
+    "paciente",
+    "p-escritorio",
+    "datos",
+    "agentes-intro",
+    "clinica",
+    "i-dictado",
+    "i-informe",
+    "i-captura",
+    "a-seguimiento",
+    "a-presupuestos",
+    "a-llamadas",
+    "a-cobros",
+    "tecnico",
+    "fases-orden",
+    "extras-ia",
+    "extras-paciente",
+    "servicios",
+    "necesitamos",
+    "pasos",
+    "cierre"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Dónde está hoy la clínica y qué proponemos.",
+      "start": "cover"
+    },
+    "s2": {
+      "before": null,
+      "description": "Las tres piezas: portal de la clínica, ingesta documental y portal del paciente.",
+      "start": "c-historial"
+    },
+    "s3": {
+      "description": "Datos, fases de entrega y funcionalidades extra.",
+      "start": "datos"
+    },
+    "s4": {
+      "before": null,
+      "description": "Siguientes pasos y cierre.",
+      "start": "necesitamos"
+    }
+  },
+  "title": "Clínicas general"
+}
