@@ -13,7 +13,8 @@
 Uso:  python tools/clinicas/gen.py          (desde la raíz del repo o desde cualquier sitio)
 
 Rutas resultantes: /clinicas (hub), /clinicas/dental, /clinicas/dermatologia,
-/clinicas/estetica, /clinicas/oftalmologia, /clinicas/general. El router de index.html resuelve
+/clinicas/estetica, /clinicas/oftalmologia, /clinicas/general, /clinicas/pediatria. El router de
+index.html resuelve
 /clinicas/x → id="l-clinicas-x"; build.py genera clinicas/x.html al publicar.
 """
 import io
@@ -25,7 +26,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(HERE, "..", "..", "index.html")
-ORDER = ["dental", "dermatologia", "estetica", "oftalmologia", "general"]
+ORDER = ["dental", "dermatologia", "estetica", "oftalmologia", "general", "pediatria"]
 HERO_CLARO = False  # True: hero sobre el fondo claro de la web (opción A); False: azul marino
 APP_CLARA = True    # True: la app del hero en tema claro (rail oscuro), como en la propuesta de producto
 ACC_H1 = "#3F5BF0" if HERO_CLARO else "#7D91FF"
@@ -148,6 +149,121 @@ def general_svg(kind):
     return f'<rect width="100" height="100" fill="#FFFFFF"/><rect x="8" y="56" width="84" height="22" rx="3" fill="#2E8B57" opacity=".1"/><path d="M8 56h84M8 78h84" stroke="#2E8B57" stroke-width=".8" stroke-dasharray="2 2" opacity=".6"/><polyline points="{pts}" fill="none" stroke="{col}" stroke-width="2"/>{dots}'
 
 
+# --- pediatría: curvas de crecimiento (talla en cm, OMS niños), otoscopia, garganta, vacunas, edad ósea
+G_AGES = [0, .5, 1, 1.5, 2, 3, 4]
+G_P3 = [46.3, 63.6, 71.3, 77.2, 81.4, 89.1, 95.4]
+G_P50 = [49.9, 67.6, 75.7, 82.3, 87.1, 96.1, 103.3]
+G_P97 = [53.4, 71.6, 80.2, 87.3, 93.6, 103.1, 111.2]
+G_NINO = [50, 68, 76, 82.5, 87, 96]  # Pablo S., del nacimiento a los 3 años
+
+
+def _smooth(pts):
+    """Catmull-Rom → Bézier: una curva suave que pasa por los puntos."""
+    d = f"M{pts[0][0]:.1f} {pts[0][1]:.1f}"
+    for i in range(len(pts) - 1):
+        p0, p1, p2, p3 = pts[max(i - 1, 0)], pts[i], pts[i + 1], pts[min(i + 2, len(pts) - 1)]
+        d += (f"C{p1[0] + (p2[0] - p0[0]) / 6:.1f} {p1[1] + (p2[1] - p0[1]) / 6:.1f} "
+              f"{p2[0] - (p3[0] - p1[0]) / 6:.1f} {p2[1] - (p3[1] - p1[1]) / 6:.1f} {p2[0]:.1f} {p2[1]:.1f}")
+    return d
+
+
+def _gpts(vals, x0, x1, y0, y1):
+    """Talla → coordenadas: 0–4 años en [x0, x1], 44–113 cm en [y1, y0] (y0 arriba)."""
+    return [(x0 + a / 4 * (x1 - x0), y1 - (v - 44) / 69 * (y1 - y0)) for a, v in zip(G_AGES, vals)]
+
+
+def _gband(x0, x1, y0, y1):
+    lo, mid, hi = (_gpts(v, x0, x1, y0, y1) for v in (G_P3, G_P50, G_P97))
+    return _smooth(hi) + "L" + _smooth(lo[::-1])[1:] + "Z", _smooth(mid), lo, mid, hi
+
+
+def growth_thumb(upto=6, col="#3F5BF0", big=False):
+    """Curva de talla en miniatura (100×100): banda P3–P97, P50 y la trayectoria del niño."""
+    band, mid, lo, _, hi = _gband(12, 90, 12, 84)
+    kid = _gpts(G_NINO[:upto], 12, 90, 12, 84)
+    lx, ly = kid[-1]
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.3" fill="{col}"/>' for x, y in kid[:-1])
+    tags = "".join(f'<text x="92" y="{y + 1.6:.1f}" font-size="4.6" font-weight="700" fill="#8F96B8" font-family="Poppins, Inter, sans-serif">{t}</text>' for t, (_, y) in (("P97", hi[-1]), ("P3", lo[-1]))) if big else ""
+    return ('<rect width="100" height="100" fill="#FFFFFF"/><path d="M12 8v76h80" fill="none" stroke="#C9D2FF" stroke-width="1.2"/>'
+            f'<path d="{band}" fill="#E3E8FD"/><path d="{mid}" fill="none" stroke="#9DABF7" stroke-width="1.1" stroke-dasharray="3 3"/>'
+            f'<path d="{_smooth(kid)}" fill="none" stroke="{col}" stroke-width="2.2" stroke-linecap="round"/>{dots}'
+            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="6.5" fill="{col}" opacity=".18"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="3.4" fill="{col}" stroke="#FFFFFF" stroke-width="1.2"/>{tags}')
+
+
+def pedia_svg(kind):
+    """Curva de crecimiento, otoscopia, calendario vacunal, garganta, exantema y edad ósea (pediatría)."""
+    if kind in ("Frontal", "Foto frontal del caso", "Foto frontal"):
+        return growth_thumb(big=kind == "Foto frontal del caso")
+    if kind in ("Oclusal", "Oclusal superior"):  # otoscopia: tímpano, mango del martillo y cono de luz
+        return ('<rect width="100" height="100" fill="#1E1410"/><circle cx="50" cy="50" r="46" fill="#C98670"/><circle cx="50" cy="50" r="38" fill="#E2A690"/>'
+                '<ellipse cx="50" cy="52" rx="27" ry="29" fill="#EBDCD2" stroke="#CFA493" stroke-width="1.4"/><ellipse cx="50" cy="52" rx="27" ry="29" fill="#F4B9A6" opacity=".28"/>'
+                '<path d="M57 26c-3 8-5 17-7 26" stroke="#D9776A" stroke-width="5" fill="none" stroke-linecap="round" opacity=".35"/><path d="M57 26c-3 8-5 17-7 26" stroke="#FBF4EE" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="50" cy="52" r="2.6" fill="#FBF4EE"/>'
+                '<path d="M51 55l13 17-9 2z" fill="#FFFFFF" opacity=".8"/><circle cx="50" cy="50" r="46" fill="none" stroke="#3A2A24" stroke-width="2"/>')
+    if kind == "Oclusal inferior":  # calendario vacunal: dosis puestas y las dos que tocan
+        cells = ""
+        for r in range(4):
+            for c in range(4):
+                x, y = 12 + c * 20, 26 + r * 17
+                if (r, c) in ((3, 2), (3, 3)):
+                    cells += f'<rect x="{x}" y="{y}" width="16" height="12" rx="3" fill="#FDECEC" stroke="#E5484D" stroke-width="1" stroke-dasharray="2.4 2"/>'
+                else:
+                    cells += f'<rect x="{x}" y="{y}" width="16" height="12" rx="3" fill="#DDF3E6"/><path d="M{x + 4.5} {y + 6.2}l2.4 2.4 4.6-4.8" fill="none" stroke="#2E8B57" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
+        return '<rect width="100" height="100" fill="#FFFFFF"/><rect x="12" y="10" width="42" height="5" rx="1.5" fill="#C9D2FF"/><rect x="60" y="10" width="28" height="5" rx="1.5" fill="#EEF0FA"/>' + cells
+    if kind in ("Lateral", "Lateral derecha"):  # garganta: amígdalas, úvula y depresor
+        return ('<rect width="100" height="100" fill="#F1C7A8"/><ellipse cx="50" cy="52" rx="42" ry="38" fill="#D0706F"/><ellipse cx="50" cy="52" rx="35" ry="31" fill="#7A1E2A"/>'
+                '<path d="M22 44c8-16 48-16 56 0-10-6-46-6-56 0z" fill="#B8454E"/><rect x="29" y="24" width="42" height="7" rx="3.5" fill="#FFFFFF" opacity=".92"/>'
+                '<path d="M46 36c0 8 2 13 4 13s4-5 4-13z" fill="#E77A80"/><ellipse cx="29" cy="55" rx="8" ry="11" fill="#E77A80"/><ellipse cx="71" cy="55" rx="8" ry="11" fill="#E77A80"/>'
+                '<ellipse cx="50" cy="78" rx="26" ry="13" fill="#E8848C"/><rect x="42" y="66" width="16" height="36" rx="4" fill="#EAD4A9"/><path d="M50 70v30" stroke="#D8BE8C" stroke-width=".8"/>')
+    if kind == "Lateral izquierda":  # piel con exantema
+        dots = [(22, 24, 3), (38, 16, 2.2), (58, 22, 3.2), (78, 18, 2.4), (30, 42, 2.6), (48, 38, 3.4), (68, 44, 2.8), (86, 38, 2), (16, 60, 2.4), (36, 62, 3), (56, 60, 2.2), (74, 64, 3.2), (26, 82, 3), (46, 80, 2.4), (64, 84, 2.8), (84, 80, 2.2)]
+        return '<rect width="100" height="100" fill="#F1C7A8"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="{r + 1.6}" fill="#E5484D" opacity=".16"/><circle cx="{x}" cy="{y}" r="{r}" fill="#D8525A" opacity=".8"/>' for x, y, r in dots)
+    if kind == "Radiografía":  # edad ósea: mano y muñeca, con los cartílagos de crecimiento abiertos
+        bones = [("M40 68L35 50", 4.4), ("M46 66L44.5 44", 4.6), ("M52 66L53 43", 4.6), ("M58 67L62 47", 4.2), ("M35 73L26 62", 4.6),
+                 ("M33.6 45L31 32", 3.6), ("M30.2 28L29 21", 3.2), ("M44.2 40L43.6 25", 3.8), ("M43.4 21L43 13", 3.2), ("M53.3 39L54 25", 3.8), ("M54.2 21L54.6 14", 3.2),
+                 ("M63 43L65.4 33", 3.4), ("M66.2 29L67.4 23", 3), ("M24 59L18 50", 3.8), ("M16.2 47L12.6 41", 3.2), ("M44 85L42.5 100", 7.5), ("M57 85L59 100", 5.5)]
+        carp = [(41, 77), (48, 75), (55, 76), (44, 71.5), (52, 71)]
+        return ('<rect width="100" height="100" fill="#0B0F1E"/><path d="M28 100c-4-18-14-24-18-40 6-4 12 2 14 6l-2-34c8-4 12 2 12 2l2-24c8-2 12 2 12 2l10 2 10 8 6 12-4 34 2 32z" fill="#A9B4D6" opacity=".14"/>'
+                + "".join(f'<path d="{d}" stroke="#D5DCEF" stroke-width="{w}" stroke-linecap="round" fill="none"/>' for d, w in bones)
+                + "".join(f'<circle cx="{x}" cy="{y}" r="2.7" fill="#D5DCEF"/>' for x, y in carp))
+    if kind in ("Antes", "Antes del tratamiento"):  # la curva hasta la revisión de los 2 años
+        return growth_thumb(upto=5, col="#3F5BF0")
+    return growth_thumb(upto=6, col="#2E8B57")  # hoy
+
+
+def growth(dark):
+    """Curva de talla con la trayectoria del niño, las tres medidas de hoy con su percentil y lo que toca."""
+    ink = "#FFFFFF" if dark else "#121833"
+    sub = "#C3C7DA" if dark else "#545B78"
+    fill = "#232B52" if dark else "#FFFFFF"
+    line = "#3A4685" if dark else "#C9D2FF"
+    soft = "#2B3566" if dark else "#E3E8FD"
+    blue = "#7D91FF" if dark else "#3F5BF0"
+    x0, x1, y0, y1 = 20, 190, 8, 70
+    band, mid, lo, p50, hi = _gband(x0, x1, y0, y1)
+    kid = _gpts(G_NINO, x0, x1, y0, y1)
+    lx, ly = kid[-1]
+    font = 'font-family="Poppins, Inter, sans-serif"'
+    ticks = "".join(f'<text x="{x0 + a / 4 * (x1 - x0):.1f}" y="82" text-anchor="middle" font-size="6.5" font-weight="600" fill="{sub}" {font}>{t}</text>' for a, t in ((0, "0"), (1, "1"), (2, "2"), (3, "3"), (4, "4 años")))
+    tags = "".join(f'<text x="{x1 + 4}" y="{pts[-1][1] + 2.2:.1f}" font-size="6" font-weight="700" fill="{sub}" {font}>{t}</text>' for t, pts in (("P97", hi), ("P50", p50), ("P3", lo)))
+    chart = (f'<svg viewBox="0 0 220 88" style="width: 100%; max-width: 420px; display: block; margin: 0 auto" aria-hidden="true">'
+             f'<path d="M{x0} 4v{y1 - 4}h{x1 - x0 + 4}" fill="none" stroke="{line}" stroke-width="1"/><path d="{band}" fill="{soft}"/><path d="{mid}" fill="none" stroke="{line}" stroke-width="1" stroke-dasharray="3 3"/>'
+             f'<path d="{_smooth(kid)}" fill="none" stroke="{blue}" stroke-width="2" stroke-linecap="round"/>'
+             + "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.2" fill="{blue}"/>' for x, y in kid[:-1])
+             + f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="6" fill="{blue}" opacity=".2"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="3.2" fill="{blue}" stroke="{fill}" stroke-width="1.2"/>'
+             f'<text x="{lx + 5:.1f}" y="{ly + 13:.1f}" font-size="7.5" font-weight="800" fill="{ink}" {font}>96 cm</text>'
+             f'<text x="24" y="13" font-size="6" font-weight="700" letter-spacing=".8" fill="{sub}" {font}>TALLA · CM</text>{ticks}{tags}</svg>')
+    def row(label, hoy, pct):
+        return (f'<div style="display: flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}">'
+                f'<p style="margin: 0; flex: 1; min-width: 0; font-size: 12px; font-weight: 800; color: {ink}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{label}</p>'
+                f'<p style="margin: 0; font-size: 12.5px; font-weight: 700; color: {ink}; white-space: nowrap; font-variant-numeric: tabular-nums">{hoy}</p>'
+                f'<p style="margin: 0; flex: none; min-width: 30px; text-align: center; font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 6px; background: {soft}; color: {blue}; font-variant-numeric: tabular-nums">{pct}</p></div>')
+    def chip(t, hot=False):
+        return f'<span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {"#E5484D" if hot else fill}; border: 1px solid {"#E5484D" if hot else line}; color: {"#FFFFFF" if hot else ink}">{t}</span>'
+    return (f'<div style="background: {fill}; border: 1px solid {line}; border-radius: 10px; padding: 6px 6px 2px">{chart}</div>'
+            + row("Peso", "14,2 kg", "P48") + row("Talla", "96 cm", "P50") + row("P. cefálico", "49,5 cm", "P50")
+            + f'<div style="display: flex; gap: 8px; flex-wrap: wrap">{chip("Desarrollo · acorde a la edad")}{chip("Vacunas · tocan 2 dosis", True)}</div>')
+
+
 def tile(bg, icon, label, value, delta=""):
     d = f' <span style="font-size: 11px; font-weight: 600; color: #6FD39C">{delta}</span>' if delta else ' <span style="font-size: 11px; font-weight: 600; color: #6FD39C"></span>'
     return f'<div style="flex: 1; min-width: 0; background: #141A33; border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: center"><div style="width: 34px; height: 34px; flex: none; border-radius: 10px; background: {bg}; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg></div><div style="min-width: 0"><p style="margin: 0; font-size: 11px; color: #C3C7DA">{label}</p><p style="margin: 0; font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.1">{value}{d}</p></div></div>'
@@ -182,11 +298,11 @@ def body_map(dark):
     def fig(x, label, dots):
         d = "".join(f'<circle cx="{cx}" cy="{cy}" r="3.2" fill="{c}"/>' + (f'<circle cx="{cx}" cy="{cy}" r="6" fill="none" stroke="{c}" stroke-width="1" opacity=".55"/>' if c == "#E5484D" else "") for cx, cy, c in dots)
         return f'<g transform="translate({x} 0)"><g fill="{fill}" stroke="{line}" stroke-width="1.5">{body}</g>{d}<text x="30" y="120" text-anchor="middle" font-size="7" font-weight="700" fill="{ink}" font-family="Poppins, Inter, sans-serif">{label}</text></g>'
-    svg = ('<svg viewBox="0 0 220 124" style="width: 100%; max-width: 420px; display: block; margin: 0 auto" aria-hidden="true">'
+    svg = ('<svg viewBox="0 0 252 124" style="width: 100%; max-width: 460px; display: block; margin: 0 auto" aria-hidden="true">'
            + fig(20, "FRENTE", [(22, 40, "#7B5CF0"), (41, 46, "#7B5CF0"), (33, 78, "#7B5CF0")])
            + fig(90, "ESPALDA", [(30, 32, "#E5484D"), (22, 50, "#7B5CF0"), (38, 58, "#7B5CF0"), (28, 72, "#7B5CF0")])
            + '<g transform="translate(160 14)">'
-           + "".join(f'<g transform="translate(0 {i*24})"><rect width="52" height="18" rx="6" fill="{fill}" stroke="{line}" stroke-width="1"/><circle cx="9" cy="9" r="3" fill="{c}"/><text x="16" y="12" font-size="6.5" font-weight="700" fill="{ink}" font-family="Poppins, Inter, sans-serif">{t}</text></g>' for i, (t, c) in enumerate([("Espalda alta · 6 mm", "#E5484D"), ("Hombro · 3 mm", "#7B5CF0"), ("Brazo · 2 mm", "#7B5CF0"), ("Lumbar · 4 mm", "#7B5CF0")]))
+           + "".join(f'<g transform="translate(0 {i*24})"><rect width="88" height="18" rx="6" fill="{fill}" stroke="{line}" stroke-width="1"/><circle cx="9" cy="9" r="3" fill="{c}"/><text x="16" y="12" font-size="6.5" font-weight="700" fill="{ink}" font-family="Poppins, Inter, sans-serif">{t}</text></g>' for i, (t, c) in enumerate([("Espalda alta · 6 mm", "#E5484D"), ("Hombro · 3 mm", "#7B5CF0"), ("Brazo · 2 mm", "#7B5CF0"), ("Lumbar · 4 mm", "#7B5CF0")]))
            + "</g></svg>")
     return svg
 
@@ -198,8 +314,8 @@ def face_plan(dark):
     line = "#3A4685" if dark else "#C9D2FF"
     face = '<svg viewBox="0 0 100 100" style="width: 104px; flex: none" aria-hidden="true">' + face_svg("Frontal").replace('<rect width="100" height="100" fill="#F2E3D6"/>', "") + "</svg>"
     rows = [("Entrecejo", "20 U", "#E5484D"), ("Frente", "12 U", "#7B5CF0"), ("Patas de gallo", "2 × 8 U", "#7B5CF0"), ("Labios", "0,5 ml", "#7B5CF0")]
-    lst = "".join(f'<div style="display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}"><span style="width: 8px; height: 8px; border-radius: 4px; background: {c}; flex: none"></span><p style="margin: 0; flex: 1; font-size: 12px; font-weight: 600; color: {ink}">{z}</p><p style="margin: 0; font-size: 12px; font-weight: 800; color: {ink}">{u}</p></div>' for z, u, c in rows)
-    return f'<div style="display: flex; gap: 12px; align-items: center">{face}<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px">{lst}<p style="margin: 2px 0 0; font-size: 11px; color: {sub}">Sesión 2 · 48 U en total · revisión a 15 días</p></div></div>'
+    lst = "".join(f'<div style="display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}"><span style="width: 8px; height: 8px; border-radius: 4px; background: {c}; flex: none"></span><p style="margin: 0; flex: 1; min-width: 0; font-size: 12px; font-weight: 600; color: {ink}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{z}</p><p style="margin: 0; flex: none; font-size: 12px; font-weight: 800; color: {ink}; white-space: nowrap">{u}</p></div>' for z, u, c in rows)
+    return f'<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 14px; align-items: center">{face}<div style="flex: 1 1 170px; min-width: 0; display: flex; flex-direction: column; gap: 6px">{lst}<p style="margin: 2px 0 0; font-size: 11px; color: {sub}">Sesión 2 · 48 U en total · revisión a 15 días</p></div></div>'
 
 
 def refraction(dark):
@@ -213,10 +329,10 @@ def refraction(dark):
         for i, v in enumerate(vals):
             c = "#E5484D" if i == hot else ink
             cells += f'<p style="margin: 0; font-size: 13px; font-weight: 700; color: {c}; text-align: center; font-variant-numeric: tabular-nums">{v}</p>'
-        return f'<div style="display: grid; grid-template-columns: 34px repeat(4, 1fr); align-items: center; gap: 6px; padding: 9px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}">{cells}</div>'
-    return (f'<div style="display: grid; grid-template-columns: 34px repeat(4, 1fr); gap: 6px; padding: 0 10px">{head}</div>'
+        return f'<div style="display: grid; grid-template-columns: 30px minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, .8fr); align-items: center; gap: 4px; padding: 6px 8px; border-radius: 9px; line-height: 1.4; background: {fill}; border: 1px solid {line}">{cells}</div>'
+    return (f'<div style="display: grid; grid-template-columns: 30px minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, .8fr); gap: 4px; padding: 0 9px">{head}</div>'
             + row("OD", ["−3,25", "−0,75", "180°", "1,0"], 0) + row("OS", ["−2,75", "−0,50", "175°", "1,0"], -1)
-            + f'<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {fill}; border: 1px solid {line}; color: {ink}">PIO 14 / 15 mmHg</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {fill}; border: 1px solid {line}; color: {ink}">OCT mácula · normal</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: #E5484D; color: #FFFFFF">OD −0,50 D desde junio</span></div>')
+            + f'<div style="display: flex; gap: 6px; flex-wrap: wrap"><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; white-space: nowrap; border: 1px solid {line}; background: {fill}; color: {ink}">PIO 14 / 15 mmHg</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; white-space: nowrap; border: 1px solid {line}; background: {fill}; color: {ink}">OCT mácula · normal</span><span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; white-space: nowrap; border: 1px solid #E5484D; background: #E5484D; color: #FFFFFF">OD −0,50 D desde junio</span></div>')
 
 
 def vitals(dark):
@@ -231,12 +347,12 @@ def vitals(dark):
         cells += f'<p style="margin: 0; font-size: 13px; font-weight: 700; color: {c}; text-align: center; font-variant-numeric: tabular-nums">{hoy}</p>'
         cells += f'<p style="margin: 0; font-size: 13px; font-weight: 600; color: {sub}; text-align: center; font-variant-numeric: tabular-nums">{junio}</p>'
         cells += f'<p style="margin: 0; font-size: 12px; font-weight: 700; color: {"#E5484D" if hot else "#2E8B57"}; text-align: center">{delta}</p>'
-        return f'<div style="display: grid; grid-template-columns: 64px repeat(3, 1fr); align-items: center; gap: 6px; padding: 8px 10px; border-radius: 10px; background: {fill}; border: 1px solid {line}">{cells}</div>'
+        return f'<div style="display: grid; grid-template-columns: 64px minmax(0, 1.25fr) minmax(0, 1.25fr) minmax(0, .8fr); align-items: center; gap: 4px; padding: 5px 8px; border-radius: 9px; line-height: 1.4; background: {fill}; border: 1px solid {line}">{cells}</div>'
     def chip(t, hot=False):
-        return f'<span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; background: {"#E5484D" if hot else fill}; border: 1px solid {"#E5484D" if hot else line}; color: {"#FFFFFF" if hot else ink}">{t}</span>'
-    return (f'<div style="display: grid; grid-template-columns: 64px repeat(3, 1fr); gap: 6px; padding: 0 10px">{head}</div>'
+        return f'<span style="font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 99px; white-space: nowrap; border: 1px solid {"#E5484D" if hot else line}; background: {"#E5484D" if hot else fill}; color: {"#FFFFFF" if hot else ink}">{t}</span>'
+    return (f'<div style="display: grid; grid-template-columns: 64px minmax(0, 1.25fr) minmax(0, 1.25fr) minmax(0, .8fr); gap: 4px; padding: 0 9px">{head}</div>'
             + row("TA", "128/82", "142/90", "↓14") + row("FC", "72", "78", "↓6") + row("Glucosa", "98", "104", "↓6") + row("LDL", "138", "141", "↓3", hot=True)
-            + f'<div style="display: flex; gap: 8px; flex-wrap: wrap">{chip("ECG · ritmo sinusal")}{chip("Analítica · 1 fuera de rango")}{chip("LDL 138 mg/dl", True)}</div>')
+            + f'<div style="display: flex; gap: 6px; flex-wrap: wrap">{chip("ECG · ritmo sinusal")}{chip("Analítica · 1 fuera de rango")}{chip("LDL 138 mg/dl", True)}</div>')
 
 
 # ----------------------------------------------------------------------------- especificaciones
@@ -244,6 +360,7 @@ ICON_PULSE = '<path d="M3 12h4l2-5 3 10 2-7 1.5 2H21"/>'
 ICON_BODY = '<path d="M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 8h6l2 1 1 6h-2l-1-4v10h-2v-6h-2v6H9V11l-1 4H6l1-6z"/>'
 ICON_SPARK = '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z M5 17l.8 2 2 .8-2 .8L5 22.5l-.8-1.9-2-.8 2-.8z M19 15l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>'
 ICON_EYE = '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
+ICON_GROW = '<path d="M4 4v16h16"/><path d="M7 16c5-1 8-4 11-10"/><circle cx="18" cy="6" r="1.4"/>'
 ICON_DOC = '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'
 ICON_PHONE = '<path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/>'
 ICON_CARD = '<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h4"/>'
@@ -256,12 +373,14 @@ BADGE = {  # 120×120, misma paleta que los de la dental
         "dermatologia": '<circle cx="52" cy="52" r="34" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="12"/><path d="M78 78l26 26" stroke="#7D91FF" stroke-width="14" stroke-linecap="round"/><path d="M40 48c6-10 24-9 26 3 1 11-12 18-22 11-6-4-7-10-4-14z" fill="#3F5BF0"/><circle cx="66" cy="36" r="4" fill="#7D91FF"/>',
         "estetica": '<ellipse cx="60" cy="64" rx="30" ry="36" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M47 60h3M70 60h3" stroke="#3F5BF0" stroke-width="6" stroke-linecap="round"/><path d="M50 78q10 8 20 0" stroke="#3F5BF0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M96 14l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7D91FF"/><path d="M18 90l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#7D91FF"/>',
         "oftalmologia": '<path d="M12 60C28 32 92 32 108 60 92 88 28 88 12 60z" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10" stroke-linejoin="round"/><circle cx="60" cy="60" r="17" fill="#3F5BF0"/><circle cx="60" cy="60" r="7" fill="#121833"/><circle cx="54" cy="53" r="4" fill="#FFFFFF"/>',
+        "pediatria": '<path d="M22 16v82h84" fill="none" stroke="#C9D2FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 84c20-4 34-17 42-32s12-22 22-28" fill="none" stroke="#7D91FF" stroke-width="9" stroke-linecap="round"/><circle cx="80" cy="52" r="12" fill="#FFFFFF" stroke="#3F5BF0" stroke-width="7"/>',
     },
     "patient": {
         "general": '<rect x="34" y="10" width="52" height="100" rx="12" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="8"/><path d="M42 60h8l4-10 6 22 5-16 3 4h10" fill="none" stroke="#3F5BF0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 86h24" stroke="#7D91FF" stroke-width="6" stroke-linecap="round"/>',
         "dermatologia": '<rect x="34" y="10" width="52" height="100" rx="12" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="8"/><rect x="42" y="26" width="36" height="36" rx="8" fill="#E9EDFE"/><path d="M52 44c3-5 12-4 12 2 0 5-6 8-10 5-3-2-3-5-2-7z" fill="#3F5BF0"/><path d="M48 80l8 8 16-16" stroke="#7D91FF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
         "estetica": '<ellipse cx="60" cy="50" rx="30" ry="36" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M60 86v20M44 108h32" stroke="#7D91FF" stroke-width="8" stroke-linecap="round"/><path d="M46 34q-8 12-2 26" stroke="#C9D2FF" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M92 12l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#7D91FF"/>',
         "oftalmologia": '<circle cx="36" cy="64" r="20" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><circle cx="84" cy="64" r="20" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="10"/><path d="M56 62q4-6 8 0" stroke="#7D91FF" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M16 56l-8-14M104 56l8-14" stroke="#7D91FF" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="64" r="7" fill="#3F5BF0"/><circle cx="84" cy="64" r="7" fill="#3F5BF0"/>',
+        "pediatria": '<rect x="34" y="10" width="52" height="100" rx="12" fill="#FFFFFF" stroke="#C9D2FF" stroke-width="8"/><path d="M45 70c8-2 13-8 17-16s7-11 13-13" fill="none" stroke="#3F5BF0" stroke-width="5" stroke-linecap="round"/><circle cx="75" cy="41" r="5" fill="#3F5BF0"/><path d="M48 88h24" stroke="#7D91FF" stroke-width="6" stroke-linecap="round"/>',
     },
 }
 ARCH_D0 = '<path d="M8 100 C8 40 30 14 60 14 C90 14 112 40 112 100"'
@@ -489,6 +608,60 @@ SPECS = {
             ("Prepara borradores. La decisión y la firma son del dentista.", "Prepara borradores. La decisión y la firma son de la oftalmóloga."),
         ],
     ),
+    "pediatria": dict(
+        scene=dict(
+            patient=("Pablo S.", "Revisión de los 3 años", ["Sin alergias", "3 años"]),
+            dictado="«Peso catorce kilos doscientos, talla noventa y seis. Otoscopia normal. Tocan triple vírica y varicela…»",
+            entendido=[("Crecimiento", "en su percentil"), ("Otoscopia", "normal"), ("Plan", "2 vacunas hoy")],
+            informe=["Peso 14,2 kg (P48) y talla 96 cm (P50).", "Otoscopia y auscultación normales.", "Triple vírica y varicela, 2.ª dosis. Revisión a los 4 años."],
+            presupuesto="170", fotos="3 pruebas · del caso", widget="Curvas de crecimiento",
+            agents=[("Llamadas", "Llamando a la madre de Hugo…", "Vacuna de mañana confirmada", "#7B5CF0", ICON_PHONE), ("Caso clínico", "Redactando el informe…", "Informe listo para firmar", "#3F5BF0", ICON_DOC), ("Cobros", "Cobrando 70 €…", "70 € cobrados · VeriFactu", "#2E8B57", ICON_CARD)],
+        ),
+        name="Clínica pediátrica", short="Pediatría", adj="pediátrica", acc="#EA580C", soft="#FFEDD5",
+        kicker="COOK A ROBOT PARA CLÍNICAS PEDIÁTRICAS",
+        card_p="Curvas de crecimiento y calendario vacunal en la ficha, casos clínicos por voz y un portal para cada familia, conectados por agentes de IA.",
+        card_metrics=[("P3–P97", "percentil calculado al dictar la medida"), ("32 s", "caso clínico dictado por voz"), ("7", "agentes de IA adicionales")],
+        ws=("Pediatría Olmo", "1 sede · 5 consultas · agentes activos"),
+        hub_p="Peso y talla dictados y colocados en su percentil, el calendario vacunal al día y el crecimiento de cada niño explicado en el portal de la familia.",
+        doc="la pediatra", widget="Curvas de crecimiento", tab="Crecimiento", icon=ICON_GROW,
+        feature=("Curvas de crecimiento", "Peso, talla y perímetro cefálico en su percentil, y las vacunas que tocan."),
+        kpi=("Talla", "96 cm", "P50"),
+        stats=[("Peso", "P48"), ("Vacunas que tocan", "2"), ("Talla", "P50")],
+        legend=("Vacuna que toca en esta revisión", "↑ 9 cm desde la revisión de los 2 años"),
+        dict=("Dictado medida a medida:", "«Peso catorce kilos doscientos, talla noventa y seis»"),
+        widget_light=growth(False), widget_dark=growth(True), photo=pedia_svg,
+        labels={"Frontal": "Curva de crecimiento", "Oclusal": "Otoscopia", "Lateral": "Garganta", "Foto frontal del caso": "Curva de talla", "Oclusal superior": "Otoscopia", "Lateral derecha": "Garganta", "Foto frontal": "Curva de crecimiento", "Oclusal inferior": "Calendario vacunal", "Lateral izquierda": "Piel · exantema", "Radiografía": "Edad ósea", "Antes del tratamiento": "Curva a los 2 años", "Después del tratamiento": "Curva hoy", "Antes": "Curva a los 2 años", "Después": "Curva hoy"},
+        portrait="kid", cobrado="16.870 €", strict=True,
+        # en pediatría el portal lo usa la familia, no el paciente: la barra de progreso cuenta revisiones del niño sano
+        raw=[('<div style="width: 33%; height: 10px; border-radius: 5px; background: #3F5BF0"></div>', '<div style="width: 75%; height: 10px; border-radius: 5px; background: #3F5BF0"></div>')],
+        T=[
+            ("Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Conectados y trabajando con agentes de IA.", "Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada familia. Conectados y trabajando con agentes de IA."),
+            ("150 €", "70 €"), ("60 €", "55 €"),
+            ("Cuota ortodoncia", "Revisión 3 años"), ("Limpieza", "Vacuna varicela"), ("Fase 2 · ortodoncia", "Plan de salud infantil"),
+            ("Lo que firma el dentista en la clínica llega solo al portal del paciente. Sin volver a teclear nada.", "Lo que firma la pediatra en la clínica llega solo al portal de la familia. Sin volver a teclear nada."),
+            ("El dentista habla y hace fotos. La IA prepara el informe y el presupuesto.", "La pediatra habla y adjunta las pruebas. La IA prepara el informe y el plan."),
+            ("Portal del paciente", "Portal de la familia", 3), ("03 · PACIENTE", "03 · FAMILIA", 2),
+            ("Citas, su estudio, presupuesto, pagos y mensajes, desde el móvil.", "Citas, vacunas, curvas de crecimiento, pagos y mensajes, desde el móvil."),
+            ("Ficha, alertas médicas, fotos y radiografías en una sola vista.", "Ficha, alergias, curvas de crecimiento y vacunas en una sola vista."),
+            ("Ortodoncia infantil · revisión 6 de 18", "Asma infantil · control 2 de 4"), ("Brackets", "Asma"),
+            ("Cambio de arco. Encía algo inflamada en el 4.2.", "Sin crisis desde septiembre. Mantiene el inhalador."), ("Fotos", "Pruebas"), ("6 fotos intraorales, clasificadas por zona.", "Espirometría y pruebas de alergia. Ácaros, positivo."),
+            ("Colocación", "Primera visita"), ("Brackets superiores e inferiores.", "Diagnóstico de asma. Pauta y plan para casa y el colegio."),
+            ("El dentista habla y hace fotos durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.", "La pediatra habla y adjunta las pruebas durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma."),
+            ("Hoy · Gabinete 1", "Hoy · Consulta 1"), ("09:30 · Ortodoncia infantil", "09:30 · Control de asma"), ("10:15 · Brackets", "10:15 · Revisión 3 años"), ("12:00 · Sellados", "12:00 · Vacunación"),
+            ("Pablo S. · Brackets", "Pablo S. · Revisión 3 años", 2),
+            ("«…cambio de arco, ", "«…peso catorce kilos doscientos, "), ("encía inflamada en el 4.2", "talla noventa y seis centímetros"), (", reforzar higiene…»", ", otoscopia normal…»"),
+            ("6 fotos · 1 dictado", "6 pruebas · 1 dictado"), ("Fotos clasificadas por zona", "Pruebas unidas al caso"), ("3 · Fotos", "3 · Pruebas"),
+            ("CASO CLÍNICO · FOTOS", "CASO CLÍNICO · PRUEBAS"), (" Clasificadas por zona y unidas al caso", " Clasificadas por tipo y unidas al caso"),
+            ("Encía inflamada en el 4.2", "Peso 14,2 kg · talla 96 cm"), ("→ Periodontograma", "→ Crecimiento"), ("Cambio de arco 0.016 NiTi", "Triple vírica y varicela, 2.ª dosis"), ("Reforzar higiene en casa", "Menos de una hora de pantallas al día"), ("Próxima revisión en 6 semanas", "Próxima revisión a los 4 años"),
+            ("La clínica en su bolsillo. Un paciente que entiende su tratamiento lo acepta antes y vuelve.", "La clínica en el bolsillo de la familia. Unos padres que ven cómo crece su hijo no se saltan una revisión."),
+            ("Entiende su caso", "Sigue cómo crece"), ("Su estudio con fotos, un vídeo de la doctora y las fases.", "Sus curvas de crecimiento, sus vacunas y un vídeo de la pediatra."),
+            ("Hola, Pablo", "Hola, Laura"), ("Tu tratamiento", "Pablo · 3 años"), ("Antes", "A los 2 años"), ("Objetivo", "Hoy"),
+            ("Revisión 6 de 18", "Revisión 9 de 12"),
+            ("De fotos, radiografías y dictado salen el informe, el plan y el presupuesto.", "De medidas, pruebas y dictado salen el informe, el plan y las vacunas que tocan."),
+            ("Llama para confirmar citas, recordar revisiones y llenar los huecos con la lista de espera.", "Llama para confirmar citas, recordar vacunas y revisiones, y llenar los huecos con la lista de espera."),
+            ("Prepara borradores. La decisión y la firma son del dentista.", "Prepara borradores. La decisión y la firma son de la pediatra."),
+        ],
+    ),
 }
 
 
@@ -567,53 +740,82 @@ def scene_css():
 
 
 def swap(a, b, t, style=""):
-    """Un texto que cambia en el segundo t: a desaparece, b aparece encima."""
-    return (f'<span style="position: relative; display: block; {style}"><span class="sa {tcls(t)}" style="display: block">{a}</span>'
-            f'<span class="sb {tcls(t)}" style="position: absolute; left: 0; top: 0; right: 0; display: block; opacity: 0">{b}</span></span>')
+    """Un texto que cambia en el segundo t: a desaparece, b aparece en su sitio.
+
+    Los dos ocupan la misma celda de una rejilla, así el hueco mide lo que el más largo y el
+    que aparece nunca pisa lo que tiene debajo (antes b iba en absoluto y, si ocupaba una línea
+    más que a, se montaba sobre el agente siguiente).
+    """
+    return (f'<span style="display: grid; justify-items: start; {style}"><span class="sa {tcls(t)}" style="grid-area: 1 / 1; min-width: 0">{a}</span>'
+            f'<span class="sb {tcls(t)}" style="grid-area: 1 / 1; min-width: 0; opacity: 0">{b}</span></span>')
 
 
 def scene_main(sp, slug):
+    """La consulta en directo, de arriba abajo: paciente → dictado y lo que la IA entiende →
+    el widget de la especialidad a todo el ancho → pruebas, presupuesto e informe.
+
+    El widget va en su propia fila: en media columna (unos 180 px) las tablas de constantes y
+    de refracción no cabían y las cifras se montaban unas sobre otras. Las filas de dos
+    columnas son flex con salto de línea (`.sc-row` / `.sc-col`), así en móvil se apilan solas.
+    """
     sc = sp["scene"]
     name, psub, tags = sc["patient"]
-    tags_html = "".join(f'<span style="font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: #EEF0FA; color: #3F5BF0; white-space: nowrap">{t}</span>' for t in tags)
+    tags_html = "".join(f'<span style="font-size: 9.5px; font-weight: 700; padding: 3px 6px; border-radius: 6px; background: #EEF0FA; color: #3F5BF0; white-space: nowrap">{t}</span>' for t in tags)
     wave = "".join(f'<i style="--d: {i * 0.07:.2f}s; --h: {h}px"></i>' for i, h in enumerate([8, 14, 20, 12, 22, 16, 9, 18, 24, 13, 19, 10, 15, 21, 11, 17, 9, 14]))
     fotos = "".join(f'<div class="k {tcls(t)}" style="flex: 1; min-width: 0; aspect-ratio: 1; border-radius: 10px; overflow: hidden; border: 1px solid #E6E7EE">{f.replace(chr(10), "")}</div>' for f, t in zip(FOTOS, [2, 2.5, 3]))
-    ent = "".join(f'<div class="k {tcls(t)}" style="display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 8px; background: #EEF0FA"><span style="width: 16px; height: 16px; flex: none; border-radius: 8px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(ICON_CHECK, size=10)}</span><p style="margin: 0; font-size: 11px; color: #121833; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"><b>{a}</b> · {b}</p></div>' for (a, b), t in zip(sc["entendido"], [3.5, 4.5, 5.5]))
-    lines = "".join(f'<p class="k {tcls(t)}" style="margin: 0; font-size: 11px; line-height: 1.4; color: #545B78">{l}</p>' for l, t in zip(sc["informe"], [6, 7, 8]))
+    ent = "".join(f'<div class="k {tcls(t)}" style="display: flex; align-items: flex-start; gap: 7px; padding: 6px 8px; border-radius: 9px; background: #EEF0FA"><span style="width: 16px; height: 16px; flex: none; border-radius: 8px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(ICON_CHECK, size=10)}</span><p style="margin: 0; min-width: 0; font-size: 11px; line-height: 1.45; color: #121833"><b>{a}</b> · {b}</p></div>' for (a, b), t in zip(sc["entendido"], [3.5, 4.5, 5.5]))
+    lines = "".join(f'<p class="k {tcls(t)}" style="margin: 0; font-size: 11px; line-height: 1.45; color: #545B78">{l}</p>' for l, t in zip(sc["informe"], [6, 7, 8]))
     widget = _light(PERIO).replace("#EEF0FA", "#FFFFFF") if slug == "dental" else sp["widget_light"]
-    btn_a = f'<span style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 9px; background: #3F5BF0; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">Enviar al portal {ico(ICON_ARROW, size=12)}</span>'
-    btn_b = f'<span style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 9px; background: #2E8B57; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">{ico(ICON_CHECK, size=12)} Enviado · lo ha visto</span>'
-    card = "background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px"
-    label = "margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; color: #3F5BF0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"
+    wtitle = sc.get("wtitle") or f'{sc["widget"].upper()} · {name.upper()}'
+    btn_a = f'<span style="display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 10px; border-radius: 9px; background: #3F5BF0; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">Enviar al portal {ico(ICON_ARROW, size=12)}</span>'
+    btn_b = f'<span style="display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 10px; border-radius: 9px; background: #2E8B57; color: #FFFFFF; font-size: 11px; font-weight: 700; white-space: nowrap">{ico(ICON_CHECK, size=12)} Enviado · lo ha visto</span>'
+    card = "background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 9px"
+    label = "margin: 0; min-width: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; line-height: 1.35; color: #3F5BF0"
+    head = "display: flex; align-items: center; gap: 8px; min-width: 0"
+
+    def badge(icon, bg):
+        return f'<span style="width: 22px; height: 22px; flex: none; border-radius: 7px; background: {bg}; display: flex; align-items: center; justify-content: center">{ico(icon, size=12)}</span>'
+
+    dictado = f'style="margin: 0; grid-area: 1 / 1; font-size: 11.5px; line-height: 1.5; color: #121833"'
     return (
-        '<div class="lv" style="display: flex; flex-direction: column; gap: 9px; flex: 1; min-width: 0">'
-        '<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">'
+        '<div class="lv" style="display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 0">'
+        # cabecera
+        '<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap">'
         '<p style="margin: 0; font-size: 17px; font-weight: 700; color: #121833; white-space: nowrap">Consulta en directo</p>'
         '<p style="margin: 0; display: flex; align-items: center; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #FDECEC; color: #E5484D; white-space: nowrap"><i class="rec"></i>Grabando <span class="tick" style="margin-left: 4px; font-variant-numeric: tabular-nums">02:17</span></p></div>'
-        f'<div class="k t05" style="{card}; flex-direction: row; align-items: center; gap: 10px; padding: 9px 12px"><div style="width: 32px; height: 32px; flex: none; border-radius: 16px; background: #7B5CF0; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">PS</div><div style="min-width: 0; flex: 1"><p style="margin: 0; font-size: 13px; font-weight: 700; color: #121833; white-space: nowrap">{name}</p><p style="margin: 0; font-size: 11px; color: #545B78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{psub}</p></div><div style="display: flex; gap: 5px; flex: none">{tags_html}</div></div>'
-        '<div style="display: flex; gap: 9px; align-items: stretch">'
-        f'<div class="k t1" style="flex: 1 1 0; min-width: 0; background: #EEF0FA; border: 1px solid #C9D2FF; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; flex: none; border-radius: 8px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(ICON_MIC, size=13)}</span><p style="{label}">DICTADO POR VOZ</p></div><div class="wv" style="display: flex; align-items: center; gap: 3px; height: 26px">{wave}</div><p class="typer" style="margin: 0; font-size: 11.5px; line-height: 1.45; color: #121833; flex: 1">{sc["dictado"]}</p></div>'
-        f'<div class="k t2" style="flex: 1.15 1 0; min-width: 0; {card}"><div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><p style="{label}">LA IA ENTIENDE</p><span style="width: 20px; height: 20px; flex: none; border-radius: 6px; background: #3F5BF0; display: flex; align-items: center; justify-content: center">{ico(sp.get("icon", ICON_TOOTH), size=12)}</span></div><div style="background: #EEF0FA; border-radius: 10px; padding: 7px; display: flex; flex-direction: column; gap: 7px; overflow: hidden">{widget}</div><div style="display: flex; flex-direction: column; gap: 4px">{ent}</div></div>'
+        # paciente
+        f'<div class="k t05" style="{card}; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 9px 12px"><div style="width: 32px; height: 32px; flex: none; border-radius: 16px; background: #7B5CF0; color: #FFFFFF; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">PS</div><div style="min-width: 0; flex: 1 1 90px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: #121833; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{name}</p><p style="margin: 0; font-size: 11px; color: #545B78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{psub}</p></div><div style="display: flex; gap: 4px; flex-wrap: wrap; min-width: 0">{tags_html}</div></div>'
+        # 1 · dictado → lo que la IA entiende
+        '<div class="sc-row">'
+        f'<div class="sc-col k t1" style="flex-grow: 1; background: #EEF0FA; border: 1px solid #C9D2FF; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 9px"><div style="{head}">{badge(ICON_MIC, "#3F5BF0")}<p style="{label}">DICTADO POR VOZ</p></div><div class="wv" style="display: flex; align-items: center; gap: 3px; height: 22px; overflow: hidden">{wave}</div>'
+        # el texto entero, invisible, reserva el alto: el dictado se escribe encima sin mover lo de abajo
+        f'<div style="display: grid"><p class="typer-g" aria-hidden="true" {dictado[:-1]}; visibility: hidden">{sc["dictado"]}</p><p class="typer" {dictado}>{sc["dictado"]}</p></div></div>'
+        f'<div class="sc-col k t2" style="flex-grow: 1.25; {card}"><div style="{head}">{badge(ICON_SPARK, "#7B5CF0")}<p style="{label}">LA IA ENTIENDE</p></div><div style="display: flex; flex-direction: column; gap: 6px">{ent}</div></div>'
         '</div>'
-        '<div style="display: flex; gap: 9px; align-items: stretch">'
-        f'<div class="k t15" style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><p style="{label}">{sc["fotos"].upper()}</p><div style="display: flex; gap: 6px">{fotos}</div>'
-        f'<div class="k t9" style="margin-top: auto; {card}; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px"><p style="margin: 0; font-size: 11px; color: #545B78; white-space: nowrap">Presupuesto</p><b style="font-size: 16px; color: #121833; font-variant-numeric: tabular-nums; white-space: nowrap"><span class="cnt" data-v="{sc["presupuesto"]}">{sc["presupuesto"]}</span> €</b></div></div>'
-        f'<div class="k t55" style="flex: 1.15 1 0; min-width: 0; {card}"><div style="display: flex; align-items: center; gap: 8px"><span style="width: 20px; height: 20px; flex: none; border-radius: 6px; background: #121833; display: flex; align-items: center; justify-content: center">{ico(ICON_SPARK, size=11)}</span><p style="{label}">INFORME · BORRADOR IA</p></div>{lines}'
-        f'<div class="k t10" style="margin-top: auto; padding-top: 8px; border-top: 1px solid #E6E7EE">{swap(btn_a, btn_b, 11)}</div></div>'
+        # 2 · el widget de la especialidad, a todo el ancho
+        f'<div class="k t4" style="{card}"><div style="{head}">{badge(sp.get("icon", ICON_TOOTH), "#3F5BF0")}<p style="{label}">{wtitle}</p></div><div class="sc-w" style="background: #EEF0FA; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0">{widget}</div></div>'
+        # 3 · informe a todo el ancho
+        f'<div class="k t55" style="{card}"><div style="{head}">{badge(ICON_SPARK, "#121833")}<p style="{label}">INFORME · BORRADOR IA</p></div><div style="display: flex; flex-direction: column; gap: 4px">{lines}</div></div>'
+        # 4 · pruebas | presupuesto y envío al portal
+        '<div class="sc-row">'
+        f'<div class="sc-col k t15" style="flex-grow: 1.25; {card}"><p style="{label}">{sc["fotos"].upper()}</p><div style="display: flex; gap: 6px">{fotos}</div></div>'
+        f'<div class="sc-col k t9" style="{card}; justify-content: space-between"><div style="min-width: 0"><p style="margin: 0 0 2px; font-size: 11px; line-height: 1.3; color: #545B78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Presupuesto</p><b style="display: block; font-size: 22px; line-height: 1.15; color: #121833; font-variant-numeric: tabular-nums; white-space: nowrap"><span class="cnt" data-v="{sc["presupuesto"]}">{sc["presupuesto"]}</span> €</b></div>'
+        f'<div class="k t10">{swap(btn_a, btn_b, 11, "justify-items: stretch")}</div></div>'
         '</div></div>'
     )
 
 
 def scene_agents(sp):
+    """Los agentes trabajando: columna a la derecha en escritorio, franja debajo en móvil (`.cl-ag`)."""
     rows = []
     for (label, working, done, color, icon), t in zip(sp["scene"]["agents"], [5, 8.5, 10]):
         rows.append(
-            f'<div style="display: flex; gap: 10px; align-items: flex-start"><span style="position: relative; width: 26px; height: 26px; flex: none; margin-top: 2px"><span class="sa {tcls(t)} spin" style="position: absolute; inset: -4px; border-radius: 50%; border: 2px dashed {color}; opacity: .85"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: {color}; display: flex; align-items: center; justify-content: center">{ico(icon, size=13)}</span></span>'
-            f'<div style="min-width: 0; flex: 1"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; color: #3F5BF0">{label.upper()}</p>'
-            + swap(f'<span style="font-size: 11px; line-height: 1.35; color: #545B78">{working}</span>', f'<span style="font-size: 11px; line-height: 1.35; color: #121833; font-weight: 600">{done}</span>', t, "margin-top: 2px")
+            f'<div style="display: flex; gap: 8px; align-items: flex-start; min-width: 0; padding-top: 12px; border-top: 1px solid #EEF0F6"><span style="position: relative; width: 24px; height: 24px; flex: none; margin: 3px 2px 0 4px"><span class="sa {tcls(t)} spin" style="position: absolute; inset: -4px; border-radius: 50%; border: 2px dashed {color}; opacity: .85"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: {color}; display: flex; align-items: center; justify-content: center">{ico(icon, size=12)}</span></span>'
+            f'<div style="min-width: 0; flex: 1"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1px; color: #3F5BF0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{label.upper()}</p>'
+            + swap(f'<span style="font-size: 11px; line-height: 1.4; color: #545B78">{working}</span>', f'<span style="font-size: 11px; line-height: 1.4; color: #121833; font-weight: 600">{done}</span>', t, "margin-top: 2px")
             + '</div></div>')
-    return ('<div style="flex: 0 0 152px; min-width: 0; background: #FFFFFF; border-left: 1px solid #E6E7EE; padding: 18px 12px; display: flex; flex-direction: column; gap: 14px">'
-            f'<div style="display: flex; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; border-radius: 12px; background: #3F5BF0; box-shadow: 0 0 0 4px rgba(63,91,240,.18); display: flex; align-items: center; justify-content: center">{ico(ICON_SPARK, size=13)}</span><p style="margin: 0; font-size: 13px; font-weight: 700; color: #121833">Agentes</p><span style="margin-left: auto; display: flex; align-items: center; font-size: 10px; font-weight: 700; color: #2E8B57; white-space: nowrap"><i class="rec" style="background: #2E8B57"></i>activos</span></div>'
+    return ('<div class="cl-ag" style="flex: 0 0 168px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-left: 1px solid #E6E7EE; padding: 20px 10px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px 16px; align-content: start">'
+            f'<div style="grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; padding-left: 4px"><span style="width: 24px; height: 24px; flex: none; border-radius: 12px; background: #3F5BF0; box-shadow: 0 0 0 4px rgba(63,91,240,.18); display: flex; align-items: center; justify-content: center">{ico(ICON_SPARK, size=13)}</span><div style="min-width: 0"><p style="margin: 0; font-size: 13px; font-weight: 700; line-height: 1.25; color: #121833">Agentes</p><p style="margin: 0; display: flex; align-items: center; font-size: 10px; font-weight: 700; line-height: 1.25; color: #2E8B57; white-space: nowrap"><i class="rec" style="background: #2E8B57; width: 6px; height: 6px; margin-right: 5px"></i>activos</p></div></div>'
             + "".join(rows) + '</div>')
 
 
@@ -645,8 +847,12 @@ def build(slug, base):
         n = item[2] if len(item) > 2 else 1
         c = h.count(">" + old + "<")
         if c == 0:
+            if sp.get("strict"):  # las fichas nuevas no arrastran textos del mock antiguo: si falta uno, es un error
+                raise SystemExit(f"{slug}: el texto {old!r} no está en la plantilla")
             continue  # vivía en el mock antiguo del hero
         h = rep(h, old, new, min(n, c))
+    for old, new in sp.get("raw", []):
+        h = raw(h, old, new)
     h = raw(h, ">18.420 €<", f'><span class="cnt">{sp["cobrado"].replace(" €", "")}</span> €<')
     # --- widget propio: tarjeta grande + diapositiva 2 + pestaña + icono del rail + bullet
     a = h.index('<div style="background: #FFFFFF; border: 1px solid #E6E7EE; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 18px 50px rgba(30,40,90,.07); "><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #3F5BF0">PERIODONTOGRAMA · PABLO S.</p>')
@@ -703,7 +909,7 @@ def hub(tpl):
     cards = "\n".join(card(s, tpl) for s in ORDER)
     return ('<div class="landing" id="l-clinicas" hidden>\n  <div class="wrap">\n    <a class="back" href="/#casos">← Volver</a>\n    <header class="ahero">\n      <div class="kicker"><i></i>Clínicas</div>\n      <h1>Tu clínica, con agentes de IA.</h1>\n'
             '      <p class="lead">Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Cada especialidad tiene su landing con las pantallas de esa consulta: entra en la tuya.</p>\n'
-            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b><b>Medicina general</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n  </div>\n</div>\n")
+            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b><b>Medicina general</b><b>Pediatría</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n  </div>\n</div>\n")
 
 
 # ----------------------------------------------------------------------------- microinteracciones (una vez)
@@ -737,7 +943,18 @@ MI_RAW = r"""<style>
 [id^="l-clinicas-"] .spin{animation:clspin 2.6s linear infinite}
 @keyframes clspin{to{transform:rotate(360deg)}}
 /*SCENE_CSS*/
-@media (prefers-reduced-motion:reduce){[id^="l-clinicas-"] .rv{opacity:1;transform:none;transition:none}[id^="l-clinicas-"] .float,[id^="l-clinicas-"] .rec,[id^="l-clinicas-"] .grow,[id^="l-clinicas-"] .typer::after,[id^="l-clinicas-"] .wv i,[id^="l-clinicas-"] .spin{animation:none}[id^="l-clinicas-"] .lv .k{animation:none!important;opacity:1!important;transform:none!important}[id^="l-clinicas-"] .lv .sa{display:none!important}[id^="l-clinicas-"] .lv .sb{animation:none!important;opacity:1!important;position:static!important}}
+[id^="l-clinicas-"] .sc-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+[id^="l-clinicas-"] .sc-col{flex:1 1 150px;min-width:0;box-sizing:border-box}
+[id^="l-clinicas-"] .sc-w p,[id^="l-clinicas-"] .sc-w span{min-width:0}
+[id^="l-clinicas-"] .sc-w>svg{max-width:310px!important}
+[id^="l-clinicas-"] .typer-g::after{content:"";display:inline-block;width:2px;margin-left:2px}
+@media (max-width:720px){
+[id^="l-clinicas-"] .cl-side{display:none!important}
+[id^="l-clinicas-"] .cl-main{flex-basis:100%!important;padding:16px 14px!important}
+[id^="l-clinicas-"] .cl-ag{flex:1 1 100%!important;border-left:0!important;border-top:1px solid #E6E7EE;padding:14px 14px 18px!important}
+[id^="l-clinicas-"] .sc-col{flex-basis:170px}
+}
+@media (prefers-reduced-motion:reduce){[id^="l-clinicas-"] .rv{opacity:1;transform:none;transition:none}[id^="l-clinicas-"] .float,[id^="l-clinicas-"] .rec,[id^="l-clinicas-"] .grow,[id^="l-clinicas-"] .typer::after,[id^="l-clinicas-"] .wv i,[id^="l-clinicas-"] .spin{animation:none}[id^="l-clinicas-"] .lv .k{animation:none!important;opacity:1!important;transform:none!important}[id^="l-clinicas-"] .lv .sa{display:none!important}[id^="l-clinicas-"] .lv .sb{animation:none!important;opacity:1!important}}
 </style>
 <script>
 (function(){

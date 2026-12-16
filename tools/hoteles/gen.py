@@ -205,7 +205,7 @@ def reviews(dark, big=False):
     fs = "12px" if big else "10px"
     out = "".join(
         f'<div style="display: flex; align-items: center; gap: 8px; padding: {"8px 10px" if big else "5px 8px"}; border-radius: 10px; background: {p["fill"]}; border: 1px solid {p["line"]}">'
-        f'<p style="margin: 0; font-size: {fs}; font-weight: 800; color: {p["ink"]}; flex: none; width: {"74px" if big else "54px"}">{s}</p><p style="margin: 0; font-size: {fs}; font-weight: 700; color: {p["ink"]}; flex: none">{n}</p>'
+        f'<p style="margin: 0; font-size: {fs}; font-weight: 800; color: {p["ink"]}; flex: none; width: {"74px" if big else "64px"}">{s}</p><p style="margin: 0; font-size: {fs}; font-weight: 700; color: {p["ink"]}; flex: none">{n}</p>'
         f'<p style="margin: 0; font-size: {fs}; color: {p["sub"]}; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{t}</p>'
         f'<span style="font-size: {"10px" if big else "8px"}; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: {c}; color: #FFFFFF; flex: none">{st}</span></div>' for s, n, t, st, c in rows)
     hdr = f'<p style="margin: 0; font-size: 12px; font-weight: 700; color: {p["sub"]}">Noviembre · 43 reseñas · nota media 8,7</p>' if big else ""
@@ -220,7 +220,7 @@ def kpis(dark, big=False):
     ch = [("Directa", 34, "#3F5BF0"), ("Booking", 19, "#7B5CF0"), ("Expedia", 17, "#C9D2FF"), ("Agencias", 22, "#E5A33F")]
     bars = "".join(f'<div style="display: grid; grid-template-columns: {"70px" if big else "52px"} 1fr 36px; align-items: center; gap: 8px"><p style="margin: 0; font-size: {fs[0]}; font-weight: 700; color: {p["ink"]}">{l}</p><div style="height: {"10px" if big else "7px"}; border-radius: 5px; background: {p["fill"]}; border: 1px solid {p["line"]}; overflow: hidden"><i style="display: block; height: 100%; width: {w*2.6}%; background: {c}"></i></div><p style="margin: 0; font-size: {fs[0]}; font-weight: 800; color: {p["ink"]}; text-align: right">{w} %</p></div>' for l, w, c in ch)
     hdr = f'<p style="margin: 0; font-size: 12px; font-weight: 700; color: {p["sub"]}">Noviembre · frente a noviembre de 2025 · margen por canal</p>' if big else ""
-    return f'{hdr}<div style="display: flex; gap: {"8px" if big else "5px"}">{out}</div><div style="display: flex; flex-direction: column; gap: {"6px" if big else "4px"}">{bars}</div>'
+    return f'{hdr}<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp({"112px, calc((472px - 100%) * 999)" if big else "76px, calc((319px - 100%) * 999)"}, 45%), 1fr)); gap: {"8px" if big else "5px"}">{out}</div><div style="display: flex; flex-direction: column; gap: {"6px" if big else "4px"}">{bars}</div>'
 
 
 # ----------------------------------------------------------------------------- sellos (88px, 120×120)
@@ -548,7 +548,7 @@ def build(slug, base):
     sp = SPECS[slug]
     sc = sp["scene"]
     cg.FOTOS = [svg_tag(l, "width: 100%; aspect-ratio: 1; border-radius: 8px; overflow: hidden; display: block; flex: none") + f() + "</svg>" for l, f in HERO_FOTOS[slug]]
-    spec = dict(scene=dict(sc, widget=sp["widget"]), icon=sp["icon"], widget_light=sp["wfn"](False), widget=sp["widget"], stats=sp["stats"], legend=sp["legend"], dict=sp["dict"])
+    spec = dict(scene=dict(sc, widget=sp["widget"], wtitle=sp["wtitle"]), icon=sp["icon"], widget_light=sp["wfn"](False), widget=sp["widget"], stats=sp["stats"], legend=sp["legend"], dict=sp["dict"])
     scene = cg.scene_main(spec, slug)
     scene = raw(scene, "Consulta en directo", sc["title"])
     scene = raw(scene, "DICTADO POR VOZ", sc["mic"])

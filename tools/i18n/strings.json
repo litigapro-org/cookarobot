@@ -670,6 +670,21 @@
 "f": "index.html"
 },
 {
+"t": "96 cm",
+"k": "svg",
+"f": "index.html"
+},
+{
+"t": "TALLA · CM",
+"k": "svg",
+"f": "index.html"
+},
+{
+"t": "4 años",
+"k": "svg",
+"f": "index.html"
+},
+{
 "t": "PMS",
 "k": "svg",
 "f": "index.html"
@@ -1765,7 +1780,7 @@
 "f": "index.html"
 },
 {
-"t": "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel donde los agentes ya trabajan en producción. Entra en el tuyo.",
+"t": "Ocho sectores, seis especialidades de clínica y cuatro casos de uso de hotel donde los agentes ya trabajan en producción. Entra en el tuyo.",
 "k": "text",
 "f": "index.html"
 },
@@ -1801,16 +1816,6 @@
 },
 {
 "t": "Casos · fases",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Despacho de reclamaciones",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "142.500 casos · agentes activos",
 "k": "text",
 "f": "index.html"
 },
@@ -1855,7 +1860,7 @@
 "f": "index.html"
 },
 {
-"t": "Cada deudor recorre el mismo camino sin ruptura: se reclama por las buenas y, si no paga, se le demanda. Los agentes trabajan la cartera.",
+"t": "Buscar deudor…",
 "k": "text",
 "f": "index.html"
 },
@@ -1865,7 +1870,12 @@
 "f": "index.html"
 },
 {
-"t": "Ver 4.419 pendientes",
+"t": "Deuda en gestión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "cobrados",
 "k": "text",
 "f": "index.html"
 },
@@ -1880,17 +1890,12 @@
 "f": "index.html"
 },
 {
-"t": "cobrados · 15.659 casos",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "para una persona",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Recopilación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "casos",
 "k": "text",
 "f": "index.html"
 },
@@ -1910,37 +1915,17 @@
 "f": "index.html"
 },
 {
-"t": "Cartera",
+"t": "Necesitan a alguien",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Fase",
+"t": "RT",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Deuda",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Dónde está",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Estado",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Rosa T. · Valencia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Endesa",
+"t": "D500000 · Valencia",
 "k": "text",
 "f": "index.html"
 },
@@ -1955,7 +1940,12 @@
 "f": "index.html"
 },
 {
-"t": "Pedro S. · Málaga",
+"t": "PS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "D500001 · Málaga",
 "k": "text",
 "f": "index.html"
 },
@@ -1965,22 +1955,17 @@
 "f": "index.html"
 },
 {
-"t": "Diego V. · Palma",
+"t": "MH",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "paso 8 de 9 · burofax",
+"t": "Marcos H.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Marcos H. · Sevilla",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Iberdrola",
+"t": "D500003 · Sevilla",
 "k": "text",
 "f": "index.html"
 },
@@ -1995,12 +1980,17 @@
 "f": "index.html"
 },
 {
-"t": "Nuria C. · Bilbao",
+"t": "NC",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Vulnerable",
+"t": "Nuria C.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "D500004 · Bilbao",
 "k": "text",
 "f": "index.html"
 },
@@ -2156,6 +2146,11 @@
 },
 {
 "t": "Causa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Estado",
 "k": "text",
 "f": "index.html"
 },
@@ -2765,6 +2760,36 @@
 "f": "index.html"
 },
 {
+"t": "Pediatría Olmo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "1 sede · 5 consultas · agentes activos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Clínicas · Pediatría",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Clínica pediátrica",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Curvas de crecimiento y calendario vacunal en la ficha, casos clínicos por voz y un portal para cada familia, conectados por agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "percentil calculado al dictar la medida",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Panel de operaciones",
 "k": "text",
 "f": "index.html"
@@ -3130,6 +3155,11 @@
 "f": "index.html"
 },
 {
+"t": "Despacho de reclamaciones",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "agentes activos · 4.120 docs hoy",
 "k": "text",
 "f": "index.html"
@@ -3415,7 +3445,7 @@
 "f": "index.html"
 },
 {
-"t": "Ocho sectores, cinco especialidades de clínica y cuatro casos de uso de hotel con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.",
+"t": "Ocho sectores, seis especialidades de clínica y cuatro casos de uso de hotel con agentes en producción. Cada uno tiene su landing con pantallas reales, el pipeline de agentes, los resultados y un piloto de 4 semanas medido. Entra en el tuyo.",
 "k": "text",
 "f": "index.html"
 },
@@ -6020,11 +6050,6 @@
 "f": "index.html"
 },
 {
-"t": "La IA prepara recursos, escritos y demandas; el abogado los revisa en lotes y firma. Urgencias por plazo, siempre arriba.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Ver lotes",
 "k": "text",
 "f": "index.html"
@@ -6051,21 +6076,6 @@
 },
 {
 "t": "en bandeja",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Escrito",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Plazo",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Preparado",
 "k": "text",
 "f": "index.html"
 },
@@ -6150,11 +6160,6 @@
 "f": "index.html"
 },
 {
-"t": "Chat, WhatsApp y email. El agente propone, negocia y cierra; solo escala lo que de verdad lo necesita.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Escuchar llamadas",
 "k": "text",
 "f": "index.html"
@@ -6185,32 +6190,7 @@
 "f": "index.html"
 },
 {
-"t": "EXP-25201 · WhatsApp",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Entiendo. ¿Te encaja en 6 cuotas de 713 €? La primera el 5 de noviembre.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Perfecto. Te envío el acuerdo por este chat y el recibo de cada cuota. Gracias.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Acuerdo registrado · plan 6 × 713 € · expediente actualizado",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Hoy",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Último mensaje",
 "k": "text",
 "f": "index.html"
 },
@@ -6230,12 +6210,22 @@
 "f": "index.html"
 },
 {
+"t": "EP",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Elena P.",
 "k": "text",
 "f": "index.html"
 },
 {
 "t": "Pago confirmado por Bizum",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "IG",
 "k": "text",
 "f": "index.html"
 },
@@ -6250,11 +6240,6 @@
 "f": "index.html"
 },
 {
-"t": "Marcos H.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Llamada IA",
 "k": "text",
 "f": "index.html"
@@ -6265,12 +6250,22 @@
 "f": "index.html"
 },
 {
-"t": "Lucía F.",
+"t": "EXP-25201 · WhatsApp",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Disputa importe",
+"t": "Entiendo. ¿Te encaja en 6 cuotas de 713 €? La primera el 5 de noviembre.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Perfecto. Te envío el acuerdo por este chat y el recibo de cada cuota. Gracias.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Acuerdo registrado · plan 6 × 713 € · expediente actualizado",
 "k": "text",
 "f": "index.html"
 },
@@ -6305,11 +6300,6 @@
 "f": "index.html"
 },
 {
-"t": "La IA lee cada expediente con todos sus documentos, en cuatro capas. Una persona solo entra en grupo: dudas por patrón, decisiones por regla.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Explorar",
 "k": "text",
 "f": "index.html"
@@ -6326,16 +6316,6 @@
 },
 {
 "t": "aptos para demanda en lote",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "en 43 grupos para una persona",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Resultado por patrón",
 "k": "text",
 "f": "index.html"
 },
@@ -6361,11 +6341,6 @@
 },
 {
 "t": "Inconsistencia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Lógicas aplicadas · ejemplos",
 "k": "text",
 "f": "index.html"
 },
@@ -6420,11 +6395,6 @@
 "f": "index.html"
 },
 {
-"t": "Cada notificación entra, se lee y se asigna al abogado o al procurador con su plazo calculado.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Subir notificación",
 "k": "text",
 "f": "index.html"
@@ -6455,11 +6425,6 @@
 "f": "index.html"
 },
 {
-"t": "Asignado",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Sentencia",
 "k": "text",
 "f": "index.html"
@@ -6475,12 +6440,17 @@
 "f": "index.html"
 },
 {
-"t": "20 días",
+"t": "JP",
 "k": "text",
 "f": "index.html"
 },
 {
 "t": "Jorge Pérez",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "20 días",
 "k": "text",
 "f": "index.html"
 },
@@ -6500,12 +6470,17 @@
 "f": "index.html"
 },
 {
-"t": "10 días",
+"t": "AR",
 "k": "text",
 "f": "index.html"
 },
 {
 "t": "Ana Ruiz",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "10 días",
 "k": "text",
 "f": "index.html"
 },
@@ -6521,6 +6496,11 @@
 },
 {
 "t": "1ª Inst. nº 8 · Madrid",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "SM",
 "k": "text",
 "f": "index.html"
 },
@@ -6560,12 +6540,17 @@
 "f": "index.html"
 },
 {
-"t": "8 días",
+"t": "IS",
 "k": "text",
 "f": "index.html"
 },
 {
 "t": "Iñigo Sáez",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "8 días",
 "k": "text",
 "f": "index.html"
 },
@@ -6625,22 +6610,7 @@
 "f": "index.html"
 },
 {
-"t": "necesitan a alguien",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Método",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Antes",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Conciliación",
+"t": "Endesa",
 "k": "text",
 "f": "index.html"
 },
@@ -6650,7 +6620,7 @@
 "f": "index.html"
 },
 {
-"t": "Nuria C.",
+"t": "DV",
 "k": "text",
 "f": "index.html"
 },
@@ -6660,7 +6630,17 @@
 "f": "index.html"
 },
 {
+"t": "AM",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Antonio M.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Iberdrola",
 "k": "text",
 "f": "index.html"
 },
@@ -6676,6 +6656,11 @@
 },
 {
 "t": "De la cartera al cobro: amistosa → prejudicial → judicial",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cartera",
 "k": "text",
 "f": "index.html"
 },
@@ -6786,6 +6771,11 @@
 },
 {
 "t": "Demanda, carta o escrito generado desde tu plantilla, listo para firmar.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Escrito",
 "k": "text",
 "f": "index.html"
 },
@@ -8025,6 +8015,11 @@
 "f": "index.html"
 },
 {
+"t": "Pediatría",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "← Todas las clínicas",
 "k": "text",
 "f": "index.html"
@@ -8071,11 +8066,6 @@
 },
 {
 "t": "Grabando",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "PS",
 "k": "text",
 "f": "index.html"
 },
@@ -8130,7 +8120,7 @@
 "f": "index.html"
 },
 {
-"t": "3 FOTOS · POR ZONA",
+"t": "PERIODONTOGRAMA · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -8151,6 +8141,11 @@
 },
 {
 "t": "Cambio de arco 0.016 NiTi. Revisión en 6 semanas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FOTOS · POR ZONA",
 "k": "text",
 "f": "index.html"
 },
@@ -8356,11 +8351,6 @@
 },
 {
 "t": "Brackets superiores e inferiores.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "PERIODONTOGRAMA · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -8701,6 +8691,11 @@
 },
 {
 "t": "Hola, Pablo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Antes",
 "k": "text",
 "f": "index.html"
 },
@@ -9080,6 +9075,11 @@
 "f": "index.html"
 },
 {
+"t": "MAPA CORPORAL · PABLO S.",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Nevus de 6 mm en espalda alta, asimétrico.",
 "k": "text",
 "f": "index.html"
@@ -9156,11 +9156,6 @@
 },
 {
 "t": "Diagnóstico y plan de cuidados de la piel.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "MAPA CORPORAL · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -9335,7 +9330,27 @@
 "f": "index.html"
 },
 {
+"t": "· 20 U · 5 puntos",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Frente",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· 4 U · retoque",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· en 15 días",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PLAN FACIAL · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -9360,26 +9375,6 @@
 "f": "index.html"
 },
 {
-"t": "· 20 U · 5 puntos",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· 4 U · retoque",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· en 15 días",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "3 FOTOS · REPOSO Y GESTO",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Entrecejo 20 U en 5 puntos; frente 4 U.",
 "k": "text",
 "f": "index.html"
@@ -9391,6 +9386,11 @@
 },
 {
 "t": "Sin ejercicio intenso 24 h. Revisión en 15 días.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FOTOS · REPOSO Y GESTO",
 "k": "text",
 "f": "index.html"
 },
@@ -9461,11 +9461,6 @@
 },
 {
 "t": "Entrecejo, frente y patas de gallo. 48 U.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "PLAN FACIAL · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -9625,6 +9620,31 @@
 "f": "index.html"
 },
 {
+"t": "OD",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "PIO",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· 14 / 15 mmHg",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· OCT + preoperatorio",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "REFRACCIÓN · PABLO S.",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "ESFERA",
 "k": "text",
 "f": "index.html"
@@ -9641,11 +9661,6 @@
 },
 {
 "t": "AV",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "OD",
 "k": "text",
 "f": "index.html"
 },
@@ -9670,26 +9685,6 @@
 "f": "index.html"
 },
 {
-"t": "PIO",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· 14 / 15 mmHg",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· OCT + preoperatorio",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "3 PRUEBAS · POR OJO",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "OD −3,25 −0,75 × 180 · OS −2,75 −0,50 × 175.",
 "k": "text",
 "f": "index.html"
@@ -9701,6 +9696,11 @@
 },
 {
 "t": "Preoperatorio de cataratas OD. Biometría.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 PRUEBAS · POR OJO",
 "k": "text",
 "f": "index.html"
 },
@@ -9771,11 +9771,6 @@
 },
 {
 "t": "Lentes orto-k. Primera noche sin incidencias.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "REFRACCIÓN · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -9965,17 +9960,42 @@
 "f": "index.html"
 },
 {
+"t": "TA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· 128/82 · en rango",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Auscultación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· limpia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· analítica + ECG",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CONSTANTES · PABLO S.",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "HOY",
 "k": "text",
 "f": "index.html"
 },
 {
 "t": "JUNIO",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "TA",
 "k": "text",
 "f": "index.html"
 },
@@ -10010,31 +10030,6 @@
 "f": "index.html"
 },
 {
-"t": "· 128/82 · en rango",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Auscultación",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· limpia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· analítica + ECG",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "3 PRUEBAS · DEL CASO",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "TA 128/82, FC 72, auscultación limpia.",
 "k": "text",
 "f": "index.html"
@@ -10046,6 +10041,11 @@
 },
 {
 "t": "ECG de control. Revisión en 3 meses.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 PRUEBAS · DEL CASO",
 "k": "text",
 "f": "index.html"
 },
@@ -10106,11 +10106,6 @@
 },
 {
 "t": "Diagnóstico de hipertensión. Pauta y plan de seguimiento.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "CONSTANTES · PABLO S.",
 "k": "text",
 "f": "index.html"
 },
@@ -10226,6 +10221,356 @@
 },
 {
 "t": "Prepara borradores. La decisión y la firma son de la doctora.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "COOK A ROBOT PARA CLÍNICAS PEDIÁTRICAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "pediátrica,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada familia. Conectados y trabajando con agentes de IA.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisión de los 3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Peso catorce kilos doscientos, talla noventa y seis. Otoscopia normal. Tocan triple vírica y varicela…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Crecimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· en su percentil",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Otoscopia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· normal",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· 2 vacunas hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CURVAS DE CRECIMIENTO · PABLO S.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Peso",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "14,2 kg",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Talla",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "P. cefálico",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "49,5 cm",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Desarrollo · acorde a la edad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vacunas · tocan 2 dosis",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Peso 14,2 kg (P48) y talla 96 cm (P50).",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Otoscopia y auscultación normales.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Triple vírica y varicela, 2.ª dosis. Revisión a los 4 años.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llamando a la madre de Hugo…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vacuna de mañana confirmada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cobrando 70 €…",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "70 € cobrados · VeriFactu",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que firma la pediatra en la clínica llega solo al portal de la familia. Sin volver a teclear nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La pediatra habla y adjunta las pruebas. La IA prepara el informe y el plan.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 · FAMILIA",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal de la familia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Citas, vacunas, curvas de crecimiento, pagos y mensajes, desde el móvil.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ficha, alergias, curvas de crecimiento y vacunas en una sola vista.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Curvas de crecimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Peso, talla y perímetro cefálico en su percentil, y las vacunas que tocan.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Asma infantil · control 2 de 4",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Asma",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sin crisis desde septiembre. Mantiene el inhalador.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Espirometría y pruebas de alergia. Ácaros, positivo.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Diagnóstico de asma. Pauta y plan para casa y el colegio.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vacuna que toca en esta revisión",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "↑ 9 cm desde la revisión de los 2 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vacunas que tocan",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dictado medida a medida:",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Peso catorce kilos doscientos, talla noventa y seis»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisión 3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vacuna varicela",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Plan de salud infantil",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La pediatra habla y adjunta las pruebas durante la consulta. La IA ordena el expediente y prepara el caso. Nada sale sin su firma.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "09:30 · Control de asma",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "10:15 · Revisión 3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pablo S. · Revisión 3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«…peso catorce kilos doscientos,",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "talla noventa y seis centímetros",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": ", otoscopia normal…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "6 pruebas · 1 dictado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Peso 14,2 kg · talla 96 cm",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "→ Crecimiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Triple vírica y varicela, 2.ª dosis",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Menos de una hora de pantallas al día",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Próxima revisión a los 4 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La clínica en el bolsillo de la familia. Unos padres que ven cómo crece su hijo no se saltan una revisión.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sigue cómo crece",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sus curvas de crecimiento, sus vacunas y un vídeo de la pediatra.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hola, Laura",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pablo · 3 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "A los 2 años",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisión 9 de 12",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "De medidas, pruebas y dictado salen el informe, el plan y las vacunas que tocan.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Llama para confirmar citas, recordar vacunas y revisiones, y llenar los huecos con la lista de espera.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Prepara borradores. La decisión y la firma son de la pediatra.",
 "k": "text",
 "f": "index.html"
 },
@@ -10395,26 +10740,6 @@
 "f": "index.html"
 },
 {
-"t": "Lista",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Ocupada",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Incidencia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Bloqueada",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Moqueta",
 "k": "text",
 "f": "index.html"
@@ -10445,7 +10770,27 @@
 "f": "index.html"
 },
 {
-"t": "Coste estimado",
+"t": "ESTADO DE PLANTA · PLANTA 3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lista",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ocupada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Incidencia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Bloqueada",
 "k": "text",
 "f": "index.html"
 },
@@ -10466,6 +10811,11 @@
 },
 {
 "t": "Reposición de albornoz pedida a lencería.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Coste estimado",
 "k": "text",
 "f": "index.html"
 },
@@ -10626,11 +10976,6 @@
 },
 {
 "t": "Cuatro facturas de grupos de septiembre: 2.340 € en total.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "ESTADO DE PLANTA · PLANTA 3",
 "k": "text",
 "f": "index.html"
 },
@@ -11130,6 +11475,31 @@
 "f": "index.html"
 },
 {
+"t": "Promesa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· pago el viernes 13",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· pide copia · enviada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "· nuevo email de contabilidad",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "CARTERA POR ANTIGÜEDAD · NOVIEMBRE",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "0–30 días",
 "k": "text",
 "f": "index.html"
@@ -11155,36 +11525,6 @@
 "f": "index.html"
 },
 {
-"t": "Promesa",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· pago el viernes 13",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· pide copia · enviada",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "· nuevo email de contabilidad",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "3 FACTURAS · DEL EXTRACTO",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Cobrado hoy",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "RESUMEN · BORRADOR IA",
 "k": "text",
 "f": "index.html"
@@ -11201,6 +11541,16 @@
 },
 {
 "t": "Si no entra, recordatorio el lunes y escalado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FACTURAS · DEL EXTRACTO",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cobrado hoy",
 "k": "text",
 "f": "index.html"
 },
@@ -11326,11 +11676,6 @@
 },
 {
 "t": "Lo pendiente por días de retraso, comparado con el mes pasado.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "CARTERA POR ANTIGÜEDAD · NOVIEMBRE",
 "k": "text",
 "f": "index.html"
 },
@@ -11720,36 +12065,6 @@
 "f": "index.html"
 },
 {
-"t": "«Great location, breakfast could…»",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Respondida",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Google",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "«Ruido por la noche en la 204»",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "TripAdvisor",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "«Le personnel est adorable»",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Llegada",
 "k": "text",
 "f": "index.html"
@@ -11780,12 +12095,37 @@
 "f": "index.html"
 },
 {
-"t": "3 EXTRAS · PROPUESTOS",
+"t": "RESEÑAS · NOVIEMBRE",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Extras vendidos",
+"t": "«Great location, breakfast could…»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Respondida",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Google",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Ruido por la noche en la 204»",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "TripAdvisor",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "«Le personnel est adorable»",
 "k": "text",
 "f": "index.html"
 },
@@ -11806,6 +12146,16 @@
 },
 {
 "t": "Shall I add breakfast for 14 € per person?",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 EXTRAS · PROPUESTOS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Extras vendidos",
 "k": "text",
 "f": "index.html"
 },
@@ -11956,11 +12306,6 @@
 },
 {
 "t": "Desde Booking, 3 noches, desayuno no incluido.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "RESEÑAS · NOVIEMBRE",
 "k": "text",
 "f": "index.html"
 },
@@ -12315,32 +12660,7 @@
 "f": "index.html"
 },
 {
-"t": "+4 pts",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Margen",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "+2 pts",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Directa",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Expedia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Agencias",
 "k": "text",
 "f": "index.html"
 },
@@ -12365,12 +12685,32 @@
 "f": "index.html"
 },
 {
-"t": "3 FUENTES · CONECTADAS",
+"t": "CUADRO DE MANDO · NOVIEMBRE",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Margen del mes",
+"t": "+4 pts",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "+2 pts",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Directa",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Expedia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agencias",
 "k": "text",
 "f": "index.html"
 },
@@ -12386,6 +12726,16 @@
 },
 {
 "t": "Propuesta: oferta directa a los 312 repetidores de Booking.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "3 FUENTES · CONECTADAS",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Margen del mes",
 "k": "text",
 "f": "index.html"
 },
@@ -12576,11 +12926,6 @@
 },
 {
 "t": "Alta de la fuente con permisos de solo lectura.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "CUADRO DE MANDO · NOVIEMBRE",
 "k": "text",
 "f": "index.html"
 },
@@ -13555,6 +13900,11 @@
 "f": "index.html"
 },
 {
+"t": "Plazo",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Lee el albarán y lo cuadra con el pedido: cantidades y referencias.",
 "k": "text",
 "f": "index.html"
@@ -13566,6 +13916,11 @@
 },
 {
 "t": "Referencias",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Conciliación",
 "k": "text",
 "f": "index.html"
 },
@@ -14225,6 +14580,11 @@
 "f": "index.html"
 },
 {
+"t": "Fase",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Documentación",
 "k": "text",
 "f": "index.html"
@@ -14596,6 +14956,21 @@
 },
 {
 "t": "Alertas antes de vencer",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "142.500 casos · agentes activos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada notificación entra, se lee y se asigna al abogado o al procurador con su plazo calculado.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Asignado",
 "k": "text",
 "f": "index.html"
 },
@@ -15001,6 +15376,46 @@
 },
 {
 "t": "Tensión hoy",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Curva de crecimiento",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Garganta",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Curva de talla",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Calendario vacunal",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Piel · exantema",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Edad ósea",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Curva a los 2 años",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Curva hoy",
 "k": "attr",
 "f": "index.html"
 },
@@ -15723,75 +16138,5 @@
 "t": "Política de privacidad de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
 "k": "attr",
 "f": "pages"
-},
-{
-"t": "Todas las carteras",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "en judicial",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Necesitan a alguien",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Pagando a plazos",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Mora",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "D500000 · Valencia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "D500001 · Málaga",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "D500002 · Palma",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "D500003 · Sevilla",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "D500004 · Bilbao",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Deuda en gestión",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "cobrados",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "casos",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Buscar deudor…",
-"k": "text",
-"f": "index.html"
 }
 ]
