@@ -133,7 +133,7 @@ def json_ld(site, lang, es_path, name_desc):
         "@type": "Organization", "@id": site + "/#org", "name": "Cook a Robot", "legalName": "Santana Digital, S.L.",
         "url": site + "/", "email": "team@cookarobot.com", "description": name_desc,
         "address": {"@type": "PostalAddress", "streetAddress": "Calle del Calvario, 13", "postalCode": "28012", "addressLocality": "Madrid", "addressCountry": "ES"},
-        "brand": [{"@type": "Brand", "name": n} for n in ("Cook a Robot", "LitigaPro Agents", "DocPro Agents", "AnalystPro Agents")],
+        "brand": [{"@type": "Brand", "name": n} for n in ("Cook a Robot", "LitigaPro Agents", "DocPro Agents", "AnalystPro Agents", "ClinicRobot Agents")],
     }
     web = {"@type": "WebSite", "url": site + path_for(lang, "/"), "name": "Cook a Robot", "inLanguage": lang, "publisher": {"@id": site + "/#org"}}
     data = {"@context": "https://schema.org", "@graph": [org, web]}
