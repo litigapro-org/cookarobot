@@ -1555,15 +1555,8 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
   .am-fases b{font-size:.7rem}.am-fases .on b{color:var(--blue)}.am-fases span{font-size:.62rem;color:var(--muted)}
   /* ——— /cita: reserva de llamada (calendario de Google incrustado a petición) ——— */
   #l-cita .citag{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start;margin:0 0 64px}
-  #l-cita .agenda{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:10px;min-height:620px;display:flex}
-  #l-cita .agenda .agwrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:40px 28px;border-radius:16px;background:var(--panel)}
-  #l-cita .agenda .agicon{width:52px;height:52px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--blue)}
-  #l-cita .agenda .agicon .ic{width:26px;height:26px}
-  #l-cita .agenda b{font-size:1.15rem;letter-spacing:-.01em}
-  #l-cita .agenda .agtx{margin:0;max-width:30rem;color:var(--muted);font-size:.95rem}
-  #l-cita .agenda .agnote{margin:6px 0 0;max-width:30rem;color:var(--muted);font-size:.78rem;line-height:1.5}
-  #l-cita .agenda.on{padding:8px;background:#fff;min-height:720px}
-  #l-cita .agenda.on iframe{flex:1;width:100%;min-height:704px;border:0;border-radius:18px;background:#fff}
+  #l-cita .agenda{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:8px;min-height:720px;display:flex}
+  #l-cita .agenda iframe{flex:1;width:100%;min-height:704px;border:0;border-radius:18px;background:#fff}
   #l-cita .citaside{display:grid;gap:16px}
   #l-cita .cbox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
   #l-cita .cbox > b{display:block;font-size:1rem;margin-bottom:14px;letter-spacing:-.01em}
@@ -1575,10 +1568,8 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
   #l-cita .cbox .btn.ghost{font-size:.9rem;padding:11px 20px}
   @media(max-width:920px){
     #l-cita .citag{grid-template-columns:1fr}
-    #l-cita .agenda{min-height:560px}
-    #l-cita .agenda.on{min-height:680px}
-    #l-cita .agenda.on iframe{min-height:664px}
-    #l-cita .agenda .agwrap{padding:32px 20px}
+    #l-cita .agenda{min-height:680px}
+    #l-cita .agenda iframe{min-height:664px}
   }
 </style>
 </head>
@@ -2423,19 +2414,11 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
     </header>
 
     <div class="citag">
-      <!-- Calendario. Pega en data-src el enlace de la página de reservas de Google Calendar
-           (Horario de citas → Compartir → Insertar en una web: la dirección que acaba en ?gv=true).
-           Sin enlace, la tarjeta ofrece el correo en vez de enseñar un hueco en blanco.
-           La página de Google se carga al hacer clic, no al abrir la página: así esta web no
-           llama a terceros sin que el visitante se lo pida (política de cookies). -->
-      <div class="agenda" id="agenda" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1XatoyY3BEQ2y2AbZRdQsEs9n3ahueapB9dznvPL-wmmwAxnO13xWI7F69ONCjp5P1mawfxfpY?gv=true">
-        <div class="agwrap">
-          <div class="agicon"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.6" width="14" height="12" rx="2"/><path d="M3 8.4h14M6.8 2.8v3.2M13.2 2.8v3.2"/><path d="m7.6 12.4 1.6 1.6 3.2-3.4"/></svg></div>
-          <b id="agtit">Elige día y hora</b>
-          <p class="agtx" id="agtx">El calendario es el nuestro: los huecos que ves están libres de verdad. Al reservar recibes la invitación con el enlace de la videollamada.</p>
-          <a class="btn primary" id="agbtn" href="mailto:team@cookarobot.com">Ver los huecos disponibles</a>
-          <p class="agnote" id="agnote">Al abrirlo se carga la página de reservas de Google Calendar, que puede instalar sus propias cookies. Hasta ese clic, esta web no carga nada de terceros.</p>
-        </div>
+      <!-- Calendario de Google Calendar (horario de citas → Compartir → Insertar en una web:
+           la dirección acaba en ?gv=true). Se carga con la página; la política de cookies
+           lo recoge porque es el único tercero que carga la web. -->
+      <div class="agenda">
+        <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1XatoyY3BEQ2y2AbZRdQsEs9n3ahueapB9dznvPL-wmmwAxnO13xWI7F69ONCjp5P1mawfxfpY?gv=true" title="Reserva de cita" frameborder="0" scrolling="yes"></iframe>
       </div>
 
       <aside class="citaside">
@@ -2456,23 +2439,6 @@ html[lang=es] .langs a[data-lang=es],html[lang=en] .langs a[data-lang=en],html[l
     </div>
   </div>
 
-  <script>
-  (function(){
-    var box=document.getElementById('agenda'); if(!box) return;
-    var btn=document.getElementById('agbtn'), src=box.getAttribute('data-src');
-    /* Sin calendario configurado: la tarjeta dice la verdad y lleva al correo (el enlace del botón ya es el mailto). */
-    if(!src){ document.getElementById('agtit').textContent='Escríbenos y te proponemos hueco';
-      document.getElementById('agtx').textContent='Dinos qué proceso quieres contarnos y te damos tres huecos para esta semana.';
-      btn.textContent='team@cookarobot.com'; document.getElementById('agnote').hidden=true; return; }
-    btn.setAttribute('href','#'); btn.setAttribute('role','button');
-    btn.addEventListener('click',function(e){
-      e.preventDefault();
-      var f=document.createElement('iframe');
-      f.src=src; f.title='Reserva de cita'; f.setAttribute('frameborder','0'); f.setAttribute('scrolling','yes');
-      box.classList.add('on'); box.innerHTML=''; box.appendChild(f);
-    });
-  })();
-  </script>
 </div>
 
 

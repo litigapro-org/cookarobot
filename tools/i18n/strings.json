@@ -3530,26 +3530,6 @@
 "f": "index.html"
 },
 {
-"t": "Elige día y hora",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "El calendario es el nuestro: los huecos que ves están libres de verdad. Al reservar recibes la invitación con el enlace de la videollamada.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Ver los huecos disponibles",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Al abrirlo se carga la página de reservas de Google Calendar, que puede instalar sus propias cookies. Hasta ese clic, esta web no carga nada de terceros.",
-"k": "text",
-"f": "index.html"
-},
-{
 "t": "Qué pasa en la llamada",
 "k": "text",
 "f": "index.html"
@@ -16015,16 +15995,6 @@
 "f": "index.html"
 },
 {
-"t": "Escríbenos y te proponemos hueco",
-"k": "js",
-"f": "index.html"
-},
-{
-"t": "Dinos qué proceso quieres contarnos y te damos tres huecos para esta semana.",
-"k": "js",
-"f": "index.html"
-},
-{
 "t": "Reserva de cita",
 "k": "js",
 "f": "index.html"
@@ -16350,11 +16320,6 @@
 "f": "pages"
 },
 {
-"t": ". Si pulsas «Ver los huecos disponibles», se carga ahí dentro el calendario de Google, que sí puede instalar sus propias cookies. Hasta ese clic no se carga nada de Google, y siempre puedes reservar escribiéndonos.",
-"k": "text",
-"f": "pages"
-},
-{
 "t": "1. Qué es una cookie",
 "k": "text",
 "f": "pages"
@@ -16401,16 +16366,6 @@
 },
 {
 "t": "Reserva de cita.",
-"k": "text",
-"f": "pages"
-},
-{
-"t": "La página para reservar una llamada no carga el calendario de Google hasta que tú lo pides con un clic. Es un servicio de Google LLC: una vez abierto, se rige por su",
-"k": "text",
-"f": "pages"
-},
-{
-"t": ". Si prefieres no cargarlo, escríbenos y fijamos la cita por correo.",
 "k": "text",
 "f": "pages"
 },
@@ -16687,6 +16642,21 @@
 {
 "t": "Política de privacidad de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
 "k": "attr",
+"f": "pages"
+},
+{
+"t": ", que enseña dentro el calendario de reservas de Google. Ese calendario es de Google y puede instalar sus propias cookies en cuanto se abre la página. El resto del sitio no carga nada de terceros, y siempre puedes reservar escribiéndonos en vez de usarlo.",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "La página para reservar una llamada enseña el calendario de reservas de Google dentro de la propia página, y lo carga al abrirla. Es un servicio de Google LLC y lo que ocurra ahí se rige por su",
+"k": "text",
+"f": "pages"
+},
+{
+"t": ". Es el único sitio de la web donde se carga algo de un tercero; si prefieres evitarlo, escríbenos y fijamos la cita por correo.",
+"k": "text",
 "f": "pages"
 }
 ]

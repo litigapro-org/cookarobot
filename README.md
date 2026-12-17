@@ -21,9 +21,8 @@ El router de `index.html` lee `location.pathname`: `/clinicas/dental` enseña el
 
 El botón «Empieza tu piloto» (y «Pide una demo» de las landings) lleva a `/cita`, una landing más con el calendario de Google incrustado.
 
-- El calendario sale de **Google Calendar → Crear → Horario de citas**. Una vez publicado, *Compartir → Insertar en una web* da una dirección que acaba en `?gv=true`: es la que se pega en el atributo `data-src` del `<div class="agenda" id="agenda">` de `index.html`.
-- **Mientras `data-src` esté vacío**, la tarjeta no enseña un hueco en blanco: cambia sola a «Escríbenos y te proponemos hueco» con el correo.
-- El calendario **no se carga al abrir la página**, sino al pulsar «Ver los huecos disponibles». Es a propósito: la [política de cookies](pages/cookies.html) dice que la web no llama a terceros, y así sigue siendo verdad hasta que el visitante lo pide. Si algún día se quiere cargar de entrada, hay que cambiar también esa página.
+- El calendario sale de **Google Calendar → Crear → Horario de citas** (el de Cook a Robot: «Reunión Cook a Robot», 30 min con Meet, todos los días de 12:00 a 14:00 y de 15:30 a 18:00). *Compartir → Insertar en una web* da la dirección que acaba en `?gv=true`: es la del `src` del `<iframe>` de `<div class="agenda">` en `index.html`.
+- El calendario **se carga con la página**. Es el único tercero que carga la web, así que la [política de cookies](pages/cookies.html) lo dice: cambiar una cosa obliga a cambiar la otra.
 
 ## Landings de clínicas (generadas)
 

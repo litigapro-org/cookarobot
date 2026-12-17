@@ -5,10 +5,6 @@
  "Videollamada": "Visioconférence",
  "Sin compromiso": "Sans engagement",
  "Con una persona del equipo": "Avec une personne de l'équipe",
- "Elige día y hora": "Choisissez le jour et l'heure",
- "El calendario es el nuestro: los huecos que ves están libres de verdad. Al reservar recibes la invitación con el enlace de la videollamada.": "C'est notre propre agenda : les créneaux affichés sont réellement libres. En réservant, vous recevez l'invitation avec le lien de la visioconférence.",
- "Ver los huecos disponibles": "Voir les créneaux disponibles",
- "Al abrirlo se carga la página de reservas de Google Calendar, que puede instalar sus propias cookies. Hasta ese clic, esta web no carga nada de terceros.": "En l'ouvrant, la page de réservation de Google Calendar se charge et peut déposer ses propres cookies. Jusqu'à ce clic, ce site ne charge rien de tiers.",
  "Qué pasa en la llamada": "Ce qui se passe pendant l'appel",
  "Nos cuentas un proceso.": "Vous nous racontez un processus.",
  "Cómo se hace hoy, cuántas personas lo tocan y cuánto tiempo se va en ello.": "Comment il se fait aujourd'hui, combien de personnes y touchent et combien de temps il consomme.",
@@ -18,15 +14,10 @@
  "Si tiene sentido un piloto de 4 semanas, con qué alcance, plazo y precio. Si no lo tiene, también te lo decimos.": "Si un pilote de 4 semaines a du sens, avec quel périmètre, quel délai et quel prix. Si ce n'est pas le cas, nous vous le disons aussi.",
  "¿Prefieres escribir?": "Vous préférez écrire ?",
  "Cuéntanos el proceso por correo y te respondemos el mismo día laborable.": "Racontez-nous le processus par courriel et nous vous répondons le jour ouvré même.",
- "Escríbenos y te proponemos hueco": "Écrivez-nous et nous vous proposons un créneau",
- "Dinos qué proceso quieres contarnos y te damos tres huecos para esta semana.": "Dites-nous quel processus vous voulez nous présenter et nous vous proposons trois créneaux cette semaine.",
  "Reserva de cita": "Prise de rendez-vous",
  "Última actualización: 17 de diciembre de 2026": "Dernière mise à jour : 17 décembre 2026",
  "Una sola excepción: la": "Une seule exception : la",
  "página de reserva de cita": "page de prise de rendez-vous",
- ". Si pulsas «Ver los huecos disponibles», se carga ahí dentro el calendario de Google, que sí puede instalar sus propias cookies. Hasta ese clic no se carga nada de Google, y siempre puedes reservar escribiéndonos.": ". Si vous cliquez sur « Voir les créneaux disponibles », l'agenda de Google se charge à l'intérieur et peut, lui, déposer ses propres cookies. Jusqu'à ce clic, rien de Google n'est chargé, et vous pouvez toujours réserver en nous écrivant.",
  "La tipografía se sirve desde nuestro dominio; tu navegador no se conecta a Google Fonts ni a otros proveedores externos, salvo lo que se explica en «Reserva de cita».": "La typographie est servie depuis notre domaine ; votre navigateur ne se connecte ni à Google Fonts ni à d'autres fournisseurs externes, sauf dans le cas expliqué sous « Prise de rendez-vous ».",
- "Reserva de cita.": "Prise de rendez-vous.",
- "La página para reservar una llamada no carga el calendario de Google hasta que tú lo pides con un clic. Es un servicio de Google LLC: una vez abierto, se rige por su": "La page de réservation d'un appel ne charge pas l'agenda de Google tant que vous ne le demandez pas d'un clic. C'est un service de Google LLC : une fois ouvert, il est régi par sa",
- ". Si prefieres no cargarlo, escríbenos y fijamos la cita por correo.": ". Si vous préférez ne pas le charger, écrivez-nous et nous fixons le rendez-vous par courriel."
+ "Reserva de cita.": "Prise de rendez-vous."
 }
