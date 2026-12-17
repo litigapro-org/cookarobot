@@ -13,9 +13,17 @@ Cada push a `main` lanza el workflow `.github/workflows/pages.yml`, que ejecuta 
 
 ### Rutas
 
-Las landings viven en rutas limpias: `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/clinicas/general`, `/clinicas/pediatria`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
+Las landings viven en rutas limpias: `/cita`, `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/clinicas/general`, `/clinicas/pediatria`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
 
 El router de `index.html` lee `location.pathname`: `/clinicas/dental` enseña el bloque `id="l-clinicas-dental"`. Los enlaces antiguos con almohadilla (`#hospitales`) se redirigen a la ruta limpia. Para añadir una landing nueva basta con un `<div class="landing" id="l-<ruta>">`, su clave en la lista `L` del router y una tarjeta; `build.py` la recoge sola.
+
+## Reserva de cita (`/cita`)
+
+El botón «Empieza tu piloto» (y «Pide una demo» de las landings) lleva a `/cita`, una landing más con el calendario de Google incrustado.
+
+- El calendario sale de **Google Calendar → Crear → Horario de citas**. Una vez publicado, *Compartir → Insertar en una web* da una dirección que acaba en `?gv=true`: es la que se pega en el atributo `data-src` del `<div class="agenda" id="agenda">` de `index.html`.
+- **Mientras `data-src` esté vacío**, la tarjeta no enseña un hueco en blanco: cambia sola a «Escríbenos y te proponemos hueco» con el correo.
+- El calendario **no se carga al abrir la página**, sino al pulsar «Ver los huecos disponibles». Es a propósito: la [política de cookies](pages/cookies.html) dice que la web no llama a terceros, y así sigue siendo verdad hasta que el visitante lo pide. Si algún día se quiere cargar de entrada, hay que cambiar también esa página.
 
 ## Landings de clínicas (generadas)
 
