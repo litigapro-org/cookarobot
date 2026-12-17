@@ -3455,6 +3455,101 @@
 "f": "index.html"
 },
 {
+"t": "Reserva una llamada de 30 minutos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos cuentas un proceso de tu empresa y en esa misma llamada te decimos si tiene sentido un piloto, con qué agentes y qué costaría. Elige el hueco que mejor te venga.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "30 minutos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Videollamada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sin compromiso",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Con una persona del equipo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Elige día y hora",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El calendario es el nuestro: los huecos que ves están libres de verdad. Al reservar recibes la invitación con el enlace de la videollamada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ver los huecos disponibles",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Al abrirlo se carga la página de reservas de Google Calendar, que puede instalar sus propias cookies. Hasta ese clic, esta web no carga nada de terceros.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Qué pasa en la llamada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Nos cuentas un proceso.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cómo se hace hoy, cuántas personas lo tocan y cuánto tiempo se va en ello.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Te enseñamos agentes trabajando.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pantallas de un caso parecido al tuyo, no diapositivas.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Sales con una respuesta.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Si tiene sentido un piloto de 4 semanas, con qué alcance, plazo y precio. Si no lo tiene, también te lo decimos.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "¿Prefieres escribir?",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuéntanos el proceso por correo y te respondemos el mismo día laborable.",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Agentes que ya trabajan en tu sector.",
 "k": "text",
 "f": "index.html"
@@ -15525,6 +15620,21 @@
 "f": "index.html"
 },
 {
+"t": "Escríbenos y te proponemos hueco",
+"k": "js",
+"f": "index.html"
+},
+{
+"t": "Dinos qué proceso quieres contarnos y te damos tres huecos para esta semana.",
+"k": "js",
+"f": "index.html"
+},
+{
+"t": "Reserva de cita",
+"k": "js",
+"f": "index.html"
+},
+{
 "t": "Agente recobro",
 "k": "js",
 "f": "index.html"
@@ -15820,12 +15930,32 @@
 "f": "pages"
 },
 {
+"t": "Última actualización: 17 de diciembre de 2026",
+"k": "text",
+"f": "pages"
+},
+{
 "t": "En resumen: cookarobot.com no utiliza cookies.",
 "k": "text",
 "f": "pages"
 },
 {
 "t": "Ni propias ni de terceros, ni analítica, ni píxeles de seguimiento, ni almacenamiento local en tu navegador. Por eso no verás un banner de consentimiento: no hay nada que consentir.",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "Una sola excepción: la",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "página de reserva de cita",
+"k": "text",
+"f": "pages"
+},
+{
+"t": ". Si pulsas «Ver los huecos disponibles», se carga ahí dentro el calendario de Google, que sí puede instalar sus propias cookies. Hasta ese clic no se carga nada de Google, y siempre puedes reservar escribiéndonos.",
 "k": "text",
 "f": "pages"
 },
@@ -15870,7 +16000,22 @@
 "f": "pages"
 },
 {
-"t": "La tipografía se sirve desde nuestro dominio; tu navegador no se conecta a Google Fonts ni a otros proveedores externos.",
+"t": "La tipografía se sirve desde nuestro dominio; tu navegador no se conecta a Google Fonts ni a otros proveedores externos, salvo lo que se explica en «Reserva de cita».",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "Reserva de cita.",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "La página para reservar una llamada no carga el calendario de Google hasta que tú lo pides con un clic. Es un servicio de Google LLC: una vez abierto, se rige por su",
+"k": "text",
+"f": "pages"
+},
+{
+"t": ". Si prefieres no cargarlo, escríbenos y fijamos la cita por correo.",
 "k": "text",
 "f": "pages"
 },
