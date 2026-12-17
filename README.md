@@ -13,7 +13,7 @@ Cada push a `main` lanza el workflow `.github/workflows/pages.yml`, que ejecuta 
 
 ### Rutas
 
-Las landings viven en rutas limpias: `/cita`, `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/clinicas/general`, `/clinicas/pediatria`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
+Las landings viven en rutas limpias: `/cita`, `/despachos`, `/fondos`, `/hospitales`, `/clinicas`, `/clinicas/dental`, `/clinicas/dermatologia`, `/clinicas/estetica`, `/clinicas/oftalmologia`, `/clinicas/general`, `/clinicas/pediatria`, `/mantenimiento`, `/gestorias`, `/ingesta`, `/seguridad`, `/docpro`, `/analystpro`, `/clinicrobot`, `/automatizaciones`, `/sectores`. Las secciones de una landing van con almohadilla (`/clinicas/dental#demo`) y las de la home como `/#casos`.
 
 El router de `index.html` lee `location.pathname`: `/clinicas/dental` enseña el bloque `id="l-clinicas-dental"`. Los enlaces antiguos con almohadilla (`#hospitales`) se redirigen a la ruta limpia. Para añadir una landing nueva basta con un `<div class="landing" id="l-<ruta>">`, su clave en la lista `L` del router y una tarjeta; `build.py` la recoge sola.
 
