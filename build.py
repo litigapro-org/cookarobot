@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "too
 from web_i18n import LANGS, alternates, faltan, json_ld, load, localize, path_for, switch_links  # noqa: E402
 
 SITE = "https://cookarobot.com"
-STATIC = ["clinicalorien", "presentaciones", "fonts"]  # /clinicalorien: la propuesta para Lorien (tools/clinicalorien/make.py); /presentaciones/<slug>/: las presentaciones por especialidad (tools/presentaciones/make.py); /fonts: Poppins local (tools/fonts.py)
+STATIC = ["clinicalorien", "presentaciones", "fonts", "img"]  # /clinicalorien: la propuesta para Lorien (tools/clinicalorien/make.py); /presentaciones/<slug>/: las presentaciones por especialidad (tools/presentaciones/make.py); /fonts: Poppins local (tools/fonts.py); /img: los pantallazos de producto de las landings
 PAGES = "pages"  # páginas sueltas fuera del router (aviso legal, privacidad, cookies), generadas por tools/legal/gen.py
 HERE = os.path.dirname(os.path.abspath(__file__))
 

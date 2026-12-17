@@ -5370,172 +5370,37 @@
 "f": "index.html"
 },
 {
-"t": "Agenda y agente de voz",
+"t": "Historiales inteligentes",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "El agente coge el teléfono y llena la agenda",
+"t": "Toda la ficha del paciente, en una pantalla",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Pide cita, cambia la hora o avisa de una baja por teléfono, WhatsApp o web. El agente lo resuelve, lo escribe en la agenda y avisa al box que toca.",
+"t": "Alertas médicas, tratamiento en curso, pagos y el historial de cada visita con sus documentos y sus radiografías. Antes de que el paciente entre por la puerta, el agente te cuenta lo que importa.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Citas, cambios y bajas en cualquier canal",
+"t": "Alergias y avisos siempre delante",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Confirma y recuerda sin que nadie llame",
+"t": "Cada visita con sus fotos y documentos",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "El hueco libre se cubre con la lista de espera",
+"t": "Resumen del caso antes de la cita",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Agenda · hoy",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Citas confirmadas, recordadas y recolocadas por el agente. Nadie llama.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Lista de espera",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Confirmar 4",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "citas",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "confirmadas",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "en lista de espera",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Hora",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Tratamiento",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Box",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "García, M.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Revisión + limpieza",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Box 2",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "confirmada",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Ortega, L.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Endodoncia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Box 4",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Vidal, A.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Implante · fase 2",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Box 1",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Pons, C.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Ortodoncia · control",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Box 3",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "reprogramada",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Rius, M.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Carillas · presupuesto",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "— hueco cubierto",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Lista de espera · S. Mora",
+"t": "Ficha del paciente",
 "k": "text",
 "f": "index.html"
 },
@@ -5545,67 +5410,57 @@
 "f": "index.html"
 },
 {
-"t": "Dictas la visita y la historia se escribe sola",
+"t": "Hablas durante la consulta y la historia se escribe sola",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "El profesional habla durante la consulta. El agente estructura el caso por campos, propone el plan de tratamiento con su presupuesto y deja a la vista alergias y antecedentes.",
+"t": "El profesional dicta lo que ve y hace las fotos con el móvil. El agente transcribe, separa hallazgos, síntomas y plan de tratamiento, y marca lo que hay que vigilar.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Dictado en consulta, estructurado por campos",
+"t": "Dictado en consulta, sin teclear",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Plan de tratamiento y presupuesto propuestos",
+"t": "Fotos desde el móvil, directas al caso",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Alergias y antecedentes siempre delante",
+"t": "Hallazgos, plan y alertas, separados",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Historia clínica · García, M.",
+"t": "Lo que entiende el agente",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Cada visita actualiza el caso. El presupuesto y el plan de tratamiento salen de aquí.",
+"t": "Fotos, hallazgos y documentos, cada cosa en su sitio",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Imágenes",
+"t": "Al terminar la visita el caso ya está montado: lo que el agente ha entendido queda para revisar, las fotos se clasifican solas y el informe, el plan y el presupuesto salen generados.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Enviar presupuesto",
+"t": "Cada hallazgo, a su sitio de la historia",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "visitas",
+"t": "Las fotos se clasifican sin tocarlas",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "tratamientos activos",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "presupuestos aceptados",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "alergia",
+"t": "Informe, plan y presupuesto para firmar",
 "k": "text",
 "f": "index.html"
 },
@@ -5615,147 +5470,62 @@
 "f": "index.html"
 },
 {
-"t": "Fecha",
+"t": "Agenda y lista de espera",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Visita",
+"t": "Un agente que cuadra la semana y llama para llenar los huecos",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Doctor",
+"t": "Ve los huecos libres, propone mover una cita para juntar una tarde entera de quirófano y llama a la lista de espera para cubrir lo de hoy. Tú dices que sí.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "06 nov",
+"t": "Huecos y lista de espera a la vista",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Revisión · caries 36",
+"t": "Propone mover citas y lo hace si lo apruebas",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Dra. Vera",
+"t": "Llama para cubrir el hueco del día",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "12 oct",
+"t": "Agenda de la semana",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Limpieza",
+"t": "Lo cobrado, lo pendiente y lo vencido, sin pelearte con el Excel",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Hig. Marta",
+"t": "Cobrado por mes, ticket medio por paciente, qué tratamiento sostiene la clínica y cómo paga cada uno. El agente deja preparados los enlaces de pago y las facturas; tú apruebas.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "03 sep",
+"t": "Los vencidos se reclaman solos por WhatsApp",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Endodoncia 46 · fase 2",
+"t": "Enlaces de pago y facturas, listos para aprobar",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Dr. Soler",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "20 jul",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Endodoncia 46 · fase 1",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Plan de tratamiento · generado",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Pieza",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Obturación",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "propuesto",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Corona",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "aceptado",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Férula nocturna",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Alergia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Penicilina · detectada por el agente en la historia",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Portal del paciente y cobros",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "El paciente acepta, paga y pregunta sin llamar",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Cada paciente tiene su portal: lo que le han hecho, lo que viene, su presupuesto y su pago. Y un asistente que responde a lo de siempre a cualquier hora.",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Presupuestos aceptados en línea",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Pago con tarjeta o fraccionado",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Recordatorios e instrucciones automáticas",
+"t": "Previsión del mes con lo ya financiado",
 "k": "text",
 "f": "index.html"
 },
@@ -5765,127 +5535,27 @@
 "f": "index.html"
 },
 {
-"t": "Portal del paciente · García, M.",
+"t": "El paciente ve su cita, su plan y su pago sin llamar",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Lo que ve el paciente: lo mismo que la clínica, actualizado por los mismos agentes.",
+"t": "Su próxima cita, el estudio explicado con sus fotos, lo que tiene que hacer esta semana y lo que debe, con la opción de pagar a plazos. Y un asistente que contesta a lo de siempre.",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Cambiar cita",
+"t": "Mover o cancelar la cita sin llamar",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Aceptar presupuesto",
+"t": "Pago con tarjeta o en cuotas",
 "k": "text",
 "f": "index.html"
 },
 {
-"t": "Jue 12",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "próxima cita · 09:00",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "tratamientos en curso",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "presupuesto aceptado",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "pendiente de pago",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Tu tratamiento",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Endodoncia 46",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "hecho",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Corona 46",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Obturación 36",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Mensajes",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Cuándo",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Mensaje",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "hoy 08:10",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Recordatorio: jueves 12 a las 09:00 · Box 2",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "05 nov",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Tu presupuesto (corona 46) está listo para aceptar",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "03 nov",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Cita reprogramada: lunes 3 → jueves 12",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "20 oct",
-"k": "text",
-"f": "index.html"
-},
-{
-"t": "Instrucciones tras la endodoncia",
+"t": "Instrucciones y mensajes de la clínica",
 "k": "text",
 "f": "index.html"
 },
@@ -5926,6 +5596,16 @@
 },
 {
 "t": "Cita, cambio o baja escritos en el hueco correcto.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Box",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Doctor",
 "k": "text",
 "f": "index.html"
 },
@@ -8260,6 +7940,141 @@
 "f": "index.html"
 },
 {
+"t": "Agenda · hoy",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Citas confirmadas, recordadas y recolocadas por el agente. Nadie llama.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lista de espera",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Confirmar 4",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "citas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "confirmadas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "en lista de espera",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hora",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tratamiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "García, M.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisión + limpieza",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Box 2",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "confirmada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ortega, L.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Endodoncia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Box 4",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Vidal, A.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Implante · fase 2",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Box 1",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pons, C.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ortodoncia · control",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Box 3",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "reprogramada",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Rius, M.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Carillas · presupuesto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "— hueco cubierto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lista de espera · S. Mora",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Historia, diagnóstico e imágenes en un solo sitio",
 "k": "text",
 "f": "index.html"
@@ -8285,6 +8100,156 @@
 "f": "index.html"
 },
 {
+"t": "Historia clínica · García, M.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada visita actualiza el caso. El presupuesto y el plan de tratamiento salen de aquí.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Imágenes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Enviar presupuesto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "visitas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "tratamientos activos",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "presupuestos aceptados",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "alergia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Fecha",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Visita",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "06 nov",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Revisión · caries 36",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dra. Vera",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "12 oct",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Limpieza",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Hig. Marta",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 sep",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Endodoncia 46 · fase 2",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Dr. Soler",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "20 jul",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Endodoncia 46 · fase 1",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Plan de tratamiento · generado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Pieza",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Obturación",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "propuesto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Corona",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "aceptado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Férula nocturna",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Alergia",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Penicilina · detectada por el agente en la historia",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "El paciente ve lo mismo que la clínica, en su idioma",
 "k": "text",
 "f": "index.html"
@@ -8306,6 +8271,131 @@
 },
 {
 "t": "Comunicación en el canal que prefiera",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Portal del paciente · García, M.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que ve el paciente: lo mismo que la clínica, actualizado por los mismos agentes.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cambiar cita",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Aceptar presupuesto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Jue 12",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "próxima cita · 09:00",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "tratamientos en curso",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "presupuesto aceptado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "pendiente de pago",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu tratamiento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Endodoncia 46",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "hecho",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Corona 46",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Obturación 36",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Mensajes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cuándo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Mensaje",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "hoy 08:10",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Recordatorio: jueves 12 a las 09:00 · Box 2",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "05 nov",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Tu presupuesto (corona 46) está listo para aceptar",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "03 nov",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cita reprogramada: lunes 3 → jueves 12",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "20 oct",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Instrucciones tras la endodoncia",
 "k": "text",
 "f": "index.html"
 },
@@ -15575,6 +15665,11 @@
 "f": "index.html"
 },
 {
+"t": "Reserva de cita",
+"k": "attr",
+"f": "index.html"
+},
+{
 "t": "Tu nombre",
 "k": "attr",
 "f": "index.html"
@@ -15606,6 +15701,36 @@
 },
 {
 "t": "Por ejemplo: el reporting o el análisis de desviaciones",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Ficha de un paciente con su historial, sus documentos y el resumen del agente",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Dictado de una consulta en el móvil con la transcripción resaltada",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Caso clínico con los hallazgos entendidos por el agente, las fotos clasificadas y los documentos",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Agenda semanal con las citas, los huecos libres y la lista de espera",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Pantalla de cobros con el gráfico del mes y los enlaces de pago pendientes de aprobar",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Portal del paciente con su próxima cita, su plan de tratamiento y su pago",
 "k": "attr",
 "f": "index.html"
 },
@@ -15995,11 +16120,6 @@
 "f": "index.html"
 },
 {
-"t": "Reserva de cita",
-"k": "js",
-"f": "index.html"
-},
-{
 "t": "Agente recobro",
 "k": "js",
 "f": "index.html"
@@ -16320,6 +16440,11 @@
 "f": "pages"
 },
 {
+"t": ", que enseña dentro el calendario de reservas de Google. Ese calendario es de Google y puede instalar sus propias cookies en cuanto se abre la página. El resto del sitio no carga nada de terceros, y siempre puedes reservar escribiéndonos en vez de usarlo.",
+"k": "text",
+"f": "pages"
+},
+{
 "t": "1. Qué es una cookie",
 "k": "text",
 "f": "pages"
@@ -16366,6 +16491,16 @@
 },
 {
 "t": "Reserva de cita.",
+"k": "text",
+"f": "pages"
+},
+{
+"t": "La página para reservar una llamada enseña el calendario de reservas de Google dentro de la propia página, y lo carga al abrirla. Es un servicio de Google LLC y lo que ocurra ahí se rige por su",
+"k": "text",
+"f": "pages"
+},
+{
+"t": ". Es el único sitio de la web donde se carga algo de un tercero; si prefieres evitarlo, escríbenos y fijamos la cita por correo.",
 "k": "text",
 "f": "pages"
 },
@@ -16642,21 +16777,6 @@
 {
 "t": "Política de privacidad de cookarobot.com. Titular: Cook a Robot. Contacto: team@cookarobot.com.",
 "k": "attr",
-"f": "pages"
-},
-{
-"t": ", que enseña dentro el calendario de reservas de Google. Ese calendario es de Google y puede instalar sus propias cookies en cuanto se abre la página. El resto del sitio no carga nada de terceros, y siempre puedes reservar escribiéndonos en vez de usarlo.",
-"k": "text",
-"f": "pages"
-},
-{
-"t": "La página para reservar una llamada enseña el calendario de reservas de Google dentro de la propia página, y lo carga al abrirla. Es un servicio de Google LLC y lo que ocurra ahí se rige por su",
-"k": "text",
-"f": "pages"
-},
-{
-"t": ". Es el único sitio de la web donde se carga algo de un tercero; si prefieres evitarlo, escríbenos y fijamos la cita por correo.",
-"k": "text",
 "f": "pages"
 }
 ]
