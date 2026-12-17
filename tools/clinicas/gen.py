@@ -905,11 +905,46 @@ def card(slug, tpl):
     return c
 
 
+SHOTS = [  # pantallazos de producto (img/clinicrobot, los mismos de la landing de ClinicRobot)
+    ("historial", 1054, "Ficha del paciente", "Historiales inteligentes",
+     "Ficha de un paciente con su historial, sus documentos y el resumen del agente"),
+    ("agenda", 946, "Agenda de la semana", "Agenda y lista de espera",
+     "Agenda semanal con las citas, los huecos libres y la lista de espera"),
+    ("caso", 1020, "Caso clínico", "Lo que entiende el agente",
+     "Caso clínico con los hallazgos entendidos por el agente, las fotos clasificadas y los documentos"),
+    ("cobros", 1174, "Cobros", "Presupuestos y cobros",
+     "Pantalla de cobros con el gráfico del mes y los enlaces de pago pendientes de aprobar"),
+]
+
+
+def shots():
+    """Banda de pantallazos reales bajo las tarjetas del hub. Son de una dental:
+    cada especialidad enseña las suyas, dibujadas, en su propia landing."""
+    figs = "".join(
+        f'<figure><div class="shotwrap"><div class="shot"><div class="bar"><i></i><i></i><i></i>'
+        f'<span>{bar}</span></div><img src="/img/clinicrobot/{f}.webp" width="1400" height="{h}" '
+        f'loading="lazy" decoding="async" alt="{alt}"></div></div><figcaption>{pie}</figcaption></figure>'
+        for f, h, bar, pie, alt in SHOTS)
+    return ('<style>\n'
+            '#l-clinicas .cshots{display:grid;grid-template-columns:1fr 1fr;gap:26px 22px;margin:0}\n'
+            '#l-clinicas .cshots figure{margin:0;min-width:0}\n'
+            '#l-clinicas .cshots .shotwrap{padding:16px}\n'
+            '#l-clinicas .cshots figcaption{margin-top:10px;font-size:.82rem;font-weight:600;color:var(--muted)}\n'
+            '@media (max-width:880px){#l-clinicas .cshots{grid-template-columns:1fr}}\n'
+            '</style>\n'
+            '    <section class="lf">\n'
+            '      <h2>Así se ve por dentro</h2>\n'
+            '      <p class="sub">Pantallas reales del producto, aquí en una clínica dental. Cada especialidad '
+            'enseña las suyas —periodontograma, mapa corporal, refracción, percentiles— en su propia página.</p>\n'
+            f'      <div class="cshots">{figs}</div>\n'
+            '    </section>\n')
+
+
 def hub(tpl):
     cards = "\n".join(card(s, tpl) for s in ORDER)
     return ('<div class="landing" id="l-clinicas" hidden>\n  <div class="wrap">\n    <a class="back" href="/#casos">← Volver</a>\n    <header class="ahero">\n      <div class="kicker"><i></i>Clínicas</div>\n      <h1>Tu clínica, con agentes de IA.</h1>\n'
             '      <p class="lead">Un portal para la clínica, casos clínicos que se hacen solos con voz y foto, y un portal para cada paciente. Cada especialidad tiene su landing con las pantallas de esa consulta: entra en la tuya.</p>\n'
-            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b><b>Medicina general</b><b>Pediatría</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n  </div>\n</div>\n")
+            '      <div class="atags"><b>Dental</b><b>Dermatología</b><b>Medicina estética</b><b>Oftalmología</b><b>Medicina general</b><b>Pediatría</b></div>\n    </header>\n    <div class="sectors">\n' + cards + "\n    </div>\n" + shots() + "  </div>\n</div>\n")
 
 
 # ----------------------------------------------------------------------------- microinteracciones (una vez)
