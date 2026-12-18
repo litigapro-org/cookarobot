@@ -5435,6 +5435,11 @@
 "f": "index.html"
 },
 {
+"t": "Visita en curso",
+"k": "text",
+"f": "index.html"
+},
+{
 "t": "Lo que entiende el agente",
 "k": "text",
 "f": "index.html"
@@ -5500,7 +5505,32 @@
 "f": "index.html"
 },
 {
-"t": "Agenda de la semana",
+"t": "Agenda del día",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "WhatsApp, correo, web y llamadas en un solo hilo",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada paciente y cada lead tiene un hilo con todo lo que ha pasado, venga por donde venga. El agente deja la respuesta escrita con lo que hay en su ficha: la envías, la cambias o mandas que le llamen.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Leads y pacientes en la misma bandeja",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La respuesta llega escrita y con el presupuesto adjunto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Si no contesta, el agente le llama",
 "k": "text",
 "f": "index.html"
 },
@@ -5526,6 +5556,61 @@
 },
 {
 "t": "Previsión del mes con lo ya financiado",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cada cobro genera su factura y se registra en VeriFactu",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "La factura sale sola al cobrar, con su número, su IVA y su huella encadenada. Rectificativas, libro de facturas y el trimestre para la gestoría, sin tocar nada.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Registrada en VeriFactu al momento",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Rectificativas y libro de facturas",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "El trimestre, listo para la gestoría",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Cómo va el negocio",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Lo que entra, lo que sale y lo que queda",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Se calcula solo con los cobros, las compras y la agenda: facturado, cobrado, gastos y beneficio, de dónde viene el dinero y adónde se va. Sin cuadrar nada a mano.",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Ingresos y gastos mes a mes",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Por tratamiento y por partida de gasto",
+"k": "text",
+"f": "index.html"
+},
+{
+"t": "Agenda ocupada, presupuestos aceptados y pendiente de cobro",
 "k": "text",
 "f": "index.html"
 },
@@ -15715,32 +15800,47 @@
 "f": "index.html"
 },
 {
-"t": "Ficha de un paciente con su historial, sus documentos y el resumen del agente",
+"t": "Ficha de una paciente con sus avisos médicos, su próxima cita, su saldo y todo lo suyo en orden",
 "k": "attr",
 "f": "index.html"
 },
 {
-"t": "Dictado de una consulta en el móvil con la transcripción resaltada",
+"t": "Una visita grabándose, con las fotos tomadas y lo que el agente va entendiendo",
 "k": "attr",
 "f": "index.html"
 },
 {
-"t": "Caso clínico con los hallazgos entendidos por el agente, las fotos clasificadas y los documentos",
+"t": "Lista de lo que sale de una visita: nota, tratamiento, fotos, próxima cita y presupuesto, para firmar de una vez",
 "k": "attr",
 "f": "index.html"
 },
 {
-"t": "Agenda semanal con las citas, los huecos libres y la lista de espera",
+"t": "Agenda del día con un hueco propuesto y el agente ofreciéndolo a la lista de espera",
 "k": "attr",
 "f": "index.html"
 },
 {
-"t": "Pantalla de cobros con el gráfico del mes y los enlaces de pago pendientes de aprobar",
+"t": "Bandeja de conversaciones con el hilo de una paciente por WhatsApp y la respuesta ya escrita",
 "k": "attr",
 "f": "index.html"
 },
 {
-"t": "Portal del paciente con su próxima cita, su plan de tratamiento y su pago",
+"t": "Pantalla de cobros con lo cobrado del mes, lo que falta por cobrar y a quién hay que reclamar",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Pantalla de facturación con una factura registrada en VeriFactu y el listado del mes",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "Panel del negocio con los ingresos y los gastos de cada mes, de dónde viene el dinero y adónde se va",
+"k": "attr",
+"f": "index.html"
+},
+{
+"t": "El paciente ve su plan en el móvil, con el vídeo de la doctora y el presupuesto para aceptar",
 "k": "attr",
 "f": "index.html"
 },

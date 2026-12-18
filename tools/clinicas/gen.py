@@ -906,14 +906,14 @@ def card(slug, tpl):
 
 
 SHOTS = [  # pantallazos de producto (img/clinicrobot, los mismos de la landing de ClinicRobot)
-    ("historial", 1054, "Ficha del paciente", "Historiales inteligentes",
-     "Ficha de un paciente con su historial, sus documentos y el resumen del agente"),
-    ("agenda", 946, "Agenda de la semana", "Agenda y lista de espera",
-     "Agenda semanal con las citas, los huecos libres y la lista de espera"),
-    ("caso", 1020, "Caso clínico", "Lo que entiende el agente",
-     "Caso clínico con los hallazgos entendidos por el agente, las fotos clasificadas y los documentos"),
-    ("cobros", 1174, "Cobros", "Presupuestos y cobros",
-     "Pantalla de cobros con el gráfico del mes y los enlaces de pago pendientes de aprobar"),
+    ("ficha", 1260, "Ficha del paciente", "Historiales inteligentes",
+     "Ficha de una paciente con sus avisos médicos, su próxima cita, su saldo y todo lo suyo en orden"),
+    ("agenda-ia", 1190, "Agenda del día", "Agenda y lista de espera",
+     "Agenda del día con un hueco propuesto y el agente ofreciéndolo a la lista de espera"),
+    ("entendido", 1056, "Caso clínico", "Lo que entiende el agente",
+     "Lista de lo que sale de una visita: nota, tratamiento, fotos, próxima cita y presupuesto, para firmar de una vez"),
+    ("cobros-online", 1109, "Cobros", "Presupuestos y cobros",
+     "Pantalla de cobros con lo cobrado del mes, lo que falta por cobrar y a quién hay que reclamar"),
 ]
 
 
